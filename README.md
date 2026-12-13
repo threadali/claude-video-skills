@@ -1,6 +1,6 @@
-# Scroll Stopper · Claude Video Skills
+# Scroll Stopper · Claude Video Skills and Agents
 
-Make short videos that stop the scroll with Claude video skills for scripts, storyboards, animated explainers, captions and YouTube SEO.
+Make short videos that stop the scroll with Claude video skills and agents for scripts, storyboards, animated explainers, captions and YouTube SEO.
 
 Work in progress. Not ready to install yet.
 

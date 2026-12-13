@@ -1,6 +1,6 @@
 {
   "name": "scroll-stopper-video",
-  "description": "Make short videos that stop the scroll with Claude video skills for scripts, storyboards, animated explainers, captions and YouTube SEO.",
+  "description": "Make short videos that stop the scroll with Claude video skills and agents for scripts, storyboards, animated explainers, captions and YouTube SEO.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",
