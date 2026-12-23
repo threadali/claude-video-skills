@@ -1,0 +1,15 @@
+{
+  "skill_name": "ai-video-prompts",
+  "should_trigger": [
+    "write Veo prompts for this storyboard",
+    "text to video prompts for a coffee ad",
+    "my Kling clips keep changing the character's face",
+    "b-roll prompts for a faceless video about space",
+    "image to video prompt for this product photo in Runway"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a Midjourney prompt for a logo", "use_instead": "none"},
+    {"prompt": "animate this bar chart with code for my video", "use_instead": "animated-explainer-video"},
+    {"prompt": "mark up the narration for the AI voice", "use_instead": "voiceover-and-sound"}
+  ]
+}

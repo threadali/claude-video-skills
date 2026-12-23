@@ -1,0 +1,15 @@
+{
+  "skill_name": "short-video-scriptwriter",
+  "should_trigger": [
+    "write a 30 second YouTube Short about our new menu",
+    "TikTok script for a dentist explaining whitening",
+    "turn this blog post into a 45 second Reel script",
+    "my Reel script runs too long, cut it to 20 seconds",
+    "write a script for a 60 second LinkedIn video"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a 10 minute YouTube script on budgeting", "use_instead": "youtube-script-writer"},
+    {"prompt": "write a LinkedIn text post about our launch", "use_instead": "none"},
+    {"prompt": "storyboard this script for the client", "use_instead": "video-storyboard"}
+  ]
+}

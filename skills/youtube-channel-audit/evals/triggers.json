@@ -1,0 +1,15 @@
+{
+  "skill_name": "youtube-channel-audit",
+  "should_trigger": [
+    "audit my YouTube channel",
+    "why is my channel not growing",
+    "my views dropped across the whole channel this month",
+    "review our brand's YouTube strategy",
+    "here is an export of my last 20 videos, what is holding the channel back"
+  ],
+  "should_not_trigger": [
+    {"prompt": "why did this one video lose viewers at 2 minutes", "use_instead": "video-retention-review"},
+    {"prompt": "audit my Instagram account", "use_instead": "none"},
+    {"prompt": "give me video ideas for next month", "use_instead": "video-idea-finder"}
+  ]
+}

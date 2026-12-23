@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-idea-finder",
+  "should_trigger": [
+    "give me 10 video ideas for my bakery's Instagram",
+    "what should I film next for my YouTube channel",
+    "faceless channel ideas in the personal finance niche",
+    "plan a month of video topics for our TikTok",
+    "what kind of videos are working in the home gym niche right now"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a 30 second Reel script about our sourdough", "use_instead": "short-video-scriptwriter"},
+    {"prompt": "find keywords for my blog post about brakes", "use_instead": "none"},
+    {"prompt": "why is my YouTube channel not growing", "use_instead": "youtube-channel-audit"}
+  ]
+}

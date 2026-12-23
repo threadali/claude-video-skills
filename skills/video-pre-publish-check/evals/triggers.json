@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-pre-publish-check",
+  "should_trigger": [
+    "is this Reel ready to post",
+    "final check on my YouTube video before upload",
+    "give me an upload checklist for this Short",
+    "review my draft video and tell me what to fix",
+    "QA this edit before it goes live"
+  ],
+  "should_not_trigger": [
+    {"prompt": "why did my video flop after posting", "use_instead": "video-retention-review"},
+    {"prompt": "check my blog post before I publish it", "use_instead": "none"},
+    {"prompt": "check this SRT file for reading speed", "use_instead": "video-captions"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-retention-review",
+  "should_trigger": [
+    "why do viewers drop off at 30 seconds",
+    "analyse this retention graph",
+    "my average view duration is low on this video",
+    "why did my Short flop, 60 percent swiped away",
+    "here is my retention CSV, where do I lose people"
+  ],
+  "should_not_trigger": [
+    {"prompt": "audit my YouTube channel", "use_instead": "youtube-channel-audit"},
+    {"prompt": "why is my website bounce rate high", "use_instead": "none"},
+    {"prompt": "check my video before I post it", "use_instead": "video-pre-publish-check"}
+  ]
+}

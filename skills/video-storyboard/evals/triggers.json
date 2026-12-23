@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-storyboard",
+  "should_trigger": [
+    "make a storyboard from this script",
+    "I need a shot list for our explainer",
+    "lay this ad out frame by frame so the client can sign off",
+    "frames for an animatic of this 30 second video",
+    "visual plan for the video with an asset list"
+  ],
+  "should_not_trigger": [
+    {"prompt": "what should the overall look and feel of the video be", "use_instead": "video-creative-director"},
+    {"prompt": "write prompts for Runway for each shot", "use_instead": "ai-video-prompts"},
+    {"prompt": "wireframe my landing page", "use_instead": "none"}
+  ]
+}

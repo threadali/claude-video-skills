@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-captions",
+  "should_trigger": [
+    "make an SRT file from this transcript",
+    "fix the auto captions on my YouTube video",
+    "what caption style should I burn into my Reels",
+    "my subtitles flash by too fast",
+    "translate these subtitles into Spanish"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write an Instagram caption for this photo", "use_instead": "none"},
+    {"prompt": "write the YouTube description and chapters", "use_instead": "youtube-video-seo"},
+    {"prompt": "remove the ums from my recording", "use_instead": "video-edit-cut-list"}
+  ]
+}

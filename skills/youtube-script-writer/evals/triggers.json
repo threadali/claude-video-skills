@@ -1,0 +1,15 @@
+{
+  "skill_name": "youtube-script-writer",
+  "should_trigger": [
+    "write a script for a 10 minute YouTube tutorial on Excel pivot tables",
+    "turn this article into a YouTube video script",
+    "script for an 8 minute faceless YouTube video about Roman history",
+    "my YouTube script loses viewers halfway, rewrite it",
+    "write the intro and outline for my video essay"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a 20 second TikTok script", "use_instead": "short-video-scriptwriter"},
+    {"prompt": "write the YouTube description for this video", "use_instead": "youtube-video-seo"},
+    {"prompt": "write a blog post about pivot tables", "use_instead": "none"}
+  ]
+}

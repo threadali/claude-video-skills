@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-creative-director",
+  "should_trigger": [
+    "give me a beat sheet and the look for this Reel script",
+    "make it feel like this reference video",
+    "what style should our product video have, give me options",
+    "write a brief for my video editor with pacing and cuts",
+    "break down why this ad works visually"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a 30 second script for our product video", "use_instead": "short-video-scriptwriter"},
+    {"prompt": "draw the frame by frame storyboard for sign off", "use_instead": "video-storyboard"},
+    {"prompt": "design a logo for my channel", "use_instead": "none"}
+  ]
+}

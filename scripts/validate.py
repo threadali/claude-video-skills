@@ -28,6 +28,14 @@ SCRIPT_RUNS = [
      ["skills/video-captions/assets/sample-captions.srt", "--max-chars", "32"], 1),
     ("skills/youtube-video-seo/scripts/check_chapters.py",
      ["skills/youtube-video-seo/assets/sample-chapters.txt", "--length", "6:10"], 1),
+    ("skills/youtube-title-thumbnail/scripts/check_titles.py",
+     ["skills/youtube-title-thumbnail/assets/sample-titles.txt", "--search", "squeaky disc brake"], 1),
+    ("skills/video-edit-cut-list/scripts/find_cuts.py",
+     ["skills/video-edit-cut-list/assets/sample-rough-cut.srt", "--keep"], 0),
+    ("skills/video-retention-review/scripts/read_retention.py",
+     ["skills/video-retention-review/assets/sample-retention.csv", "--usual", "65,45,30"], 0),
+    ("skills/youtube-channel-audit/scripts/channel_numbers.py",
+     ["skills/youtube-channel-audit/assets/sample-videos.csv"], 0),
 ]
 
 
@@ -226,6 +234,33 @@ def check_evals(skills):
         for case in data.get("evals", []):
             if not case.get("prompt") or not case.get("assertions"):
                 fail(f"skills/{name}/evals/evals.json: a case has no prompt or no checks")
+        check_triggers(name, skills)
+
+
+def check_triggers(name, skills):
+    """Each skill keeps 5 phrases that must pick it and 3 that must not."""
+    path = ROOT / "skills" / name / "evals" / "triggers.json"
+    if not path.exists():
+        fail(f"skills/{name}: no evals/triggers.json")
+        return
+    try:
+        data = json.loads(read(path))
+    except ValueError as exc:
+        fail(f"skills/{name}/evals/triggers.json: not valid JSON ({exc})")
+        return
+    if data.get("skill_name") != name:
+        fail(f"skills/{name}/evals/triggers.json: skill_name does not match the folder")
+    if len(data.get("should_trigger", [])) < 5:
+        fail(f"skills/{name}/evals/triggers.json: fewer than 5 phrases that should pick the skill")
+    nots = data.get("should_not_trigger", [])
+    if len(nots) < 3:
+        fail(f"skills/{name}/evals/triggers.json: fewer than 3 phrases that should not pick the skill")
+    for item in nots:
+        want = item.get("use_instead")
+        if not item.get("prompt") or want is None:
+            fail(f"skills/{name}/evals/triggers.json: a phrase has no prompt or no use_instead")
+        elif want != "none" and (want not in skills or want == name):
+            fail(f"skills/{name}/evals/triggers.json: use_instead {want!r} is not another skill here")
 
 
 def check_cross_references(skills, agents):

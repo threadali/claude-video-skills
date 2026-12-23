@@ -1,0 +1,15 @@
+{
+  "skill_name": "youtube-video-seo",
+  "should_trigger": [
+    "write the YouTube description for this video",
+    "add chapters with timestamps from this transcript",
+    "what tags should I use on YouTube",
+    "how do I rank this video in YouTube search",
+    "optimise my old videos that get no search traffic"
+  ],
+  "should_not_trigger": [
+    {"prompt": "do an SEO audit of my website", "use_instead": "none"},
+    {"prompt": "write a clickable title for the video", "use_instead": "youtube-title-thumbnail"},
+    {"prompt": "audit my whole YouTube channel", "use_instead": "youtube-channel-audit"}
+  ]
+}

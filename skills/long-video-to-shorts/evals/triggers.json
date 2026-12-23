@@ -1,0 +1,15 @@
+{
+  "skill_name": "long-video-to-shorts",
+  "should_trigger": [
+    "cut this podcast into Shorts",
+    "find the best moments in this webinar transcript",
+    "repurpose my YouTube video into Reels",
+    "make 5 TikToks from this interview",
+    "which parts of this hour long video would work as clips"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a new Short from scratch about tea", "use_instead": "short-video-scriptwriter"},
+    {"prompt": "remove dead air from my recording", "use_instead": "video-edit-cut-list"},
+    {"prompt": "repurpose this blog post into a newsletter", "use_instead": "none"}
+  ]
+}

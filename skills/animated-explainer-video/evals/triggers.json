@@ -1,0 +1,15 @@
+{
+  "skill_name": "animated-explainer-video",
+  "should_trigger": [
+    "plan a 60 second animated explainer for our app",
+    "make a motion graphics video from this script",
+    "build this explainer in Remotion",
+    "my animation feels cluttered and too fast, what do I fix",
+    "kinetic text video for this quote"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write Sora prompts for b-roll of a city", "use_instead": "ai-video-prompts"},
+    {"prompt": "animate the button hover on my website", "use_instead": "none"},
+    {"prompt": "write a 60 second script for an explainer", "use_instead": "short-video-scriptwriter"}
+  ]
+}

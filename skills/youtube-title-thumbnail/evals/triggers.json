@@ -1,0 +1,15 @@
+{
+  "skill_name": "youtube-title-thumbnail",
+  "should_trigger": [
+    "give me title ideas for my YouTube video on sourdough",
+    "my click through rate is 2 percent, fix the title and thumbnail",
+    "thumbnail idea for a budgeting video",
+    "what text should go on the thumbnail",
+    "is this title too long for YouTube"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write the YouTube description and tags", "use_instead": "youtube-video-seo"},
+    {"prompt": "write a headline for my landing page", "use_instead": "none"},
+    {"prompt": "write the hook for the first 5 seconds of the video", "use_instead": "video-hook-writer"}
+  ]
+}

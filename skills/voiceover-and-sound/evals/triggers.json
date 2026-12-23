@@ -1,0 +1,15 @@
+{
+  "skill_name": "voiceover-and-sound",
+  "should_trigger": [
+    "mark up this script for ElevenLabs",
+    "my AI voice over sounds robotic",
+    "what music and sound effects should go where in this Reel",
+    "the music is drowning out my voice, what levels should I use",
+    "narration script with pauses and pronunciation for a voice actor"
+  ],
+  "should_not_trigger": [
+    {"prompt": "make subtitles for this video", "use_instead": "video-captions"},
+    {"prompt": "write a 40 second video script about tea", "use_instead": "short-video-scriptwriter"},
+    {"prompt": "master my song for Spotify", "use_instead": "none"}
+  ]
+}
