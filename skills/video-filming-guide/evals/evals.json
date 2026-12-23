@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-filming-guide",
+  "evals": [
+    {"id": 1, "prompt": "I want to film talking head videos for YouTube and Reels in my spare room. I have an iPhone and a window. How do I set it up?",
+     "expected_output": "A shoot sheet for one phone and a window, sound first, both shapes handled, with the check list.",
+     "assertions": ["Deals with sound before picture", "Places the person facing the window and not with it behind", "Says how to get both a wide and a vertical version", "Gives a check to run before recording that includes a sound test played back", "Does not tell the person to buy gear first", "States what it assumed about the room"], "files": []},
+    {"id": 2, "prompt": "My last video sounds echoey and the picture is dark. It is already filmed. What can I do?",
+     "expected_output": "What can still be done for each fault, honest about limits, and the fix for next time.",
+     "assertions": ["Separates what can be done now from what to change next time", "Does not promise that echo can be fully removed", "Names microphone distance and the room as the cause of echo", "Names light on the face as the fix for a dark picture"], "files": []}
+  ]
+}

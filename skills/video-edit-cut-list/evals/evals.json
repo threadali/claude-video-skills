@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-edit-cut-list",
+  "evals": [
+    {"id": 1, "prompt": "Here is the SRT of my 6 minute talking head recording. It needs to be 4 minutes. Tell me what to cut.",
+     "expected_output": "Editorial cuts first, then the script's mechanical cuts, one table with times and covers, and the running time against the 4 minute target.",
+     "assertions": ["Makes editorial cuts before mechanical ones", "Runs or proposes running find_cuts.py on the SRT", "Gives every cut an in time, an out time and the seconds saved", "Marks each cut as sure or to check by ear", "Gives a cover for each jump", "States the running time before, after and the distance from 4 minutes", "Does not cut a sentence that limits a claim"], "files": []},
+    {"id": 2, "prompt": "Remove the ums and dead air from this video. Here is the transcript, no timestamps.",
+     "expected_output": "Says a timed transcript is needed and does not invent times.",
+     "assertions": ["Does not invent in and out times", "Asks for the timed transcript or the SRT", "Says filler inside a line needs a listen"], "files": []}
+  ]
+}

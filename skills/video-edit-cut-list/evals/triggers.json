@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-edit-cut-list",
+  "should_trigger": [
+    "remove the ums and dead air from this recording",
+    "tighten this rough cut, here is the SRT",
+    "cut my 12 minute video down to 8",
+    "make a paper edit from this transcript",
+    "what should I cut from this talking head video"
+  ],
+  "should_not_trigger": [
+    {"prompt": "find clips for Shorts in this podcast", "use_instead": "long-video-to-shorts"},
+    {"prompt": "edit my essay to be shorter", "use_instead": "none"},
+    {"prompt": "what transitions and pacing should the edit have", "use_instead": "video-creative-director"}
+  ]
+}

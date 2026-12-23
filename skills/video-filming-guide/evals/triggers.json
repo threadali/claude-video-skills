@@ -1,0 +1,15 @@
+{
+  "skill_name": "video-filming-guide",
+  "should_trigger": [
+    "how do I set up to film talking head videos at home",
+    "what camera settings should I use on my iPhone for YouTube",
+    "my videos sound echoey, how do I record better audio",
+    "lighting setup for filming Reels next to a window",
+    "plan the shoot day for this script with a b-roll list"
+  ],
+  "should_not_trigger": [
+    {"prompt": "storyboard the script frame by frame", "use_instead": "video-storyboard"},
+    {"prompt": "which camera should I buy for wedding photography", "use_instead": "none"},
+    {"prompt": "generate the footage with AI instead of filming", "use_instead": "ai-video-prompts"}
+  ]
+}
