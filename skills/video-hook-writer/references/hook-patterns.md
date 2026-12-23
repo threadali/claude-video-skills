@@ -4,17 +4,17 @@ Templates are starting shapes. Write the final line in the channel's own words. 
 
 | Family | Pattern | Template | Most words | Source needed |
 |---|---|---|---|---|
-| Named audience | Direct address | If you <role> and <situation>, watch this | 11 | no |
-| Named audience | Viewer question | Do you really need <thing> for <situation>? | 11 | no |
-| Curiosity gap | Concrete puzzle | <Odd specific fact>. The reason is in <time> seconds | 14 | no |
-| Curiosity gap | In the middle | <Person> is <doing a specific odd thing> with <object> | 11 | no |
-| Result first | Cold open on the result | Here is <result> in <time> | 8 | no |
-| Result first | Answer first | <Answer in a clause>. Here is why | 11 | no |
-| Stakes | Cost | <Doing X> costs <measured amount> | 14 | yes |
-| Stakes | Sourced number | <Stat> of <audience> <does or sees thing> | 14 | yes |
-| Contrarian | Belief against fact | Most <audience> think <belief>. <Fact> says otherwise | 14 | yes |
-| Contrarian | Named mistake | The most common <area> mistake is <specific mistake> | 14 | no |
-| Before and after | Two states | From <state A> to <state B> in <time> | 14 | yes |
+| Named audience | Direct address | If you [role] and [situation], watch this | 11 | no |
+| Named audience | Viewer question | Do you really need [thing] for [situation]? | 11 | no |
+| Curiosity gap | Concrete puzzle | [Odd specific fact]. The reason is in [time] seconds | 14 | no |
+| Curiosity gap | In the middle | [Person] is [doing a specific odd thing] with [object] | 11 | no |
+| Result first | Cold open on the result | Here is [result] in [time] | 8 | no |
+| Result first | Answer first | [Answer in a clause]. Here is why | 11 | no |
+| Stakes | Cost | [Doing X] costs [measured amount] | 14 | yes |
+| Stakes | Sourced number | [Stat] of [audience] [does or sees thing] | 14 | yes |
+| Contrarian | Belief against fact | Most [audience] think [belief]. [Fact] says otherwise | 14 | yes |
+| Contrarian | Named mistake | The most common [area] mistake is [specific mistake] | 14 | no |
+| Before and after | Two states | From [state A] to [state B] in [time] | 14 | yes |
 
 ## How each one fails
 
