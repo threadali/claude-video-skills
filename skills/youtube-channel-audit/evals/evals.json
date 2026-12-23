@@ -1,0 +1,11 @@
+{
+  "skill_name": "youtube-channel-audit",
+  "evals": [
+    {"id": 1, "prompt": "Audit my YouTube channel. Here is the Studio export for the last 15 videos. Impressions are steady, click rate is about half of what it was a year ago and retention is the same as before.",
+     "expected_output": "Uses the channel's own medians, walks the seven checks and names the package as the one fix.",
+     "assertions": ["Works out or uses the channel's own median figures", "Walks the seven checks in order", "Names one fix and places it in the title and thumbnail package", "Lists three things that work with the video that shows each", "Says what not to change yet", "Says how to tell the fix worked"], "files": []},
+    {"id": 2, "prompt": "Audit this channel for me, here is the link. I do not have access to its analytics.",
+     "expected_output": "Audits only what is public and marks the rest as not checked.",
+     "assertions": ["Says the audit is limited to public information", "Marks retention, impressions and click rate as not checked", "Does not invent numbers", "Lists what to send for a full audit"], "files": []}
+  ]
+}

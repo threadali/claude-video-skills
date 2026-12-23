@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-pre-publish-check",
+  "evals": [
+    {"id": 1, "prompt": "Is this Reel ready to post? Here is the script, the caption file and the cover. It uses a trending song and shows a customer's face. One line says '9 out of 10 riders get this wrong'.",
+     "expected_output": "A verdict of hold with the check table, flagging music rights, the customer's consent and the unsourced claim.",
+     "assertions": ["Gives a verdict in the first line", "Flags the trending song as a rights question for a business account", "Asks whether the customer agreed to appear", "Flags '9 out of 10' as a claim with no source", "Marks checks that need the final video as not checked", "Does not post anything"], "files": []},
+    {"id": 2, "prompt": "Quick check on my YouTube video before it goes live at 5. Video link, title, thumbnail and description attached.",
+     "expected_output": "Runs the fifteen checks in order and reports pass, fail or not checked with fixes.",
+     "assertions": ["Walks the checks in order with a result for each", "Checks that the first seconds keep the promise of the title and thumbnail", "Gives the time in the video for each fault", "Orders the fixes", "Says which platform rules were checked and when"], "files": []}
+  ]
+}

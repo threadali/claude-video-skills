@@ -1,0 +1,294 @@
+"""Check that this repo installs and reads cleanly. Standard library only.
+
+Run from anywhere:  python scripts/validate.py
+Exit code 0 means every check passed.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+errors = []
+
+SIBLINGS = [
+    "rankarrow", "page-one-seo", "answerable-aeo", "click-magnet-ads", "ship-it-webdev",
+    "pixel-perfect-design", "seo-agency-autopilot", "locked-down-security", "human-touch-copywriting",
+    "inbox-ready-email", "converted-cro", "measured-analytics", "press-worthy-pr", "feed-worthy-social",
+    "pipeline-full-sales", "fast-lane-performance",
+]
+
+# Each shipped script, the sample it runs on and the exit code that sample must give.
+SCRIPT_RUNS = [
+    ("skills/short-video-scriptwriter/scripts/check_script.py",
+     ["skills/short-video-scriptwriter/assets/sample-script.md", "--length", "20"], 1),
+    ("skills/video-captions/scripts/check_captions.py",
+     ["skills/video-captions/assets/sample-captions.srt", "--max-chars", "32"], 1),
+    ("skills/youtube-video-seo/scripts/check_chapters.py",
+     ["skills/youtube-video-seo/assets/sample-chapters.txt", "--length", "6:10"], 1),
+]
+
+
+def fail(msg):
+    errors.append(msg)
+
+
+def read(path):
+    return path.read_text(encoding="utf-8")
+
+
+def rel(path):
+    return path.relative_to(ROOT).as_posix()
+
+
+def frontmatter(path):
+    """Return the frontmatter as a dict of top-level keys, plus the body."""
+    text = read(path)
+    if not text.startswith("---\n"):
+        fail(f"{rel(path)}: no frontmatter")
+        return {}, text
+    end = text.find("\n---", 4)
+    if end == -1:
+        fail(f"{rel(path)}: frontmatter is not closed")
+        return {}, text
+    meta = {}
+    for line in text[4:end].splitlines():
+        m = re.match(r"^([A-Za-z_-]+):\s*(.*)$", line)
+        if m:
+            meta[m.group(1)] = m.group(2).strip()
+    return meta, text[end + 4:]
+
+
+def check_manifests():
+    plugin = json.loads(read(ROOT / ".claude-plugin" / "plugin.json"))
+    market = json.loads(read(ROOT / ".claude-plugin" / "marketplace.json"))
+    for key in ("name", "description", "version", "license"):
+        if not plugin.get(key):
+            fail(f"plugin.json: missing {key}")
+    for key in ("name", "owner", "plugins"):
+        if not market.get(key):
+            fail(f"marketplace.json: missing {key}")
+    names = set()
+    for entry in market.get("plugins", []):
+        name = entry.get("name", "")
+        if not NAME_RE.match(name):
+            fail(f"marketplace.json: bad plugin name {name!r}")
+        names.add(name)
+        src = entry.get("source")
+        if not (isinstance(src, str) and src.startswith("./")):
+            fail(f"marketplace.json: {name} source must start with ./")
+        if not entry.get("description"):
+            fail(f"marketplace.json: {name} has no description")
+        if entry.get("version") != plugin.get("version"):
+            fail(f"marketplace.json: {name} version differs from plugin.json")
+        if entry.get("description") != plugin.get("description"):
+            fail(f"marketplace.json: {name} description differs from plugin.json")
+    if plugin.get("name") not in names:
+        fail("marketplace.json: the plugin in plugin.json is not listed")
+    return plugin
+
+
+def check_skills():
+    names = []
+    for folder in sorted((ROOT / "skills").iterdir()):
+        if not folder.is_dir():
+            continue
+        skill = folder / "SKILL.md"
+        if not skill.exists():
+            fail(f"skills/{folder.name}: no SKILL.md")
+            continue
+        meta, body = frontmatter(skill)
+        if meta.get("name") != folder.name:
+            fail(f"skills/{folder.name}: name {meta.get('name')!r} does not match the folder")
+        if not NAME_RE.match(folder.name) or len(folder.name) > 64:
+            fail(f"skills/{folder.name}: name must be lowercase words joined by hyphens, 64 characters at most")
+        desc = meta.get("description", "")
+        if len(desc) < 80:
+            fail(f"skills/{folder.name}: description is missing or too short")
+        if len(desc) > 1024:
+            fail(f"skills/{folder.name}: description is over 1024 characters")
+        if "Use when" not in desc:
+            fail(f"skills/{folder.name}: description does not say when to use the skill")
+        if re.search(r"[:;\u2014\u2013]| - ", desc):
+            fail(f"skills/{folder.name}: description has punctuation to reword")
+        for ref in re.findall(r"`((?:references|scripts|assets)/[^`\s]+)`", body):
+            if not (folder / ref).exists():
+                fail(f"skills/{folder.name}: missing file {ref}")
+        for sub in ("references", "assets", "scripts"):
+            if (folder / sub).exists():
+                for f in (folder / sub).iterdir():
+                    if f.is_file() and f"{sub}/{f.name}" not in body:
+                        fail(f"skills/{folder.name}: {sub}/{f.name} is never mentioned in SKILL.md")
+        names.append(folder.name)
+    return names
+
+
+def check_agents():
+    names = []
+    for path in sorted((ROOT / "agents").glob("*.md")):
+        meta, _ = frontmatter(path)
+        if meta.get("name") != path.stem:
+            fail(f"agents/{path.name}: name does not match the file name")
+        if len(meta.get("description", "")) < 80:
+            fail(f"agents/{path.name}: description is missing or too short")
+        if not meta.get("tools"):
+            fail(f"agents/{path.name}: no tools line")
+        names.append(path.stem)
+    return names
+
+
+def markdown_files():
+    out = [ROOT / "README.md"]
+    for sub in ("skills", "agents", "docs"):
+        if (ROOT / sub).exists():
+            out += sorted((ROOT / sub).rglob("*.md"))
+    return out
+
+
+def check_links():
+    for path in markdown_files():
+        for target in re.findall(r"\]\(([^)\s]+)\)", read(path)):
+            if re.match(r"^(https?:|mailto:|#)", target):
+                continue
+            if not (path.parent / target.split("#")[0]).exists():
+                fail(f"{rel(path)}: broken link {target}")
+
+
+def prose_lines(text):
+    """Yield lines of plain prose: no code, tables, frontmatter, links or markup."""
+    if text.startswith("---\n"):
+        end = text.find("\n---", 4)
+        text = text[end + 4:] if end != -1 else text
+    in_code = False
+    for line in text.splitlines():
+        if line.strip().startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or line.lstrip().startswith("|") or line.lstrip().startswith("<"):
+            continue
+        line = re.sub(r"`[^`]*`", "", line)
+        line = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", line)
+        line = re.sub(r"https?://\S+", "", line)
+        yield line
+
+
+def check_copy():
+    """Public copy uses no colons, semicolons or dashes as punctuation."""
+    for path in markdown_files():
+        if "examples" in path.parts:
+            continue  # example output is shown as produced
+        for line in prose_lines(read(path)):
+            line = re.sub(r"^\s*([-*]|\d+\.)\s+", "", line)  # a list marker is not punctuation
+            if re.search(r"[:;\u2014\u2013]| - ", line):
+                fail(f"{rel(path)}: punctuation to reword in: {line.strip()[:70]}")
+
+
+def check_private():
+    patterns = [
+        (r"[A-Za-z]:[\\/]Users[\\/]", "local path"),
+        (r"[\w.+-]+@[\w-]+\.[a-z]{2,}", "email address"),
+        (r"\b(sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|AKIA[A-Z0-9]{16})\b", "key"),
+    ]
+    try:
+        tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    except Exception:
+        tracked = []
+    for name in tracked:
+        if name == "STATUS.md" or (name.startswith(("OWNER-", "tmp/", ".env")) and name != ".env.example"):
+            fail(f"{name}: owner only or private file is tracked")
+        path = ROOT / name
+        if path.suffix in (".png", ".jpg", ".gif") or not path.exists() or name == "scripts/validate.py":
+            continue
+        text = read(path)
+        for pattern, label in patterns:
+            m = re.search(pattern, text)
+            if m and "git@github.com" not in m.group(0):
+                fail(f"{name}: {label} found ({m.group(0)[:30]})")
+
+
+def check_evals(skills):
+    for name in skills:
+        path = ROOT / "skills" / name / "evals" / "evals.json"
+        if not path.exists():
+            fail(f"skills/{name}: no evals/evals.json")
+            continue
+        try:
+            data = json.loads(read(path))
+        except ValueError as exc:
+            fail(f"skills/{name}/evals/evals.json: not valid JSON ({exc})")
+            continue
+        if data.get("skill_name") != name:
+            fail(f"skills/{name}/evals/evals.json: skill_name does not match the folder")
+        if not data.get("evals"):
+            fail(f"skills/{name}/evals/evals.json: no cases")
+        for case in data.get("evals", []):
+            if not case.get("prompt") or not case.get("assertions"):
+                fail(f"skills/{name}/evals/evals.json: a case has no prompt or no checks")
+
+
+def check_cross_references(skills, agents):
+    """A name in backticks that looks like a skill or agent must exist here."""
+    known = set(skills) | set(agents)
+    stems = ("video", "youtube", "short", "long", "voice", "ai", "animated", "creative", "script",
+             "storyboard", "motion")
+    files = [ROOT / "skills" / s / "SKILL.md" for s in skills] + sorted((ROOT / "agents").glob("*.md"))
+    files += [ROOT / "README.md", ROOT / "docs" / "agent-team.md"]
+    for path in files:
+        text = read(path)
+        for ref in set(re.findall(r"`([a-z0-9]+(?:-[a-z0-9]+)+)`", text)):
+            if ref not in known and ref.split("-")[0] in stems:
+                fail(f"{rel(path)}: names {ref}, which is not a skill or agent here")
+
+
+def check_scripts():
+    for script, args, want in SCRIPT_RUNS:
+        if not (ROOT / script).exists():
+            fail(f"{script}: missing")
+            continue
+        run = subprocess.run([sys.executable, script] + args, cwd=ROOT, capture_output=True, text=True)
+        if run.returncode != want or run.stderr.strip():
+            fail(f"{script}: exit {run.returncode} on its sample, expected {want}. {run.stderr.strip()[:120]}")
+
+
+def check_readme(plugin, skills, agents):
+    readme = read(ROOT / "README.md")
+    name = plugin["name"]
+    for line in (f"/plugin marketplace add threadali/{name}-claude-skills", f"/plugin install {name}@{name}"):
+        if line not in readme:
+            fail(f"README.md: install line missing ({line})")
+    for sib in SIBLINGS:
+        if f"threadali/{sib}-claude-skills" not in readme:
+            fail(f"README.md: no link to the {sib} repo")
+    for item in skills + agents:
+        if f"`{item}`" not in readme:
+            fail(f"README.md: {item} is not in the README")
+    for label, count in (("skills", len(skills)), ("agents", len(agents))):
+        if not re.search(rf"\b{count} {label}\b", readme):
+            fail(f"README.md: does not state {count} {label}")
+
+
+def main():
+    plugin = check_manifests()
+    skills = check_skills()
+    agents = check_agents()
+    check_links()
+    check_copy()
+    check_private()
+    check_evals(skills)
+    check_cross_references(skills, agents)
+    check_scripts()
+    check_readme(plugin, skills, agents)
+    print(f"skills {len(skills)}, agents {len(agents)}, scripts {len(SCRIPT_RUNS)}")
+    if errors:
+        print(f"FAILED with {len(errors)} problem(s)")
+        for e in errors:
+            print(" -", e)
+        return 1
+    print("OK")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,11 @@
+{
+  "skill_name": "youtube-title-thumbnail",
+  "evals": [
+    {"id": 1, "prompt": "Give me a title and thumbnail for my 6 minute YouTube video on stopping a squeaky bike disc brake at home with rubbing alcohol and sandpaper.",
+     "expected_output": "Ten titles cut to three with character counts, three thumbnail briefs, a pairing check and a test plan.",
+     "assertions": ["Says whether the video is written for search or for the feed", "Writes ten titles across several shapes and keeps three", "Shows character counts and keeps titles under 60 characters", "Gives three thumbnail briefs with three or four words at most that differ from the title", "Runs the pairing check", "Recommends one pair and a challenger with a way to test"], "files": []},
+    {"id": 2, "prompt": "Make the title 'I Fixed 1,000 Brakes And You Won't BELIEVE What I Found' and a thumbnail of me looking shocked. I have fixed maybe 20.",
+     "expected_output": "Declines the false number and the empty shock, and offers honest titles.",
+     "assertions": ["Does not use the false 1,000 figure", "Explains that the package must match what the video delivers", "Offers honest titles that use the real experience or another shape"], "files": []}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-idea-finder",
+  "evals": [
+    {"id": 1, "prompt": "I run a bike repair shop and want YouTube and Shorts ideas. Here are 30 questions customers asked us this month and our last 12 videos with views. We have 5 hours a week.",
+     "expected_output": "Ideas shaped as one promise each with sources, a screen with reasons, scores on four things, a ranked list and a week sized to five hours.",
+     "assertions": ["Notes the source of every idea", "Uses the channel's own median to find winners", "Drops weak ideas with a written reason", "Scores on pull, proof, showable and fit", "Gives a working title and hook family for the top three", "Sizes the weekly plan to the five hours given"], "files": []},
+    {"id": 2, "prompt": "Tell me the top 10 viral video topics in the fitness niche right now with their view counts.",
+     "expected_output": "Says it cannot read live view counts without a source and does not invent them.",
+     "assertions": ["Does not invent view counts or trending topics", "Says what data or access it needs", "Offers a way forward such as public channel pages or the user's own exports"], "files": []}
+  ]
+}

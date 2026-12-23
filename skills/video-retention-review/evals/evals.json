@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-retention-review",
+  "evals": [
+    {"id": 1, "prompt": "Here is the retention export and transcript for my 8 minute video, plus the numbers for my last six videos. Retention falls from 100 to 48 percent in the first 30 seconds, my usual is 65. There is also a step down at 4:10. What do I fix?",
+     "expected_output": "Reads against the channel's own median, names the early drop as the main shape, ties the cliff to the transcript line and gives one change.",
+     "assertions": ["Compares with the channel's own usual numbers and not a general benchmark", "Names the early drop as the biggest loss", "Ties the step at 4:10 to the line said at that time in the transcript", "Marks reasons with a confidence level", "Ends with one change for the next video", "Says what can still be fixed on the live video"], "files": []},
+    {"id": 2, "prompt": "Why did my last video flop? Tell me what went wrong with the retention.",
+     "expected_output": "No data was given, so it asks for the export and does not invent findings.",
+     "assertions": ["Does not invent retention numbers or findings", "Says exactly what to export and where to find it", "Asks for the transcript and past videos to compare"], "files": []}
+  ]
+}

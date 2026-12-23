@@ -74,7 +74,7 @@ Render one still for each scene at its busiest moment and show them together. Ge
 Build to the voice timing when there is a voice. Add music and effects after the picture is approved. The video must make sense with the sound off.
 
 ## Output
-The chosen route with the reason, the scene table, the style card, the build steps, the list of stills to approve, the costly scenes named and the open questions.
+The chosen route with the reason, the scene table, the style card, the build steps, the list of stills to approve, the costly scenes named and the open questions. A filled scene plan with its style card is in `references/scene-plan-example.md`.
 
 ## Works well with
 Take the script from `short-video-scriptwriter` or `youtube-script-writer`, the look from `video-creative-director` and the approved frames from `video-storyboard`. Use `voiceover-and-sound` for the audio and `video-captions` for the captions.

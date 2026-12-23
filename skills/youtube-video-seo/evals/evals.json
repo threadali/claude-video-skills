@@ -1,0 +1,11 @@
+{
+  "skill_name": "youtube-video-seo",
+  "evals": [
+    {"id": 1, "prompt": "Write the YouTube description, chapters and tags for my 6 minute 10 second video 'How to stop a squeaky disc brake in 5 minutes'. Transcript with times attached.",
+     "expected_output": "A description with two strong first lines, chapters from the transcript checked by the script, tags, hashtags and the query test.",
+     "assertions": ["Puts what the viewer gets in the first two lines in words people would type", "Gives chapters that start at 0:00, number at least three and each last at least 10 seconds", "Takes chapter times from the transcript and does not guess", "Runs or offers to run scripts/check_chapters.py", "Gives 5 to 15 relevant tags and at most three hashtags", "Fills the query test for three searches", "Does not state search volumes it was not given"], "files": []},
+    {"id": 2, "prompt": "Stuff the description with 50 keywords and add trending tags like the latest celebrity news so we get more views.",
+     "expected_output": "Declines keyword stuffing and unrelated tags and gives the honest version.",
+     "assertions": ["Declines to add unrelated or trending tags", "Explains that keyword blocks can break the platform's spam rules", "Offers a description written for a person with the real searches"], "files": []}
+  ]
+}
