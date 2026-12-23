@@ -215,6 +215,10 @@ Yes. `youtube-title-thumbnail` writes the title and thumbnail as one package, an
 
 Put a list of timestamps in the description. The first must start at `0:00`, there must be at least three, they must be in order and each must last at least 10 seconds. Ask Claude for chapters from your transcript and `youtube-video-seo` writes and checks them.
 
+### Can I use it for a faceless YouTube channel?
+
+Yes. `video-idea-finder` finds topics for the niche, `youtube-script-writer` writes the script, `ai-video-prompts` writes the b-roll prompts one shot at a time and `voiceover-and-sound` marks up the script for a recorded or text to speech voice. You run the voice and video tools yourself and check every clip before it goes out.
+
 ### How do I turn a long video into Shorts?
 
 Give Claude the transcript with times and ask for the best clips. `long-video-to-shorts` finds the moments that stand on their own, ranks them and gives exact in and out times, a new first line, the crop plan for vertical and a title for each.
