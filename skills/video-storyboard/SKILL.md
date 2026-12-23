@@ -2,7 +2,7 @@
 name: video-storyboard
 description: Turn a video script into a storyboard a client can approve before anything is filmed, animated or rendered. Gives a frame by frame board with what is seen, the framing, on-screen text, spoken line and sound for each frame, plus an asset list that says where every picture comes from and which frames are costly. Use when asked for a storyboard, a storyboard from a script, a shot list, a visual plan for a video, a storyboard for an explainer, ad, Reel or YouTube video, frames for an animatic, or sign off before a render. Not for choosing the overall look (use video-creative-director).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Video storyboard
@@ -65,4 +65,4 @@ Always show the board before any render, generation or filming, whatever else wa
 The four summary blocks, the frame table, the asset list with the costly frames named, the open questions and the approval question.
 
 ## Works well with
-Take the script from `short-video-scriptwriter` or `youtube-script-writer` and the look from `video-creative-director`. After approval, hand over to `animated-explainer-video`, `ai-video-prompts` or `voiceover-and-sound`.
+Take the script from `short-video-scriptwriter` or `youtube-script-writer` and the look from `video-creative-director`. After approval, hand over to `video-filming-guide` for a shoot, or to `animated-explainer-video`, `ai-video-prompts` or `voiceover-and-sound`.

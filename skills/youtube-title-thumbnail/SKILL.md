@@ -2,7 +2,7 @@
 name: youtube-title-thumbnail
 description: Write YouTube titles and thumbnail briefs as one package that earns the click and keeps its promise. Gives ten titles cut to the best three, three thumbnail concepts with the words, the picture and the layout, a check that title and thumbnail say one thing in different words, and a plan to test them. Use when asked for a YouTube title, video title ideas, a thumbnail idea, thumbnail text, a clickable title, better click through rate or CTR, to fix a video with low impressions or clicks, or a cover and title for a Short or Reel. Not for the description, tags and chapters (use youtube-video-seo).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # YouTube title and thumbnail
@@ -45,6 +45,14 @@ Write ten titles across at least four of these shapes, then keep three.
 
 A story title needs a true story. If nobody fixed 40 brakes, that title is not offered.
 
+Check the ten with the script before choosing. It needs Python 3 and nothing else.
+
+```
+python scripts/check_titles.py titles.txt --search "squeaky disc brake"
+```
+
+The file holds one title a line. The script prints each title's length and its first 40 characters, fails a title over 60 characters, with more than two words in capitals or with a row of symbols, notes a title joined by "and", and with `--search` says whether the search words are there and inside the first 40. A sample to try is `assets/sample-titles.txt`.
+
 Show the top three with character counts, the shape of each and one line on why it made the cut.
 
 ## Thumbnails
@@ -77,7 +85,7 @@ Recommend one pairing and one challenger. If the channel has YouTube's test and 
 The feed shows little or no thumbnail, so the first frame does that job. Give a cover text of 2 to 5 words for the profile grid and a title that holds the search words.
 
 ## Output
-The source the package is written for, ten titles, the top three with counts and reasons, three thumbnail briefs, the pairing table, the recommended pair with a challenger and the test plan.
+The source the package is written for, ten titles, the top three with counts and reasons, three thumbnail briefs, the pairing table, the recommended pair with a challenger and the test plan. A full package with the script's output is in `references/package-example.md`.
 
 ## Works well with
 Use `video-hook-writer` so the first seconds keep the promise, `youtube-video-seo` for the description and chapters, and `video-retention-review` when clicks are good and watch time is not.

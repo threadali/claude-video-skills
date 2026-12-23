@@ -2,7 +2,7 @@
 name: voiceover-and-sound
 description: Prepare the voice over and sound for a video. Marks up the script for recording or text to speech with pace, pauses, stress and a pronunciation list, times it against the picture, and writes a sound cue sheet for music, ducking and effects with level targets. Use when asked for a voice over script, a narration script, a text to speech script, a voice for a faceless video, AI voice over direction, background music or sound effects for a video, audio levels, or to fix a voice over that sounds robotic, rushed or buried under music. Not for writing the words of the video (use short-video-scriptwriter or youtube-script-writer).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Voice over and sound
@@ -73,7 +73,7 @@ Check the mix on a phone speaker and on earphones. If a word is lost on the phon
 Music and effects come from a library whose licence covers the platform and paid use if the video will run as an ad. Write the track name, the library and the licence in the hand over. A trending sound on a social platform is often cleared for personal accounts only, so check before a business account uses it.
 
 ## Output
-The marked up script, the pronunciation list, the timing check with any lines to cut, the voice choice with what it needs, the cue sheet, the level targets and the rights list.
+The marked up script, the pronunciation list, the timing check with any lines to cut, the voice choice with what it needs, the cue sheet, the level targets and the rights list. A filled example is in `references/cue-sheet-example.md`.
 
 ## Works well with
-Take the approved frames from `video-storyboard`. Use `video-captions` to make captions from the final read and `video-pre-publish-check` before posting.
+Take the approved frames from `video-storyboard`. When the voice is recorded on camera, set up the room with `video-filming-guide` first. Use `video-captions` to make captions from the final read and `video-pre-publish-check` before posting.

@@ -2,7 +2,7 @@
 name: youtube-script-writer
 description: Write a long form YouTube video script that people watch to the end, using the BORE formula of build curiosity, open a loop, reveal slowly and end strong. Gives an outline to approve first, three openings to choose from, then the full script in rows of spoken line and what is on screen, with a payoff every 15 to 45 seconds and the runtime worked out. Use when asked for a YouTube script, YouTube video script, script for a tutorial, explainer, review, video essay or faceless YouTube channel, a script from a blog post or outline, a video intro, or to fix a script that loses viewers. Not for videos under 90 seconds (use short-video-scriptwriter).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # YouTube script writer
@@ -59,4 +59,4 @@ Deliver the main payoff in full, close the loop opened at the start, and give on
 The approved outline, the chosen opening, the full script table, the word count and runtime, the list of loops and where they close, the list of sources and anything marked for the presenter to supply. End with the three searches this video should be found for, so the title and description can use them.
 
 ## Works well with
-Start from `video-idea-finder` when there is no topic yet. Use `video-hook-writer` for more openings, `youtube-title-thumbnail` for the packaging, `youtube-video-seo` for the description and chapters, and `long-video-to-shorts` to cut Shorts from the finished video.
+Start from `video-idea-finder` when there is no topic yet. Use `video-hook-writer` for more openings, `youtube-title-thumbnail` for the packaging, `youtube-video-seo` for the description and chapters, `video-filming-guide` to set up the shoot, `video-edit-cut-list` to tighten the recording and `long-video-to-shorts` to cut Shorts from the finished video.

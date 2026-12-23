@@ -1,8 +1,8 @@
 ---
 name: long-video-to-shorts
-description: Turn one long video, podcast, webinar or interview into Shorts, Reels and TikToks worth posting. Finds the moments in a timed transcript that stand on their own, ranks them, and for each one gives the exact in and out times, a new first line, on-screen text, the crop plan for vertical, captions and a title. Use when asked to repurpose a video, cut clips from a long video or podcast, make Shorts from a YouTube video, find the best moments or highlights, clip a webinar or interview, or plan a week of short clips from one recording. Not for writing a new short from scratch (use short-video-scriptwriter).
+description: Turn one long video, podcast, webinar or interview into Shorts, Reels and TikToks worth posting. Finds the moments in a timed transcript that stand on their own, ranks them, and for each one gives the exact in and out times, a new first line, on-screen text, the crop plan for vertical, captions and a title. Use when asked to repurpose a video, cut clips from a long video or podcast, make Shorts from a YouTube video, find the best moments or highlights, clip a webinar or interview, or plan a week of short clips from one recording. Not for writing a new short from scratch (use short-video-scriptwriter) or for tightening one whole recording (use video-edit-cut-list).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Long video to Shorts
@@ -53,10 +53,10 @@ A cut must not make the speaker say something they did not mean. Keep the senten
 When asked for a plan, spread the clips so no two with the same idea run back to back, lead with the strongest, and link each to the long video. Three to five good clips from an hour is normal. Ten is a sign the bar dropped.
 
 ## What this skill does not do
-It writes the cut list and the text. A person or an editing tool makes the cuts. Nothing is posted. Lengths and safe areas change, so check each platform's current limits before export.
+It writes the cut list and the text. A person or an editing tool makes the cuts. To tighten the whole recording first, use `video-edit-cut-list`. Nothing is posted. Lengths and safe areas change, so check each platform's current limits before export.
 
 ## Output
-The ranked table, a build sheet for each chosen clip, the spans that were dropped with reasons, the posting order and the rights note.
+The ranked table, a build sheet for each chosen clip, the spans that were dropped with reasons, the posting order and the rights note. A filled sheet is in `references/clip-sheet-example.md`.
 
 ## Works well with
 Use `video-hook-writer` for a stronger first line, `video-captions` for the caption file, `youtube-video-seo` for the Short's title and description, and `video-pre-publish-check` before posting.

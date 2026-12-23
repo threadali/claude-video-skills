@@ -2,7 +2,7 @@
 name: youtube-channel-audit
 description: Audit a YouTube channel and bring it down to the one fix that matters most. Reads the channel's promise, its titles and thumbnails as a set, the openings of recent videos, retention, upload rhythm, search setup and what a viewer is asked to do next, using the channel's own numbers, then names one fix, three things that work and what to leave alone. Use when asked for a YouTube channel audit, a channel review, why a channel is not growing, why views dropped, how to grow on YouTube, a YouTube strategy check, or a review of a faceless or brand channel. Not for one video's graph (use video-retention-review).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # YouTube channel audit
@@ -37,6 +37,14 @@ Work out the median views, click rate and share watched for the channel's recent
 | Video | Views against median | Click rate against median | Share watched against median | What it tells us |
 |---|---|---|---|---|
 
+With the export saved as a CSV, the script works these out. It needs Python 3 and nothing else.
+
+```
+python scripts/channel_numbers.py videos.csv --format long
+```
+
+It needs a header row with a title column and a views column. It also reads a publish date, impressions, click rate, share watched and a format column when they are there. It prints the medians, every video against them, the winners and misses, uploads a week and the gaps between uploads. A sample to try is `assets/sample-videos.csv`. The last column of the table is yours to fill, since the script gives numbers and no reasons.
+
 ## Find the one fix
 Ask which problem, if solved, would lift the most videos. The order of the checks is the order of priority when two are close.
 
@@ -57,7 +65,7 @@ Ask which problem, if solved, would lift the most videos. The order of the check
 5. **How to tell it worked.** The number to watch and when to look, such as click rate on the next three uploads against the median.
 6. **What was not checked** and what to send so it can be.
 
-Nothing is changed on the channel. The owner makes the changes.
+Nothing is changed on the channel. The owner makes the changes. A full audit with the script's output is in `references/audit-example.md`.
 
 ## Works well with
 Send a package fix to `youtube-title-thumbnail`, an openings fix to `video-hook-writer`, a retention fix to `video-retention-review`, a topics fix to `video-idea-finder` and a search fix to `youtube-video-seo`.

@@ -2,7 +2,7 @@
 name: video-pre-publish-check
 description: Run the last check on a video before it is posted and give one verdict of publish, fix first or hold. Walks the hook, the mute test, claims and sources, captions, safe areas, length and aspect for each platform, sound levels, rights for music, footage and faces, disclosure of paid or AI generated content, and the title, thumbnail and description. Use when asked to review a video before posting, for a video QA or upload checklist, whether a Short, Reel, TikTok or YouTube video is ready, a final check on an edit, or to review a draft video and say what to fix. Not for reading results after posting (use video-retention-review).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Video pre-publish check
@@ -49,7 +49,7 @@ One row for each check with pass, fail or not checked, the time in the video whe
 | Fix first | A fault that can be fixed today, such as a caption error, a level, a safe area or a broken link |
 | Hold | A fault in claims, rights or disclosure, or a promise the video does not keep. These go to a person to decide |
 
-One "hold" outranks any number of passes. Give the verdict in the first line, then the table, then the fixes in the order to do them.
+One "hold" outranks any number of passes. Give the verdict in the first line, then the table, then the fixes in the order to do them. A filled report with a hold verdict is in `references/report-example.md`.
 
 ## Rules
 - Platform limits, safe areas and disclosure rules change. Check the platform's current help page and say the date you checked. Do not rely on a remembered number.

@@ -2,7 +2,7 @@
 name: video-idea-finder
 description: Find video ideas worth making and rank them, with a plain reason on every keep and every drop. Pulls ideas from audience questions, comments, search suggestions, the channel's own best videos and videos in the niche that beat their own channel's usual views, then scores each on pull, proof, how well it can be shown and fit. Use when asked for video ideas, content ideas for YouTube, Shorts, Reels or TikTok, what to film next, video topics for a niche, faceless channel ideas, a video content calendar or plan, or what is working in a niche right now. Not for writing the script (use short-video-scriptwriter or youtube-script-writer).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Video idea finder
@@ -62,7 +62,7 @@ Score the rest from 1 to 5 on four things.
 Rank by the total. An idea with a 1 in proof or showable does not make the list, whatever its total.
 
 ## Output
-The ranked list with scores and a one line reason for each. The dropped ideas with reasons. For the top three, a working title, the hook family that suits it and what must be filmed or gathered. Every suggestion is a proposal for the person to confirm.
+The ranked list with scores and a one line reason for each. The dropped ideas with reasons. For the top three, a working title, the hook family that suits it and what must be filmed or gathered. Every suggestion is a proposal for the person to confirm. A filled list from gathering to a week's plan is in `references/idea-list-example.md`.
 
 ## Turning the list into a week
 When asked for a plan, size it to the hours given. One main video on the strongest idea. Shorts cut from that video, not filmed apart. One cheap video built from something that already exists, such as a customer question answered on screen. Say which item to drop first if the week runs short. Three uploads kept up beat seven that stop after a month.

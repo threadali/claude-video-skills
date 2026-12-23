@@ -1,0 +1,38 @@
+# Clip sheet example
+
+A made up bike shop recorded a 24 minute workshop video on brake care. The shop owns the footage and the only speaker is its own mechanic. The clips are for Shorts and Reels, for commuters who fix their own bike. Times come from the timed transcript.
+
+## Ranked spans
+| # | In | Out | Length | First line as spoken | Idea | Score | Why it works alone |
+|---|---|---|---|---|---|---|---|
+| 1 | 6:12 | 6:41 | 29 s | If your disc brake squeals, the pads are dirty. | Squeal means dirt, and the wipe that fixes it | 14 | Opens on the cause, shows the wipe, ends on the silent wheel |
+| 2 | 13:05 | 13:38 | 33 s | Here are two pads from the same bike. | When a pad is worn out | 13 | Two pads side by side read with the sound off |
+| 3 | 19:20 | 19:52 | 32 s | Never spray lubricant near this. | Oil on a rotor ruins the pads | 11 | One warning, one reason, a clear last line |
+
+The score adds three marks out of 5, for the first line, for working with the sound off and for how much it matters to the viewer.
+
+## Dropped
+| In | Out | Reason |
+|---|---|---|
+| 2:40 | 3:30 | Starts with "as I said at the start", so it leans on earlier talk |
+| 9:15 | 10:05 | Two ideas, pad types and lever feel, with no turn in either |
+| 21:00 | 21:45 | Stops in the middle of a thought when the phone rings |
+
+Three clips passed. The list is not padded to five.
+
+## Build sheet for clip 1
+| Part | Plan |
+|---|---|
+| Trim | In at 6:12.0, out at 6:41.0. Cut 6:24.5 to 6:27.0, a pause while reaching for the rag |
+| New first line | On-screen text for the first 2 seconds, "Loud brake? It is dirt". The spoken words are not changed |
+| On-screen text | "Wipe the rotor" at 6:30, when the rag touches it |
+| Crop plan | The wide frame has the mechanic on the left and the wheel on the right. Keep the wheel and the hands. The face is lost for most of the clip, so open on 1 second of the full frame scaled down, then punch in |
+| Captions | Burned in, two lines of 3 to 5 words. Check "rotor" and "isopropyl", which automatic captions get wrong |
+| Ending | Stops on "and that is the noise gone". Then text, "Full brake guide on the channel" |
+| Title | Why your disc brake squeals and the 30 second fix, 49 characters |
+
+## Posting order
+Clip 1 first, since it is the strongest. Clip 3 next, since it is a different kind of idea. Clip 2 last. Each links to the long video.
+
+## Rights note
+Footage and voice are the shop's own. The radio is heard faintly from `19:20` to `19:52`, so clip 3 needs the music replaced or the span muted under a voice over before posting.

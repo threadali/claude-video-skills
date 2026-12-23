@@ -1,6 +1,6 @@
 ---
 name: video-captions
-description: Make captions and subtitles people can read. Writes or cleans a subtitle file from a transcript, sets the burned in caption style for Shorts, Reels and TikTok with safe areas, and checks an SRT with a script for long lines, captions that flash by, overlaps and reading speed. Use when asked for captions, subtitles, an SRT file, closed captions for YouTube, burned in or animated captions, caption style for a Reel or TikTok, to fix auto captions, to sync or split subtitles, or to translate captions. Not for writing the script itself (use short-video-scriptwriter).
+description: Make captions and subtitles people can read. Writes or cleans a subtitle file from a transcript, sets the burned in caption style for Shorts, Reels and TikTok with safe areas, and checks an SRT with a script for long lines, captions that flash by, overlaps and reading speed. Use when asked for captions, subtitles, an SRT file, closed captions for YouTube, burned in or animated captions, caption style for a Reel or TikTok, to fix auto captions, to sync or split subtitles, or to translate captions. Not for the post text that sits under a photo or video, and not for writing the script (use short-video-scriptwriter).
 metadata:
   version: 1.0.0
 ---

@@ -2,7 +2,7 @@
 name: video-hook-writer
 description: Write video hooks that stop the scroll without lying. Gives six hooks for one idea, one from each hook family, each with the spoken line, the first frame and the on-screen text, tests them and names the best two. Use when asked for video hooks, hook ideas, a viral hook, the first 3 seconds of a Short, Reel or TikTok, a YouTube intro hook, an opening line for a video, scroll stopping hooks, or to fix a weak hook or a video people swipe away from. Not for the full script (use short-video-scriptwriter or youtube-script-writer).
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Video hook writer
@@ -50,7 +50,7 @@ Each hook gets a yes or no on five tests. A hook with a no on test 1 or 2 is dro
 | 5 | Agrees | The spoken line, first frame and text make one promise |
 
 ## Output
-A table with one row for each hook, showing family, spoken line, first frame, on-screen text, word count and the five test results. Then the best two with one line each on why, and the source needed for any number. Offer to hand the chosen hook to a script.
+A table with one row for each hook, showing family, spoken line, first frame, on-screen text, word count and the five test results. Then the best two with one line each on why, and the source needed for any number. Offer to hand the chosen hook to a script. A filled table with a skipped family and two failed hooks is in `references/hook-example.md`.
 
 ## Fixing a weak hook
 Find which fault it has before rewriting.
