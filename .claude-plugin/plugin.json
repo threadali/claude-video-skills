@@ -1,7 +1,7 @@
 {
   "name": "scroll-stopper-video",
-  "description": "Make short videos that stop the scroll with Claude video skills and agents for YouTube Shorts, Reels and TikTok scripts, hooks, storyboards, animated explainers, captions and YouTube SEO.",
-  "version": "0.2.0",
+  "description": "Make short videos that stop the scroll with Claude video skills and agents for YouTube Shorts, Reels and TikTok scripts, hooks, storyboards, filming, editing cut lists, animated explainers, captions and YouTube SEO.",
+  "version": "0.3.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/threadali/scroll-stopper-video-claude-skills",
   "repository": "https://github.com/threadali/scroll-stopper-video-claude-skills",
   "license": "MIT",
-  "keywords": ["youtube shorts", "instagram reels", "tiktok", "short form video", "video script", "youtube script", "video hooks", "storyboard", "explainer video", "motion graphics", "ai video prompts", "voice over", "captions", "subtitles", "youtube seo", "youtube title", "thumbnail", "audience retention", "content repurposing", "faceless youtube"]
+  "keywords": ["youtube shorts", "instagram reels", "tiktok", "short form video", "video script", "youtube script", "video hooks", "storyboard", "explainer video", "ai video prompts", "voice over", "captions", "subtitles", "video editing", "remove filler words", "talking head video", "youtube seo", "youtube title", "thumbnail", "audience retention", "youtube channel audit", "content repurposing", "faceless youtube"]
 }
