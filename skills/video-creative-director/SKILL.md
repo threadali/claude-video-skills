@@ -1,6 +1,6 @@
 ---
 name: video-creative-director
-description: Act as the creative director for a video. Turns a chosen script or a reference video into visual direction, with a beat sheet of shots, on-screen text, caption style, transitions and audio, a look in five fields, a colour set, 3 to 5 signature moves and three direction options to pick from. Learns the style of a reference video without copying its footage. Use when asked for creative direction, a beat sheet, a shot list, an edit plan, a video style or look and feel, a video brief for an editor, "make it like this video", a reference breakdown, pacing and cuts, or a review of a draft video. Not for writing the words (use short-video-scriptwriter or youtube-script-writer).
+description: Act as the creative director for a video. Turns a chosen script or a reference video into visual direction, with a beat sheet of shots, on-screen text, caption style, transitions and audio, a look in five fields, a colour set, 3 to 5 signature moves and three direction options to pick from. Learns the style of a reference video without copying its footage. Use when asked for creative direction, a beat sheet, an edit plan, a video style or look and feel, a video brief for an editor, "make it like this video", a reference breakdown, or pacing and cuts. Not for writing the words (use short-video-scriptwriter or youtube-script-writer).
 metadata:
   version: 1.1.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: short-video-scriptwriter
-description: Write a short video script for YouTube Shorts, Instagram Reels, TikTok, LinkedIn or X, 15 to 90 seconds long, as timed rows of spoken line, on-screen text and shot keywords, with an honest hook in the first 2 seconds, a payoff by second 15 and a loop or one call to action. Always returns 3 options and checks the timing with a script. Use when asked for a Shorts script, Reel script, TikTok script, short form video script, viral video script, voice over script for a short, a script from a blog post or to fix a short that people swipe away. Not for videos over 90 seconds (use youtube-script-writer) or for the visual direction (use video-creative-director).
+description: Write a short video script for YouTube Shorts, Instagram Reels, TikTok, LinkedIn or X, 15 to 90 seconds long, as timed rows of spoken line, on-screen text and shot keywords, with an honest hook in the first 2 seconds, a payoff by second 15 and a loop or one call to action. Always returns 3 options and checks the timing with a script. Use when asked for a Shorts script, Reel script, TikTok script, short form video script, viral video script, voice over script for a short, a script from a blog post, or to rewrite a short script that runs too long. Not for videos over 90 seconds (use youtube-script-writer) or for the visual direction (use video-creative-director).
 metadata:
   version: 1.1.0
 ---
