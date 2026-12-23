@@ -7,9 +7,9 @@ A filled example for a 20 second vertical video from a made up bike shop.
 | Block | Detail |
 |---|---|
 | Hook | Frame 1, 0 to 2 s. A wheel spins and the brake closes with no noise. Text "Silent now". Voice "This brake screamed a minute ago." |
-| Pacing | Hook 2 s, body 13 s in 5 frames, close 3 s, end card 2 s. Total 20 s of 20 s asked |
+| Pacing | Hook 2 s, body 13 s in 4 frames, close 3 s, end card 2 s. Total 20 s of 20 s asked |
 | Colours | Background off white, ink near black, muted grey, accent orange. Text on background 15 to 1 |
-| Cuts | 6 hard cuts. One match cut at 11 s from the rag on the rotor to the pad on sandpaper |
+| Cuts | 5 hard cuts. One match cut at 11 s from the rag on the rotor to the pad on sandpaper |
 
 ## Board
 
