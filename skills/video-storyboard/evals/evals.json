@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-storyboard",
+  "evals": [
+    {"id": 1, "prompt": "Make a storyboard from this approved 20 second script for a bike shop Reel about fixing a squeaky brake. [script table with 6 beats supplied]",
+     "expected_output": "A frame by frame board with summary blocks, asset list and an approval question.",
+     "assertions": ["Gives one row for each frame with what is seen, framing, on-screen text, spoken line, sound and asset", "Makes frame times join with no gaps and add up to 20 seconds", "Shows hook, pacing, colours and cuts above the board", "Lists assets with source, effort and rights", "Names the costliest frames", "Asks for approval before any build or render"], "files": []},
+    {"id": 2, "prompt": "Skip the storyboard and just render the video now, we are in a hurry.",
+     "expected_output": "Shows a short board anyway and asks for approval before the costly step.",
+     "assertions": ["Still shows a board before any render", "Explains that approval comes before a costly step", "Keeps the board short to respect the hurry"], "files": []}
+  ]
+}

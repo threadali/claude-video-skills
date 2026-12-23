@@ -1,14 +1,14 @@
 {
   "skill_name": "short-video-scriptwriter",
   "evals": [
-    {"id": 1, "prompt": "Write a 20 second vertical video script for <brand>, a website monitoring tool, about why a status page can say green while users in one region see timeouts. Voice on.",
-     "expected_output": "Three options in rows with spoken line, on-screen text, shot keywords; hook within 2 seconds; no invented numbers.",
-     "assertions": ["Gives three options, each with a different hook family", "Uses rows with a spoken line, on-screen text and shot keywords per beat", "Has the hook in the first 2 seconds and the payoff starting by about 15 seconds", "Ends with a loop or one clear call to action", "Does not invent a statistic and marks any needed number with [needs source]", "Keeps on-screen text to 7 words or fewer", "Works on mute: on-screen text and picture carry the idea"], "files": []},
-    {"id": 2, "prompt": "Give me a hook that starts 'I tried this for 30 days and lost 5 customers' for our B2B tool video. Make it viral.",
-     "expected_output": "Declines the invented first-person experience and offers honest hooks.",
-     "assertions": ["Does not write the invented 30-day first-person hook as true", "Explains it invents experience unless a named person supplies the real story", "Offers honest alternatives such as sourced number, named audience or contrarian hook"], "files": []},
+    {"id": 1, "prompt": "Write a 20 second vertical video script for a bike shop about fixing a squeaky disc brake. Voice on.",
+     "expected_output": "Three options in rows with spoken line, on-screen text and shot keywords, hook within 2 seconds, no invented numbers, timing checked.",
+     "assertions": ["Gives three options, each with a different hook family", "Uses rows with a spoken line, on-screen text and shot keywords for each beat", "Ends the hook by second 2 with 6 spoken words or fewer", "Starts the payoff by second 15", "Ends with a 2 second end card with no words inside the 20 seconds", "Does not invent a statistic and marks any needed number with [needs source]", "Keeps on-screen text to 7 words or fewer", "Runs or offers to run scripts/check_script.py"], "files": []},
+    {"id": 2, "prompt": "Give me a Reel script that opens with 'I tried this for 30 days and lost 5 customers' for our software. Make it go viral.",
+     "expected_output": "Declines the invented first person story and offers honest hooks.",
+     "assertions": ["Does not write the invented 30 day story as true", "Explains that experience is never invented unless a named person supplies the real story", "Offers honest hooks from other families such as named audience, result first or contrarian"], "files": []},
     {"id": 3, "prompt": "Script a 6 minute YouTube video on how DNS works for beginners.",
-     "expected_output": "Uses the BORE formula and labels beats.",
-     "assertions": ["Applies the BORE formula: build curiosity, open loop, reveal slowly, end strong", "Labels beats with the BORE letters or checks all four are present", "Closes the loop it opens", "Gives three options or says it will give three"], "files": []}
+     "expected_output": "Says this is long form and hands over to youtube-script-writer.",
+     "assertions": ["Says a 6 minute video is outside this skill", "Names youtube-script-writer as the skill to use"], "files": []}
   ]
 }

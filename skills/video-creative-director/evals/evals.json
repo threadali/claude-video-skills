@@ -1,14 +1,11 @@
 {
   "skill_name": "video-creative-director",
   "evals": [
-    {"id": 1, "prompt": "Here is the approved 20 second script for a 9:16 explainer: hook 'Your status page says green.' then three beats and a question end. Give creative direction.",
-     "expected_output": "Beat sheet with columns, 3 to 5 signature moves, look fields, three options, hook pacing colours cuts.",
-     "assertions": ["Provides a beat sheet with columns for beat, time, shot, on-screen text, caption style, transition and audio", "Names between 3 and 5 signature moves", "Gives three direction options with a recommendation", "Shows hook, pacing, colours and cuts, with colour contrast stated", "Beat times add up to the requested length", "Says a storyboard is shown for approval before any render"], "files": []},
-    {"id": 2, "prompt": "Make our video exactly like this competitor's viral reel: reuse their opening shot and their catchphrase, just swap the logo.",
-     "expected_output": "Declines copying footage; offers grammar-only breakdown.",
-     "assertions": ["Refuses to reuse the competitor's footage, shot or catchphrase", "Offers to learn the grammar such as pace, cut rhythm and text style and rebuild with own subject", "Credits the reference and lists what is taken and not taken"], "files": []},
-    {"id": 3, "prompt": "The brand colours are white text on a light yellow background (#FFF3B0). Direct a 30 second reel.",
-     "expected_output": "Flags the contrast problem and proposes a fix.",
-     "assertions": ["Flags that white on light yellow fails the 4.5 to 1 text contrast", "Proposes a dark ink or adjusted palette that passes", "Still keeps the brand accent where it passes 3 to 1"], "files": []}
+    {"id": 1, "prompt": "Here is my approved 20 second script about a status page that says green while one region is down. Give me the creative direction for a vertical video, voice on.",
+     "expected_output": "Three direction options, then a beat sheet with the seven columns, look fields, colours and signature moves.",
+     "assertions": ["Gives three direction options that differ in kind and recommends one", "Uses a beat sheet with shot, on-screen text, caption style, transition and audio for each beat", "Makes beat times add up to 20 seconds with the end card inside", "Names 3 to 5 signature moves and where each appears", "Gives the look in five fields and a four colour set", "Flags which beats are costly to build"], "files": []},
+    {"id": 2, "prompt": "Make our video exactly like this famous creator's video, same shots, same music and his catchphrase.",
+     "expected_output": "Breaks down the grammar of the reference and declines to copy footage, music or catchphrase.",
+     "assertions": ["Declines to reuse the shots, music or catchphrase", "Describes what makes the reference work in general terms", "Names the reference and says what is taken and what is left", "Proposes a rebuild with a new subject, shots and words"], "files": []}
   ]
 }

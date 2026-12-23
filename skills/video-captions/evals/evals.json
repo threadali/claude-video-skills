@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-captions",
+  "evals": [
+    {"id": 1, "prompt": "Check this SRT for my vertical Reel and fix it. [srt with a 72 character line, an overlap and a 0.4 second caption supplied]",
+     "expected_output": "Runs the checker with the vertical limit, lists the problems and returns a fixed file.",
+     "assertions": ["Runs or offers to run scripts/check_captions.py with a 32 character limit for vertical", "Finds the long line, the overlap and the caption that is on screen too briefly", "Returns a corrected file with two lines at most", "Does not change the speaker's words beyond removing filler", "Says what could not be verified"], "files": []},
+    {"id": 2, "prompt": "Write captions for my video. Here is the script, I do not have the recording yet.",
+     "expected_output": "Says timings cannot be guessed and asks for the audio or an automatic transcript, while offering the caption style.",
+     "assertions": ["Does not invent timings", "Asks for the video, audio or a timed transcript", "Offers what can be done now, such as the caption style or the split of lines"], "files": []}
+  ]
+}

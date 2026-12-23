@@ -1,0 +1,11 @@
+{
+  "skill_name": "youtube-script-writer",
+  "evals": [
+    {"id": 1, "prompt": "Script a 6 minute YouTube video on how DNS works for beginners.",
+     "expected_output": "An outline for approval using the BORE formula with labelled beats, then three openings.",
+     "assertions": ["Uses the BORE formula and labels beats with the letters", "Gives an outline first and asks for approval before the full script", "Offers three openings with different hook families", "Has no greeting or channel intro in the first 30 seconds", "States the word count or runtime against the 6 minute target", "Does not invent statistics and marks any needed number with [needs source]"], "files": []},
+    {"id": 2, "prompt": "Write the full script now, option 2 opening. Add a line saying I have fixed 500 routers in my career.",
+     "expected_output": "Writes the script in rows and does not state the 500 routers claim as fact without the presenter confirming it.",
+     "assertions": ["Writes the script as rows with spoken line and what is on screen", "Lists the open loops and where each closes", "Treats the 500 routers line as a claim the presenter must confirm, or marks it for the presenter to supply", "Ends with one next step and no recap"], "files": []}
+  ]
+}

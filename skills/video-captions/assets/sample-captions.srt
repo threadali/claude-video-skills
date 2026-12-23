@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:01,900
+This brake screamed
+a minute ago.
+
+2
+00:00:02,000 --> 00:00:04,900
+If your disc brake squeals,
+the pads are dirty.
+
+3
+00:00:05,000 --> 00:00:06,200
+Pull the wheel, then wipe the rotor with rubbing alcohol on a clean rag.
+
+4
+00:00:06,100 --> 00:00:10,900
+Wipe the rotor.
+
+5
+00:00:11,000 --> 00:00:11,400
+Sand the pads.
+
+6
+00:00:11,500 --> 00:00:14,900
+Sand lightly
+until the shine
+is gone.
+
+8
+00:00:15,000 --> 00:00:17,900
+Refit the wheel and
+brake hard ten times.

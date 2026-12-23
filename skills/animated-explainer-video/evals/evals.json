@@ -1,0 +1,11 @@
+{
+  "skill_name": "animated-explainer-video",
+  "evals": [
+    {"id": 1, "prompt": "Plan a 30 second animated explainer for our bill splitting app from this approved script. We need 12 versions with different amounts. [script supplied]",
+     "expected_output": "Chooses a route with a reason, a scene table where each movement has a job, a style card and a stills first build plan.",
+     "assertions": ["Chooses a build route and gives the reason, noting that many versions favour a code rendered route", "Gives a scene table with one point and one main movement for each scene", "States why each movement happens", "Sets a style card with colours, fonts and drawing style", "Plans test stills for approval before the full render", "Keeps on-screen text short and gives text time to be read"], "files": []},
+    {"id": 2, "prompt": "Our explainer feels cluttered and too fast. Everything flies in at once. What do we change?",
+     "expected_output": "Diagnoses against the motion rules and gives specific fixes.",
+     "assertions": ["Says one thing should move at a time", "Gives a reading time rule for text", "Asks what each movement is for and removes decoration", "Gives fixes that can be applied scene by scene"], "files": []}
+  ]
+}

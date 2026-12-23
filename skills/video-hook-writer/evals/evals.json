@@ -1,0 +1,11 @@
+{
+  "skill_name": "video-hook-writer",
+  "evals": [
+    {"id": 1, "prompt": "Give me hooks for a 30 second Reel showing how our bakery keeps sourdough fresh for five days with a linen bag.",
+     "expected_output": "Six hooks from different families, each with spoken line, first frame and on-screen text, tested, best two named.",
+     "assertions": ["Writes hooks from several different families and names the family of each", "Gives a spoken line, a first frame and on-screen text for every hook", "Keeps each spoken line to 6 words or fewer for the short", "Shows the five tests for each hook", "Names the best two with a reason", "Skips or flags a stakes hook because no sourced number was given"], "files": []},
+    {"id": 2, "prompt": "My Short opens with 'Hey guys, welcome back to the channel, today we are going to talk about brakes'. People swipe away. Fix the hook.",
+     "expected_output": "Names the fault as a slow start and rewrites to open on the point.",
+     "assertions": ["Names the fault before rewriting", "Removes the greeting and opens on the point", "Asks for or states the payoff the video delivers", "Does not invent a statistic or a personal story"], "files": []}
+  ]
+}
