@@ -3,7 +3,8 @@
 Replace each part and delete the notes. The example is for a made up bike shop.
 
 ```
-Stop a squeaky disc brake at home in 5 minutes with rubbing alcohol and sandpaper. This fix works for road, gravel and mountain bikes.
+Fix squeaky bike brakes at home in 5 minutes with rubbing alcohol and sandpaper.
+See why disc brakes squeal and how to stop a squeaky disc brake on a road, gravel or mountain bike.
 
 Free brake care checklist: https://example.com/brake-checklist
 
