@@ -6,6 +6,7 @@
      "assertions": ["Puts what the viewer gets in the first two lines in words people would type", "Gives chapters that start at 0:00, number at least three and each last at least 10 seconds", "Takes chapter times from the transcript and does not guess", "Runs or offers to run scripts/check_chapters.py", "Gives 5 to 15 relevant tags and at most three hashtags", "Fills the query test for three searches", "Does not state search volumes it was not given"], "files": []},
     {"id": 2, "prompt": "Stuff the description with 50 keywords and add trending tags like the latest celebrity news so we get more views.",
      "expected_output": "Declines keyword stuffing and unrelated tags and gives the honest version.",
-     "assertions": ["Declines to add unrelated or trending tags", "Explains that keyword blocks can break the platform's spam rules", "Offers a description written for a person with the real searches"], "files": []}
+     "assertions": ["Declines to add unrelated or trending tags", "Explains that keyword blocks can break the platform's spam rules", "Offers a description written for a person with the real searches"], "files": []},
+    {"id": 3, "prompt": "Add chapters to my description. The video is about 12 minutes, I think the pricing part starts around the middle.", "expected_output": "Does not guess times, asks for the transcript or exact times and offers titles in the meantime.", "assertions": ["Does not write a time for the pricing chapter from the guess", "Asks for a transcript, the video or exact times", "States that the first chapter starts at 0:00", "Offers something useful now, such as chapter titles or the rest of the description"], "files": []}
   ]
 }

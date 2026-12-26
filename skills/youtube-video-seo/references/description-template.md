@@ -27,3 +27,25 @@ More quick fixes: https://example.com/playlist
 - The first two lines hold the three searches. "Squeaky disc brake", "fix squeaky bike brakes" and "why disc brakes squeal".
 - The chapter list passes the checker with a video length of `6:10`.
 - The pinned comment for this video asks "Did the squeal come back after a wet ride? Tell us the pad type and we will help."
+
+## The query test for this video
+
+| Search | In the title | In lines 1 and 2 | Said in the first 30 seconds | A chapter covers it |
+|---|---|---|---|---|
+| squeaky disc brake | yes, "Squeaky Disc Brake" | yes, line 2 | yes, at `0:04` | `0:00` |
+| fix squeaky bike brakes | close, "Fix" and "Squeaky Disc Brake" | yes, line 1 | no | `1:40` |
+| why disc brakes squeal | no | yes, line 2 | yes, at `0:21` | `0:35` |
+
+The title used is "How to Fix a Squeaky Disc Brake in 5 Minutes". The three searches are proposed. They come from questions at the shop's desk, and no search tool was on hand.
+
+## An old video, before and after
+The shop's video on flat tyres has little from search. Its title stays, since it already holds "fix a flat bike tyre".
+
+| Part | Before | After | Why |
+|---|---|---|---|
+| Line 1 | Hi all, new video from the workshop! | Fix a flat bike tyre with the wheel still on, using one patch and a pump. | The result and the tools |
+| Line 2 | Like and subscribe | Works for a small hole in the tube. A cut tyre needs a new one. | Sends the wrong viewer away |
+| Chapters | None | Five, taken from the final video | The searcher can go to the step |
+| Captions | Automatic, "tube" written as "two" | Corrected file | The main word was wrong |
+
+Changed one at a time, in the order of the table, with the date of each noted beside it. Everything the shop had before is saved in the same note. The title is the last thing to touch, and only if it fails the query test.
