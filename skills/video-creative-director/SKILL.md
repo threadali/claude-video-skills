@@ -116,7 +116,7 @@ One row a beat, with these columns in this order.
 Pacing, transitions, how to direct each layer and the full tick list are in `references/direction-craft.md`. A worked sheet is in `references/beat-sheet.md`.
 
 - Hook first. Open on the point within 2 seconds in a short and within 10 in a long video. Never a greeting, a logo hold or a still screenshot.
-- Do not use the same figure, shot type or transition in two beats in a row.
+- Do not use the same figure, shot type or noticeable transition in two beats in a row. The hard cut may repeat.
 - Design for mute first, then add sound.
 - Say which beats are costly to build, so the person can trim before the render.
 - Check platform length, aspect and the brand's do not use list before handing over.
