@@ -51,3 +51,27 @@ Add chapters so people who skip land on step 1 at `0:41` and on the adjuster at 
 
 ## Not checked
 Click rate and impressions, which were not sent. Traffic sources. Whether the spike is replays or skips, which the curve alone cannot tell apart.
+
+# Second example, a Short read from a screenshot
+
+The same made up channel posted a 24 second Short, "Why your chain skips". The owner sent a screenshot of the curve, the script and the usual numbers for its last eight Shorts. All values were read by eye and are rounded to the nearest five.
+
+**The answer in one line.** People chose to watch and then left at second 9, right after the answer was given, so hold back how to check the chain until after the cause.
+
+| Number | This Short | Usual for the last eight |
+|---|---|---|
+| Viewed and not swiped away | 75% | 70% |
+| Average share watched | 55% | 75% |
+
+| Time | What happened | Line or picture at that time | Likely reason | Confidence |
+|---|---|---|---|---|
+| 0:00 to 0:02 | Holds | "Your chain skips under load." Close shot of a chain jumping a tooth | The first frame shows the fault itself | likely |
+| 0:09 to 0:12 | Falls by about 30 points | "It is worn. That is all it is." | The question of the title is settled and nothing new is opened | possible |
+| 0:12 to 0:22 | Steady slide | The speaker explains what chains are made of, one still shot | Extra to the title, one picture for ten seconds | possible |
+
+- **Main shape.** A cliff. The viewed share is above the usual, so the first frame and the first line stay as they are.
+- **One change for the next Short.** Follow the answer in the same breath with the next question, such as "Here is how to tell in ten seconds", and show that check. The number to watch is the average share watched, now 55 percent.
+- **Keep.** Opening on the fault in close up.
+- **Do not change yet.** The length. With the middle fixed, 24 seconds may be right.
+- **For the live Short.** Pin a comment that says how to check a chain for wear, and link the long video that shows it.
+- **Not checked.** Replays, which cannot be told from a screenshot this size, and traffic sources, which were not sent.

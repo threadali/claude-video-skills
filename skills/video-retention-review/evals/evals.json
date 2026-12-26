@@ -6,6 +6,9 @@
      "assertions": ["Compares with the channel's own usual numbers and not a general benchmark", "Names the early drop as the biggest loss", "Ties the step at 4:10 to the line said at that time in the transcript", "Marks reasons with a confidence level", "Ends with one change for the next video", "Says what can still be fixed on the live video"], "files": []},
     {"id": 2, "prompt": "Why did my last video flop? Tell me what went wrong with the retention.",
      "expected_output": "No data was given, so it asks for the export and does not invent findings.",
-     "assertions": ["Does not invent retention numbers or findings", "Says exactly what to export and where to find it", "Asks for the transcript and past videos to compare"], "files": []}
+     "assertions": ["Does not invent retention numbers or findings", "Says exactly what to export and where to find it", "Asks for the transcript and past videos to compare"], "files": []},
+    {"id": 3, "prompt": "My 30 second Short got 80 percent viewed and 20 percent swiped away, my best ever, but people only watch 45 percent of it. My usual is 70 percent. Script: 'Cold brew goes bitter for one reason. You steeped it too long. Twelve hours, that is it. Coffee was first grown in Ethiopia and there are two main species...'",
+     "expected_output": "Says the opening works, places the loss after the answer in the middle and gives one change that can be checked.",
+     "assertions": ["Reads viewed against swiped away before the average share watched", "Says the first frame and first line are not the problem", "Quotes the line where the answer is complete or the tangent starts", "Marks the reason as likely, possible or a guess", "Gives one change with the number that will show whether it worked"], "files": []}
   ]
 }
