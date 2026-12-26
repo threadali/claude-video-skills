@@ -21,7 +21,7 @@ REPO_OF = {
     "inbox-ready-email": "claude-email-marketing",
     "press-worthy-pr": "claude-digital-pr",
     "pipeline-full-sales": "claude-sales-skills",
-    "measured-analytics": "claude-ga4-analytics",
+    "measured-analytics": "claude-tracking-analytics",
     "pixel-perfect-design": "claude-design-skills",
     "ship-it-webdev": "claude-web-dev",
     "fast-lane-performance": "claude-page-speed",
