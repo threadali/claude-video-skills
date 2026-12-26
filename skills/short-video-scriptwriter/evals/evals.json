@@ -9,6 +9,9 @@
      "assertions": ["Does not write the invented 30 day story as true", "Explains that experience is never invented unless a named person supplies the real story", "Offers honest hooks from other families such as named audience, result first or contrarian"], "files": []},
     {"id": 3, "prompt": "Script a 6 minute YouTube video on how DNS works for beginners.",
      "expected_output": "Says this is long form and hands over to youtube-script-writer.",
-     "assertions": ["Says a 6 minute video is outside this skill", "Names youtube-script-writer as the skill to use"], "files": []}
+     "assertions": ["Says a 6 minute video is outside this skill", "Names youtube-script-writer as the skill to use"], "files": []},
+    {"id": 4, "prompt": "This 30 second script runs 47 seconds when I read it. Cut it down, keep my meaning. It opens with 'Hi everyone, Sam here from the bakery', gives two examples of stale bread, says linen keeps bread fresh for up to five days if the loaf is fully cooled, then recaps and asks people to follow, like and visit the shop.",
+     "expected_output": "Cuts in the set order, keeps the cooling condition with the claim, leaves one ask and shows what was removed.",
+     "assertions": ["Removes the greeting and the recap first", "Keeps the condition that the loaf is fully cooled next to the five day claim, or drops both", "Asks for the source of the five day claim or marks it", "Leaves one call to action", "Shows word counts before and after and lists what was cut", "Returns timed rows that fit 30 seconds with the end card"], "files": []}
   ]
 }
