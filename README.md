@@ -288,7 +288,7 @@ All sets install the same way and work together. The hub that lists them all is 
 | [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
 | [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
 | [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimisation |
-| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and tracking |
+| [Measured](https://github.com/threadali/claude-tracking-analytics) | Analytics and tracking |
 | [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing |
 | [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
 | [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Sales |
