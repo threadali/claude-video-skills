@@ -34,6 +34,30 @@ A filled example for a 20 second vertical video from a made up bike shop.
 
 Costliest frames are 6 and 1. Frame 6 needs a second person and a safe street. Frame 1 needs a wheel stand.
 
+| Frame | Cheaper version that keeps the point |
+|---|---|
+| 6 | The mechanic brakes hard on the shop's own yard, medium shot from the side, no second rider |
+| 1 | The bike turned upside down on the floor, close on the caliper so the floor is not seen |
+
+## Continuity notes
+- The rotor is dirty in frames 2 and 3 and clean from the end of frame 4. It is clean in frame 1 as well, which shows the result.
+- Blue gloves in frames 3, 4 and 5. Bare hand in frame 1.
+- Window light from the left in every bench frame. Frame 6 is filmed the same afternoon.
+
+## Shoot order
+
+| Setup | Frames | Place | Light | People and props | Order on the day |
+|---|---|---|---|---|---|
+| A | 2, 3, 4, 5 | Bench | Window, left | Mechanic, rag, alcohol, sandpaper | 1st, since the rotor has to start dirty |
+| B | 1 | Wheel stand | Window, left | Mechanic, clean brake | 2nd, since the brake must be silent by then |
+| C | 6 | Quiet street | Afternoon | Rider with consent | 3rd |
+
+Frame 1 is seen first and filmed after the fix, because the silent wheel has to be real. Film the squeal before setup A as a spare sound.
+
+## Open questions
+- Is the rider in frame 6 a customer or staff. Staff is simpler, since consent is easy to get.
+- Which music licence does the shop hold. The board assumes none yet.
+
 ## Change log
 
 | Round | Change | Asked by |
