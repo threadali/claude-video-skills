@@ -1,5 +1,7 @@
 # The tick list for the seven checks
 
+The working numbers here are starting values. Change them when your own results point elsewhere.
+
 Look at the channel signed out, on a phone and on a computer, since the two show different parts. Read titles as text, not at a glance. Watch the videos named below. Each line gives what to look for, what counts as a problem and the fix.
 
 ## Before you start, what to open

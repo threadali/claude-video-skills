@@ -1,5 +1,7 @@
 # Board checks
 
+The working numbers here are starting values. Change them when your own results point elsewhere.
+
 Tick each line after looking at the rows and not from memory. Name the frame that fails and give the changed row.
 
 ## Times

@@ -1,5 +1,7 @@
 # Script checks
 
+The working numbers here are starting values. Change them when your own results point elsewhere.
+
 Run these on every option. The checker script covers the timing rows. The rest need a person's eye. Quote the line that fails and give the new line beside it.
 
 | Check | Pass |

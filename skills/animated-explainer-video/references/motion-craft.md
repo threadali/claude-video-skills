@@ -1,5 +1,7 @@
 # Motion craft
 
+The working numbers here are starting values. Change them when your own results point elsewhere.
+
 ## Easing by job
 
 | The thing | Eases like this | Why |

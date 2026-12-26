@@ -53,7 +53,7 @@ Never invent a number or a finding for a public only audit. Say in the first lin
 Bad comparisons cause bad advice, so do this before reading anything.
 
 - [ ] **Split the formats.** Long videos, Shorts and live streams each get their own table.
-- [ ] **Leave out videos that are too young.** A video from this week has not had its chance. Use only videos at least 28 days old for views, or compare every video on its first 28 days when the export allows it.
+- [ ] **Leave out videos that are too young.** A video from this week has not had its chance. As a starting value, use only videos at least 28 days old for views, or compare every video on its first 28 days when the export allows it.
 - [ ] **Watch the age effect.** An old search video has had years to collect views. Judge a new one against videos of a similar age.
 - [ ] **Mark the odd ones.** Paid promotion, a mention by a large channel, a news event or a video embedded on a busy site. Keep them in the table, leave them out of the lesson.
 - [ ] **Read click rate with impressions.** YouTube says it is natural for click rate to be lower when a video gets a lot of impressions, such as on the home page ([help page](https://support.google.com/youtube/answer/7628154), read 26 December 2026). A lower rate on ten times the impressions is a success.

@@ -48,7 +48,7 @@ When the script and the transcript disagree, trust the transcript, since it is w
 ## Compare with the channel, not with the internet
 There is no retention number that is good everywhere. A 12 minute tutorial and a 30 second Short behave differently, and so do channels. Judge this video against the channel's own median for the same format and length. Say plainly when there are too few past videos to compare.
 
-- [ ] **Like with like.** Same format, and a length within about a third of this one. A wider spread makes the midpoint and the end useless.
+- [ ] **Like with like.** Same format, and a length within about a third of this one, as a starting value. A wider spread makes the midpoint and the end useless.
 - [ ] **Median, not average.** One hit pulls an average up.
 - [ ] **Similar traffic.** People who find a video on the home feed may leave sooner than people who know the channel. When the sources differ a lot, say it beside the gap.
 - [ ] **Same age.** Compare the first weeks with the first weeks when the data allows.

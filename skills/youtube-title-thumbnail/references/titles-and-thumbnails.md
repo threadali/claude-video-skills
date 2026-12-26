@@ -1,5 +1,7 @@
 # Titles and thumbnails, methods and tick list
 
+The working numbers here are starting values. Change them when your own results point elsewhere.
+
 The examples use a made up bike shop. Numbers in them are illustrative.
 
 ## Title shapes, when they work and how they fail
