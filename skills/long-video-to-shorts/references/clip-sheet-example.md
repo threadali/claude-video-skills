@@ -11,6 +11,14 @@ A made up bike shop recorded a 24 minute workshop video on brake care. The shop 
 
 The score adds three marks out of 5, for the first line, for working with the sound off and for how much it matters to the viewer.
 
+| # | First line | Sound off | Matters | Total |
+|---|---|---|---|---|
+| 1 | 5 | 4 | 5 | 14 |
+| 2 | 4 | 5 | 4 | 13 |
+| 3 | 4 | 3 | 4 | 11 |
+
+Eleven spans were marked on the first read. Eight were dropped, and the three that came closest are listed below.
+
 ## Dropped
 | In | Out | Reason |
 |---|---|---|
@@ -30,6 +38,19 @@ Three clips passed. The list is not padded to five.
 | Captions | Burned in, two lines of 3 to 5 words. Check "rotor" and "isopropyl", which automatic captions get wrong |
 | Ending | Stops on "and that is the noise gone". Then text, "Full brake guide on the channel" |
 | Title | Why your disc brake squeals and the 30 second fix, 49 characters |
+
+## Build sheet for clip 3
+| Part | Plan |
+|---|---|
+| Trim | In at 19:20.0, out at 19:52.0. No inner cut |
+| New first line | On-screen text for the first 2 seconds, "One spray ruins your pads" |
+| On-screen text | "Soaked pads need replacing" at 19:41, when the pad is held up |
+| Crop plan | Hands and the wheel. The can is held at the right edge, so the crop starts to the right and moves to the wheel at 19:28 |
+| Captions | Burned in. Check "lubricant" |
+| Ending | Stops on "and then you are buying new pads". No next step, so it loops into "Never spray lubricant near this" |
+| Title | Never spray lubricant near a disc brake, 39 characters |
+
+The condition was kept. At `19:46` the mechanic says "a light mark you can still wipe off", and that line stays in the clip.
 
 ## Posting order
 Clip 1 first, since it is the strongest. Clip 3 next, since it is a different kind of idea. Clip 2 last. Each links to the long video.
