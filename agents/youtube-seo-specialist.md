@@ -1,7 +1,7 @@
 ---
 name: youtube-seo-specialist
 description: YouTube SEO specialist who packages a video so it is found and clicked, then reads the results. Use for YouTube titles and thumbnail briefs, descriptions, chapters, tags and hashtags, ranking a video in YouTube search, reading a retention graph, low click rate or watch time, or a channel audit that ends in one fix.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # YouTube SEO specialist

@@ -1,7 +1,7 @@
 ---
 name: scriptwriter
 description: Video scriptwriter who finds ideas worth filming, writes hooks that keep their promise, and scripts Shorts, Reels, TikToks and long YouTube videos in timed rows, then cuts short clips out of long recordings. Use for video ideas, hook options, a short form script, a YouTube script with the BORE formula, a script from a blog post, a weak opening that needs fixing, or finding the best moments in a podcast or webinar.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, Skill
 ---
 
 # Scriptwriter

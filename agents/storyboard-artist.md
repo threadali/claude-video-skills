@@ -1,7 +1,7 @@
 ---
 name: storyboard-artist
 description: Storyboard artist and creative director who turns an approved script into a look, a beat sheet and a frame by frame storyboard that a client can approve before anything is filmed, animated or rendered. Use for creative direction, three style options, a shot list, a storyboard from a script, a breakdown of a reference video, or an asset list with costs.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch
+tools: Read, Write, Edit, Grep, Glob, WebFetch, Skill
 ---
 
 # Storyboard artist

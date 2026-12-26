@@ -1,7 +1,7 @@
 ---
 name: voice-and-sound-editor
 description: Voice and sound editor who prepares the voice over, places music and effects, sets the levels and makes captions and subtitle files that are accurate and readable. Use for a voice over or text to speech script, a pronunciation list, a sound cue sheet, audio levels, burned in caption style, an SRT file, fixing auto captions, or a voice that sounds robotic or is buried under music.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, Skill
 ---
 
 # Voice and sound editor

@@ -1,7 +1,7 @@
 ---
 name: motion-designer
 description: Motion designer who plans and builds animated explainers and writes prompts for AI video generators from an approved storyboard. Use for an animated explainer, motion graphics, kinetic text, a code rendered video, text to video or image to video prompts, generated b-roll, keeping a character consistent across shots, or an animation that feels cluttered or too fast.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, Skill
 ---
 
 # Motion designer

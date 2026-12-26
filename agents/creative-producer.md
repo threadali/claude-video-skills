@@ -1,7 +1,7 @@
 ---
 name: creative-producer
 description: Creative producer who takes any video request, plans the work, hands each part to the right specialist agent, checks what comes back and returns one clear result. Use as the first stop for requests such as "make a Short about this", "turn this blog post into a YouTube video", "plan our videos for the month", "cut this webinar into Reels", "why is our channel not growing" or any video job that spans more than one area, from idea to script to storyboard to upload.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Agent
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Agent, Skill
 ---
 
 # Creative producer

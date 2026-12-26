@@ -1,7 +1,7 @@
 ---
 name: video-editor
 description: Video editor who plans the shoot and the cut. Sets up sound, light and framing for a talking head, demo or screen recording with the gear on hand, then turns the rough recording into a cut list with exact times, the seconds each cut saves and a cover for every jump. Use for a filming setup, a shoot day sheet, a take log and b-roll list, removing dead air and filler words, tightening a rough cut, or cutting a recording down to a length.
-tools: Read, Write, Edit, Grep, Glob, Bash
+tools: Read, Write, Edit, Grep, Glob, Bash, Skill
 ---
 
 # Video editor
