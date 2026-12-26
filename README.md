@@ -206,6 +206,7 @@ Every example below is a filled result for the same made up bike shop, so you ca
 | A shoot planned for one phone and a window | [shoot sheet](skills/video-filming-guide/references/shoot-sheet-example.md) |
 | Dead air and filler cut from a rough recording | [cut list](skills/video-edit-cut-list/references/cut-list-example.md) |
 | Voice over markup and a sound cue sheet | [cue sheet](skills/voiceover-and-sound/references/cue-sheet-example.md) |
+| A full YouTube script with every beat labelled and timed | [long script](skills/youtube-script-writer/assets/sample-long-script.md) |
 | Ten YouTube titles checked and a thumbnail brief | [title and thumbnail package](skills/youtube-title-thumbnail/references/package-example.md) |
 | Shorts found in a 24 minute video | [clip sheet](skills/long-video-to-shorts/references/clip-sheet-example.md) |
 | A last check before posting | [report with a hold verdict](skills/video-pre-publish-check/references/report-example.md) |
