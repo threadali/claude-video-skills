@@ -6,10 +6,10 @@ A made up bike shop's 20 second vertical video on fixing a squeaky disc brake. T
 | Line | Time | Text as read | Pace | Notes |
 |---|---|---|---|---|
 | 1 | 0 to 2 | This brake SCREAMED a minute ago. | quick | dry, a little amused |
-| 2 | 2 to 5 | If your disc brake squeals, the pads are dirty. | normal | plain |
+| 2 | 2 to 5 | If your disc brake squeals, check for dirty pads. | normal | plain |
 | 3 | 5 to 11 | Pull the wheel, then wipe the rotor with rubbing alcohol on a clean rag. | slow | each step clear |
 | 4 | 11 to 15 | Sand the pads lightly, until the shine is GONE. | slow | |
-| 5 | 15 to 18 | Refit the wheel and brake hard ten times. | normal | firm |
+| 5 | 15 to 18 | Refit the wheel, then bed the pads in. | normal | firm |
 | 6 | 18 to 20 | no voice | | end card |
 
 ## Pronunciation list

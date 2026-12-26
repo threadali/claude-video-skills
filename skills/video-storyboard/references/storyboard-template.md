@@ -16,11 +16,11 @@ A filled example for a 20 second vertical video from a made up bike shop.
 | Frame | Time | What is seen | Framing and movement | On-screen text | Spoken line | Sound | Asset |
 |---|---|---|---|---|---|---|---|
 | 1, hook | 0 to 2 | Front wheel spinning in a stand, a hand squeezes the brake, wheel stops | Close on the caliper, locked | Silent now, centre | This brake screamed a minute ago. | Wheel hum, then quiet | Filmed |
-| 2, confirm | 2 to 5 | A finger points at the brake pads inside the caliper | Very close, slow push in | Dirty pads squeal, lower third | If your disc brake squeals, the pads are dirty. | None | Filmed |
+| 2, confirm | 2 to 5 | A finger points at the brake pads inside the caliper | Very close, slow push in | Dirty pads squeal, lower third | If your disc brake squeals, check for dirty pads. | None | Filmed |
 | 3, payoff | 5 to 8 | Wheel lifted out of the fork | Medium, locked | None | Pull the wheel, | Click of the axle | Filmed |
 | 4, payoff | 8 to 11 | A rag wipes the rotor in a circle | Close, locked | Wipe the rotor, lower third | then wipe the rotor with rubbing alcohol on a clean rag. | None | Filmed |
 | 5, step | 11 to 15 | A pad rubbed on sandpaper, grey dust | Close, match cut from frame 4 | Sand off the shine, lower third | Sand the pads lightly until the shine is gone. | Soft scrape | Filmed |
-| 6, close | 15 to 18 | Rider brakes hard on a quiet street | Wide, tracking | Brake hard 10 times, centre | Refit the wheel and brake hard ten times. | Tyre on tarmac | Filmed |
+| 6, close | 15 to 18 | Rider brakes firmly on a quiet street | Wide, tracking | Bed the pads in, centre | Refit the wheel, then bed the pads in. | Tyre on tarmac | Filmed |
 | 7, end card | 18 to 20 | Shop logo on the off white ground | Locked | None | None | Music out | Graphic |
 
 ## Assets
@@ -36,7 +36,7 @@ Costliest frames are 6 and 1. Frame 6 needs a second person and a safe street. F
 
 | Frame | Cheaper version that keeps the point |
 |---|---|
-| 6 | The mechanic brakes hard on the shop's own yard, medium shot from the side, no second rider |
+| 6 | The mechanic brakes firmly on the shop's own yard, medium shot from the side, no second rider |
 | 1 | The bike turned upside down on the floor, close on the caliper so the floor is not seen |
 
 ## Continuity notes

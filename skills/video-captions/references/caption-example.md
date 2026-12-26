@@ -24,7 +24,7 @@ a minute ago.
 2
 00:00:02,000 --> 00:00:04,900
 If your disc brake squeals,
-the pads are dirty.
+check for dirty pads.
 
 3
 00:00:05,000 --> 00:00:06,700
@@ -46,8 +46,8 @@ until the shine is gone.
 
 7
 00:00:15,000 --> 00:00:17,900
-Refit the wheel and
-brake hard ten times.
+Refit the wheel, then
+bed the pads in.
 ```
 
 The checker prints PASS. The fastest caption runs at 18.6 characters a second.

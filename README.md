@@ -151,10 +151,10 @@ One request, "write a 20 second Reel for a bike shop about fixing a squeaky disc
 | Beat | Time | Spoken line | On-screen text | Shot keywords |
 |---|---|---|---|---|
 | b1 hook | 0 to 2 | This brake screamed a minute ago. | Silent now | wheel spinning, brake squeezed, no noise |
-| b2 confirm | 2 to 5 | If your disc brake squeals, the pads are dirty. | Dirty pads squeal | finger pointing at caliper |
+| b2 confirm | 2 to 5 | If your disc brake squeals, check for dirty pads. | Dirty pads squeal | finger pointing at caliper |
 | b3 payoff | 5 to 11 | Pull the wheel, then wipe the rotor with rubbing alcohol on a clean rag. | Wipe the rotor | wheel out, rag on rotor |
 | b4 step | 11 to 15 | Sand the pads lightly until the shine is gone. | Sand off the shine | pad on sandpaper, grey dust |
-| b5 close | 15 to 18 | Refit the wheel and brake hard ten times. | Brake hard 10 times | wheel in, rider braking |
+| b5 close | 15 to 18 | Refit the wheel, then bed the pads in. | Bed the pads in | wheel in, rider braking |
 | b6 end card | 18 to 20 | none | none | shop logo on plain ground |
 
 Claude then ran the skill's script on it.
@@ -176,7 +176,6 @@ What it printed for this option, unedited.
 
 ```
 Length 20 s. Spoken words 46. Average pace 2.6 words per second over the spoken beats.
-Note. b5 close shows a number, confirm it is an instruction or has a source.
 PASS
 ```
 
@@ -257,7 +256,7 @@ A phone, a window and a quiet room with soft furniture are enough to start. `vid
 
 ### Why do viewers drop off in the first 30 seconds?
 
-Most often the opening did not confirm what the title and thumbnail promised, or it took too long to start. `video-retention-review` compares the first 30 seconds with your own channel's usual number, finds every cliff after that and ties each one to the line being said.
+Two common causes are an opening that does not confirm what the title and thumbnail promised, and one that takes too long to start. `video-retention-review` compares the first 30 seconds with your own channel's usual number, finds every cliff after that and ties each one to the line being said.
 
 ### How do I turn a long video into Shorts?
 

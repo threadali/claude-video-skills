@@ -48,10 +48,10 @@ Assumed and not seen. That the window gives enough light at the planned hour, an
 | Beat | Line | Shot | Takes planned |
 |---|---|---|---|
 | b1 hook | This brake screamed a minute ago. | Wheel spinning, brake squeezed, no noise | 3 |
-| b2 confirm | If your disc brake squeals, the pads are dirty. | Finger pointing at the caliper | 2 |
+| b2 confirm | If your disc brake squeals, check for dirty pads. | Finger pointing at the caliper | 2 |
 | b3 payoff | Pull the wheel, then wipe the rotor with rubbing alcohol on a clean rag. | Wheel out, rag on rotor | 2 |
 | b4 step | Sand the pads lightly until the shine is gone. | Pad on sandpaper | 2 |
-| b5 close | Refit the wheel and brake hard ten times. | Wheel in, rider braking outside | 2 |
+| b5 close | Refit the wheel, then bed the pads in. | Wheel in, rider braking outside | 2 |
 
 ## Take log, filled on the day
 | Beat | Take | Good or no | Note |

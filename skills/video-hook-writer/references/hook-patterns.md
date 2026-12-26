@@ -21,7 +21,7 @@ The lines come from made up businesses. Each better line fits in 6 words.
 
 | Family | Weak | Better | What changed |
 |---|---|---|---|
-| Named audience | Attention all cyclists | Commuters, your brake squeal is dirt | A smaller group and the answer they came for |
+| Named audience | Attention all cyclists | Commuters, brake squeal is often dirt | A smaller group and the answer they came for |
 | Named audience | Business owners need to see this | Still chasing invoices on Friday night? | The situation names the person |
 | Curiosity gap | You will not believe what happened | This loaf is five days old | The puzzle is in the frame, the gap is how |
 | Curiosity gap | The secret to a clean oven | Baking soda sat here all night | A fact opens the question |

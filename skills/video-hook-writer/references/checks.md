@@ -17,7 +17,7 @@ Go through these for every hook. Quote the line that fails and write the new one
 - [ ] **The belief is real.** For a contrarian hook, find the belief in a comment, a forum or a customer's question. A fault when only you have said it. Drop the family.
 
 ## Specific
-- [ ] **The swap test.** Put another topic in the line. "You are doing this wrong" fits every video, so it fails. "Your brake squeals because it is dirty" fits one.
+- [ ] **The swap test.** Put another topic in the line. "You are doing this wrong" fits every video, so it fails. "Your brake may squeal because the pads are dirty" fits one.
 - [ ] **A noun that can be filmed.** Underline the nouns. A fault when they are all ideas, such as success, growth or quality. Replace one with an object.
 - [ ] **A verb that moves.** A fault when the only verb is "is" or "have". Use the action, such as stops, snaps or leaks.
 - [ ] **No empty pointing.** "This" is allowed only when the thing is in the frame at that moment. Name it otherwise.

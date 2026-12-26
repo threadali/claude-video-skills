@@ -15,7 +15,7 @@ Free brake care checklist: https://example.com/brake-checklist
 4:10 Bed the pads in
 5:25 When to replace the pads
 
-In this video we show how to fix squeaky bike brakes without special tools. You will see why disc brakes squeal, how to clean a rotor with rubbing alcohol, how to sand glazed brake pads and how to bed the pads in so the noise stays away. If the squeal comes back after this, the pads are worn or soaked with oil and need replacing, and the last chapter shows how to tell.
+In this video we show how to fix squeaky bike brakes without special tools. You will see why disc brakes squeal, how to clean a rotor with rubbing alcohol, how to sand glazed brake pads and how to bed the pads in so the noise stays away. If the squeal comes back after this, the pads may be worn or soaked with oil and need replacing, and the last chapter shows how to tell.
 
 Watch next: How to change disc brake pads https://example.com/watch-next
 More quick fixes: https://example.com/playlist

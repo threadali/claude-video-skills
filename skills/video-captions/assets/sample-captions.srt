@@ -6,7 +6,7 @@ a minute ago.
 2
 00:00:02,000 --> 00:00:04,900
 If your disc brake squeals,
-the pads are dirty.
+check for dirty pads.
 
 3
 00:00:05,000 --> 00:00:06,200
@@ -28,5 +28,5 @@ is gone.
 
 8
 00:00:15,000 --> 00:00:17,900
-Refit the wheel and
-brake hard ten times.
+Refit the wheel, then
+bed the pads in.

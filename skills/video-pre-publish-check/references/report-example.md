@@ -10,9 +10,9 @@ A made up bike shop sent a finished 20 second vertical video on fixing a squeaky
 | 2 | Hook | pass | 0 to 2 s | none |
 | 3 | Mute | pass | whole video | none |
 | 4 | Eyes closed | pass | whole video | none |
-| 5 | Claims | pass | whole video | No number is claimed. "Ten times" is an instruction |
+| 5 | Claims | pass | whole video | No number is claimed |
 | 6 | Captions | fail | 6 s | "roter" should be "rotor" |
-| 7 | Safe area | fail | 15 to 18 s | "Brake hard 10 times" sits under the caption and like buttons. Move it up into the middle third |
+| 7 | Safe area | fail | 15 to 18 s | "Bed the pads in" sits under the caption and like buttons. Move it up into the middle third |
 | 8 | Format | not checked | | Confirm length and file size on each platform's help page on the day of posting |
 | 9 | Sound | pass | whole video | Voice clear on a phone speaker |
 | 10 | Picture | pass | whole video | none |

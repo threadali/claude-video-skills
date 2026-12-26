@@ -5,7 +5,7 @@ A made up bike shop recorded a 24 minute workshop video on brake care. The shop 
 ## Ranked spans
 | # | In | Out | Length | First line as spoken | Idea | Score | Why it works alone |
 |---|---|---|---|---|---|---|---|
-| 1 | 6:12 | 6:41 | 29 s | If your disc brake squeals, the pads are dirty. | Squeal means dirt, and the wipe that fixes it | 14 | Opens on the cause, shows the wipe, ends on the silent wheel |
+| 1 | 6:12 | 6:41 | 29 s | If your disc brake squeals, check for dirty pads. | Squeal often means dirt, and the wipe that can fix it | 14 | Opens on the cause, shows the wipe, ends on the silent wheel |
 | 2 | 13:05 | 13:38 | 33 s | Here are two pads from the same bike. | When a pad is worn out | 13 | Two pads side by side read with the sound off |
 | 3 | 19:20 | 19:52 | 32 s | Never spray lubricant near this. | Oil on a rotor ruins the pads | 11 | One warning, one reason, a clear last line |
 
@@ -32,7 +32,7 @@ Three clips passed. The list is not padded to five.
 | Part | Plan |
 |---|---|
 | Trim | In at 6:12.0, out at 6:41.0. Cut 6:24.5 to 6:27.0, a pause while reaching for the rag |
-| New first line | On-screen text for the first 2 seconds, "Loud brake? It is dirt". The spoken words are not changed |
+| New first line | On-screen text for the first 2 seconds, "Loud brake? Look for dirt". The spoken words are not changed |
 | On-screen text | "Wipe the rotor" at 6:30, when the rag touches it |
 | Crop plan | The wide frame has the mechanic on the left and the wheel on the right. Keep the wheel and the hands. The face is lost for most of the clip, so open on 1 second of the full frame scaled down, then punch in |
 | Captions | Burned in, two lines of 3 to 5 words. Check "rotor" and "isopropyl", which automatic captions get wrong |
@@ -50,7 +50,7 @@ Three clips passed. The list is not padded to five.
 | Ending | Stops on "and then you are buying new pads". No next step, so it loops into "Never spray lubricant near this" |
 | Title | Never spray lubricant near a disc brake, 39 characters |
 
-The condition was kept. At `19:46` the mechanic says "a light mark you can still wipe off", and that line stays in the clip.
+The condition was kept. At `19:46` the mechanic says "oil on the rotor can be cleaned off, oil on the pads cannot", and that line stays in the clip.
 
 ## Posting order
 Clip 1 first, since it is the strongest. Clip 3 next, since it is a different kind of idea. Clip 2 last. Each links to the long video.

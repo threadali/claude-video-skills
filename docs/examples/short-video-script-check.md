@@ -22,7 +22,6 @@ python skills/short-video-scriptwriter/scripts/check_script.py skills/short-vide
 | b6 end card | 18 to 20 | 2 | 0 | 0.0 | ok |
 
 Length 20 s. Spoken words 46. Average pace 2.6 words per second over the spoken beats.
-Note. b5 close shows a number, confirm it is an instruction or has a source.
 PASS
 
 ## Option 2
