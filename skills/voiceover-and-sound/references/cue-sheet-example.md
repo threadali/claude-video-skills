@@ -32,6 +32,16 @@ Nothing to cut. Lines 1 and 2 leave no spare time, so record three takes of each
 ## Voice choice
 The mechanic's own voice. It needs a quiet room, the microphone a hand span from the mouth and three takes of every line.
 
+## Listening log
+| Line | Take | Good or no | What is wrong | Fix |
+|---|---|---|---|---|
+| 1 | 1 | No | Stress on "brake", so the change is lost | Lean on "screamed" |
+| 1 | 2 | Good | | |
+| 3 | 1 | No | Runs 6.8 seconds, the beat has 6 | Shorter pause after "wheel" |
+| 3 | 2 | Good | | 5.9 seconds |
+| 4 | 1 | No | Jacket rubs the microphone | Jacket off, again |
+| 4 | 2 | Good | | |
+
 ## Cue sheet
 | Time | Cue | Kind | Level | Why |
 |---|---|---|---|---|
@@ -48,4 +58,10 @@ Four cues with sound and two silences. Every one has a reason.
 Whole mix near minus 14 LUFS integrated, true peaks under minus 1 dB. Checked on a phone speaker and on earphones.
 
 ## Rights
+
+| Track or effect | From | Licence covers | Account and ads | Proof saved |
+|---|---|---|---|---|
+| Brake squeal, sandpaper | Recorded by the shop | Owned | All | Original files |
+| Acoustic bed | Not chosen | Open | Has to cover a business account | No |
+
 Brake and sandpaper sounds are the shop's own recordings. The music bed is not chosen yet. Write the track name, the library and the licence here before posting.
