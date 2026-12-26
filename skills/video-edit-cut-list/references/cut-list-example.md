@@ -50,3 +50,16 @@ Running time before `0:39.6`. After the script's sure cuts `0:28.4`. After cut 4
 To check by ear. Cut 3, since the transcript has no time for single words. In cut 4 the script only flagged the line as slow. Reading it made it a cut.
 
 Not judged from text. Whether the hands are doing something worth seeing during the silence at `0:13.6`.
+
+## Reading across the joins
+| Join | Reads now as | Result |
+|---|---|---|
+| After row 2 | "some sandpaper. First, pull the wheel out" | Good, "First" still opens the steps |
+| After row 4 | "the rag comes away clean." then the line about sanding | Good, the next sentence names the pads |
+| After row 5 | The step before the refit, then the refit | Good, the order of the steps is the same |
+
+No condition was removed. A search of the cut words for "only", "unless", "about" and "not" found none.
+
+## For the person to decide
+- The first line still says what the video will do. A better opening is the silent wheel, which has to be filmed. Until then the video starts on this line.
+- The silence at `0:13.6` is passed as sure only if nothing useful happens in the picture. Look at it once.

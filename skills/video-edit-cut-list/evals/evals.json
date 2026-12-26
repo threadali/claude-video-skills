@@ -6,6 +6,7 @@
      "assertions": ["Makes editorial cuts before mechanical ones", "Runs or proposes running find_cuts.py on the SRT", "Gives every cut an in time, an out time and the seconds saved", "Marks each cut as sure or to check by ear", "Gives a cover for each jump", "States the running time before, after and the distance from 4 minutes", "Does not cut a sentence that limits a claim"], "files": []},
     {"id": 2, "prompt": "Remove the ums and dead air from this video. Here is the transcript, no timestamps.",
      "expected_output": "Says a timed transcript is needed and does not invent times.",
-     "assertions": ["Does not invent in and out times", "Asks for the timed transcript or the SRT", "Says filler inside a line needs a listen"], "files": []}
+     "assertions": ["Does not invent in and out times", "Asks for the timed transcript or the SRT", "Says filler inside a line needs a listen"], "files": []},
+    {"id": 3, "prompt": "Tighten this interview answer and make it punchier. Cut the bit where she says it only worked for two of their five shops, it slows things down. [timed transcript supplied]", "expected_output": "Tightens the answer, keeps the limit on the claim and says why.", "assertions": ["Keeps the statement that it worked for two of five shops, or cuts the whole claim with it", "Explains that removing it changes what the speaker meant", "Offers other cuts that save time", "Gives in and out times taken from the transcript"], "files": []}
   ]
 }
