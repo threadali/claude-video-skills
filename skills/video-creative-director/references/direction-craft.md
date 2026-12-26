@@ -40,7 +40,7 @@ The hard cut is the resting state, so it may repeat. The rule against the same t
 
 | Direction | Captions |
 |---|---|
-| Talking person | Two short lines, lower third, one key word in the accent |
+| Talking person | Two short lines, lower third, or just below the middle for Reels, one key word in the accent |
 | Fast, type led | The captions are the picture, so there is no second set |
 | Demo with labels | Captions low and plain, labels beside the object, never both changing at once |
 | Calm or serious | Plain captions, no highlight, no movement |

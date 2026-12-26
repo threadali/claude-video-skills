@@ -1,6 +1,6 @@
 # Caption example
 
-The sample file that ships with this skill, repaired. It belongs to a made up bike shop's 20 second vertical video. The words were checked against the approved script. No audio was on hand, so the split times inside captions 3 to 5 have to be checked by ear.
+The sample file that ships with this skill, repaired. It belongs to a made up bike shop's 20 second vertical video for Reels and Shorts. The words were checked against the approved script. No audio was on hand, so the split times inside captions 3 to 5 have to be checked by ear.
 
 ## Before
 The checker found 7 problems in 7 captions with a limit of 32 characters a line.
@@ -62,7 +62,7 @@ The checker prints PASS. The fastest caption runs at 18.6 characters a second.
 | Choice | Value |
 |---|---|
 | Words at once | Two lines of 3 to 5 words |
-| Position | Lower third, above the bottom 420 pixels |
+| Position | Just below the middle, above the bottom 670 pixels, since the video also goes to Reels |
 | Contrast | White on a dark box, since the workshop wall is bright |
 | Highlight | "dirty", "rubbing alcohol", "shine", in the brand orange |
 | Font | The shop's bold sans. A suggestion until the shop confirms it |

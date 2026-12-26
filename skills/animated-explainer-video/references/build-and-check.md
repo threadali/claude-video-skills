@@ -4,7 +4,7 @@
 - Fix the size and frame rate first. `1080x1920` for vertical or `1920x1080` for wide, at 30 frames a second.
 - Drive every movement from the frame number, so the same frame always renders the same picture.
 - Load fonts and images from local files. Nothing is fetched from the network during a render.
-- Keep text inside the safe area, starting with about 220 pixels clear at the top and 420 at the bottom of a vertical frame. Reels ads need more, about 270 and 670, so check the platform.
+- Keep text inside the safe area, measured on a `1080x1920` frame. For Reels keep about 270 pixels clear at the top, 670 at the bottom and 65 on each side, from [Meta's guide for Reels ads](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (read 26 December 2026). For other vertical platforms start with about 220 at the top and 420 at the bottom. One file for several platforms takes the Reels figures. Then check the platform.
 - Use the versions already in the project. Do not upgrade a render tool in the middle of a job.
 
 **What breaks a code render, and the cure**

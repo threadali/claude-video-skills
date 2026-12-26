@@ -114,14 +114,14 @@ PASS means the file can be read. It does not mean the words are right or that th
 | Choice | Rule |
 |---|---|
 | Words at once | 1 to 2 for fast Reels, or 2 lines of 3 to 5 words for talking videos |
-| Position | Centre or lower third, inside the safe area. On a `1080x1920` frame start with about 220 pixels clear at the top and 420 at the bottom, then check the platform |
+| Position | Inside the safe area. On a `1080x1920` frame for Reels keep about 270 pixels clear at the top, 670 at the bottom and 65 on each side, so captions sit around the middle and not in the lower third. For Shorts and TikTok start with about 220 at the top and 420 at the bottom, centre or lower third. One file for several platforms takes the Reels figures. Then check the platform |
 | Size | Readable on a phone at arm's length. Test on a real phone |
 | Contrast | At least 4.5 to 1 against whatever is behind. Add an outline, a shadow or a box when the footage is busy |
 | Highlight | One key word a caption in the accent colour, at the moment it is said |
 | Font | One font, bold weight, the brand's when it has one |
 | Movement | A quick pop or none. Text never slides while it is being read |
 
-Captions never cover a face, the key part of a screen recording or other on-screen text. Platform buttons move, so check the current safe area in the platform's own preview. The 220 and 420 are starting values and not a platform rule. For Reels ads [Meta asks for more](https://www.facebook.com/business/ads-guide/update/video/instagram-reels), 14 percent clear at the top, 35 percent at the bottom and 6 percent on each side, which is about 270, 670 and 65 pixels. TikTok and Google give theirs as files to download (read 26 December 2026).
+Captions never cover a face, the key part of a screen recording or other on-screen text. Platform buttons move, so check the current safe area in the platform's own preview. The Reels figures come from [Meta's guide for Reels ads](https://www.facebook.com/business/ads-guide/update/video/instagram-reels), which asks for 14 percent clear at the top, 35 percent at the bottom and 6 percent on each side. We use them for unpaid Reels too. The 220 and 420 are starting values and not a platform rule. TikTok and Google give theirs as files to download (read 26 December 2026).
 
 - [ ] **Worst shot first.** Test the style on the brightest and the busiest shot, then on the rest. A fault when any letter is lost. Change the whole style and not one caption.
 - [ ] **One place.** Captions stay at one height. When a shot forces a move, the whole shot moves and not a single caption.
