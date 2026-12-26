@@ -6,6 +6,7 @@
      "assertions": ["Deals with sound before picture", "Places the person facing the window and not with it behind", "Says how to get both a wide and a vertical version", "Gives a check to run before recording that includes a sound test played back", "Does not tell the person to buy gear first", "States what it assumed about the room"], "files": []},
     {"id": 2, "prompt": "My last video sounds echoey and the picture is dark. It is already filmed. What can I do?",
      "expected_output": "What can still be done for each fault, honest about limits, and the fix for next time.",
-     "assertions": ["Separates what can be done now from what to change next time", "Does not promise that echo can be fully removed", "Names microphone distance and the room as the cause of echo", "Names light on the face as the fix for a dark picture"], "files": []}
+     "assertions": ["Separates what can be done now from what to change next time", "Does not promise that echo can be fully removed", "Names microphone distance and the room as the cause of echo", "Names light on the face as the fix for a dark picture"], "files": []},
+    {"id": 3, "prompt": "We are filming a customer testimonial tomorrow in our office with one phone. Write me what she should say.", "expected_output": "Declines to script the praise, gives questions, the consent step and a setup for one phone.", "assertions": ["Does not write the customer's praise for her", "Gives questions that draw out her own words", "Asks for or includes written consent", "Gives a sound, light and framing setup for one phone", "Includes a test take before the real one"], "files": []}
   ]
 }

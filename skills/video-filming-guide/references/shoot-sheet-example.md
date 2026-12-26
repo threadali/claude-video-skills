@@ -27,6 +27,23 @@ Assumed and not seen. That the window gives enough light at the planned hour, an
 | 6 | Frame edges | Customer job cards moved off the bench |
 | 7 | Script | Printed, one beat a page, taped under the lens |
 
+## The 15 second test
+| Looked for | Found | Done |
+|---|---|---|
+| Eyes and caliper sharp | Caliper sharp, tool wall soft | Kept |
+| Natural colour | Green edge on the bench | Second strip light found and switched off |
+| Bright patch | Rotor shines white at one angle | Bike turned by a hand's width |
+| Sound | Zip knocks on the microphone | Jacket off |
+
+## Order of the day
+1. Rehearse once with no camera. Lay out rag, alcohol, sandpaper.
+2. Squealing brake and the dirty rotor, wide and close, before anything is touched.
+3. Beats b2 to b4 at the bench, one camera position.
+4. Beat b1, once the brake is really silent.
+5. B-roll with the list in hand.
+6. Beat b5 outside.
+7. Open one clip from each setup before packing up.
+
 ## Take plan
 | Beat | Line | Shot | Takes planned |
 |---|---|---|---|
