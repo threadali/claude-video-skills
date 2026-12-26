@@ -40,3 +40,25 @@ Text such as "Fresh for 5 days" is added in the edit over shot 3, and only if th
 | Total takes | 16 |
 | Price of a take | Taken from the tool's current price page |
 | Total against the cap | Worked out before generating |
+
+## Take log for shot 3
+
+| Shot | Take | Changed from the last | Verdict | Fault | Next |
+|---|---|---|---|---|---|
+| 3 | 1 | First try | No | The knife passes through the crust with no contact | One simpler action |
+| 3 | 2 | Action is now "the two halves of a cut loaf fall open", no knife | Close | The crumb changes shape at the end | Shorter clip |
+| 3 | 3 | Length from 5 to 4 seconds | Keep | Clean from second 1 to 3 | Use those 2 seconds |
+
+The cut itself is the kind of shot a phone does better. If the bakery can film it, use that one.
+
+## Fallbacks
+
+| Shot | If it does not work |
+|---|---|
+| 1 | A still of the shutter with a slow push in made in the edit |
+| 2 | Close on the linen bag alone, no hands |
+| 3 | Film a real loaf being torn, close, by the window |
+| 4 | Drop it and hold shot 3 |
+
+## Label
+The baker in these shots is invented. The video is about a real bakery, so a viewer may take her for a member of staff. Use a line on screen or in the description that says the scenes are generated, switch on the platform's own label, and do not give her words to say about the bread.
