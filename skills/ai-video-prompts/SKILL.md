@@ -89,7 +89,7 @@ Then read each one against this list.
 - [ ] **No contradictions.** Close shot with a full view of the street. Night with bright sun. Locked camera with a slow push. Remove one.
 - [ ] **Movement has a speed and an end.** "Slowly, then rests" and not only "moves".
 - [ ] **Camera and subject movement are told apart.** "The camera stays still while she walks to the left."
-- [ ] **What you do not want is not in the main text.** Naming a thing can bring it in. Runway, for one, says "no" phrasing is not supported in its Gen-4 model and may do the opposite ([its guide](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide)). Say what is there instead, such as "an empty street", or use the leave out field when the tool has one.
+- [ ] **What you do not want is not in the main text.** Naming a thing can bring it in. Google's guide for its Veo model advises against words such as "no" and "don't" ([its guide](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide)). Say what is there instead, such as "an empty street", or use the leave out field when the tool has one.
 - [ ] **No text, logo or number** is asked for.
 - [ ] **Card words are identical** to the card, copied and not typed again.
 

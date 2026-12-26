@@ -111,7 +111,7 @@ Then film 15 seconds of the real thing, play it back full screen and look for th
 - [ ] **Eyes sharp.** Zoom into the playback. A fault when the wall is sharper than the face. Lock focus on the face again.
 - [ ] **Skin and white things look natural.** A fault when they are orange, green or blue. Turn off the lamp that differs, then set white balance by hand if the camera has it.
 - [ ] **No bright patch.** Forehead, window or paper is not pure white with no detail. Lower the exposure a little. Dark can be lifted later, white cannot be brought back.
-- [ ] **No flicker or bands.** Look at lamps and screens in the playback. A fault when they pulse. Switch that lamp off, or match the shutter to the local mains power. Sony gives 1/50 or 1/100 for 50 hertz and 1/60 or 1/120 for 60 hertz, and says LED lamps may need fine tuning ([its page](https://www.sony.com/electronics/support/articles/00122281)).
+- [ ] **No flicker or bands.** Look at lamps and screens in the playback. A fault when they pulse. Switch that lamp off, or match the shutter to the local mains power. [Nikon gives](https://onlinemanual.nikonimglib.com/z6III/en/vrm_video_flicker_reduction_190.html) 1/50 or 1/100 for 50 hertz and 1/60 or 1/125 for 60 hertz.
 - [ ] **Horizon and door frames are straight.** Level the phone.
 - [ ] **Nothing grows out of the head.** A lamp, a plant or a shelf line. Move the person by a step.
 - [ ] **Sound has no hum, echo, rustle or click.** Listen for clothes against the microphone, bracelets, a chair. Remove the thing.

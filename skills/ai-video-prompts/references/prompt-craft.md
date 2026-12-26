@@ -27,7 +27,7 @@ The examples come from a made up bakery. How a tool reads a prompt differs from 
 | Fast exciting shot of the oven | The oven door drops open, orange light spreads over the floor, camera locked | Mood in place of an event |
 
 ## Prompting from a still
-- Describe only what moves and how the camera behaves. Runway's guide warns that describing the picture again in detail can reduce the motion or give unexpected results.
+- Describe only what moves and how the camera behaves. The picture already says what is in it. Check the tool's own guide for how much to repeat.
 - Choose a still with room for the movement. A hand at the edge of the frame has nowhere to go.
 - Pick a still in the middle of an action and not in a pose.
 - Fix the still first. A sixth finger in the picture stays in the clip.

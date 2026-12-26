@@ -67,7 +67,7 @@ When there is only one microphone, film each person's answers close, one after t
 Look in the phone's own help for how to change each of these.
 
 - [ ] A high range picture mode can look grey or burnt in some editors. Film a test clip and open it in the editor before the shoot.
-- [ ] Automatic lens switching makes the picture jump in the middle of a close shot. Lock one lens. On newer iPhones the setting is Lock Camera, under Record Video.
+- [ ] Automatic lens switching makes the picture jump in the middle of a close shot. Lock one lens. On iPhones that have it, the setting is Lock Camera, under Record Video.
 - [ ] Variable frame rate can move sound and picture apart in long clips. Check a clap at both ends of the test clip.
 - [ ] Beauty or face smoothing is off.
 - [ ] Digital zoom is not in use. Walk closer.
