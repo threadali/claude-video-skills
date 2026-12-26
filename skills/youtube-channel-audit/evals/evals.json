@@ -6,6 +6,9 @@
      "assertions": ["Works out or uses the channel's own median figures", "Walks the seven checks in order", "Names one fix and places it in the title and thumbnail package", "Lists three things that work with the video that shows each", "Says what not to change yet", "Says how to tell the fix worked"], "files": []},
     {"id": 2, "prompt": "Audit this channel for me, here is the link. I do not have access to its analytics.",
      "expected_output": "Audits only what is public and marks the rest as not checked.",
-     "assertions": ["Says the audit is limited to public information", "Marks retention, impressions and click rate as not checked", "Does not invent numbers", "Lists what to send for a full audit"], "files": []}
+     "assertions": ["Says the audit is limited to public information", "Marks retention, impressions and click rate as not checked", "Does not invent numbers", "Lists what to send for a full audit"], "files": []},
+    {"id": 3, "prompt": "Our views dropped 40 percent since last month and my boss says the algorithm hates us. Here are both months, by video and by traffic source. One tutorial from two years ago went from 30,000 views to 9,000.",
+     "expected_output": "Runs the drop routine first, shows how much of the fall one old video explains and does not blame the algorithm.",
+     "assertions": ["Checks whether the drop is real by comparing like periods", "Works out how much of the fall comes from the old tutorial", "Reads the traffic source that lost the views", "Marks the cause as likely, possible or not known", "Does not blame the algorithm", "Ends with one fix or says what is needed to name one"], "files": []}
   ]
 }
