@@ -11,10 +11,41 @@ A good idea is one promise to one viewer that can be shown on screen and backed 
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## What you need first
-Who the channel is for and what it wants from video, such as leads, sales or reach. The formats in play, long, short or both. What the team can film or show, meaning a face, a screen, a product or a workshop. The hours available each week. The last ten to twenty videos with views, if the channel exists.
+## Ground rules
+- **Never make up a signal.** No invented view counts, comments, search suggestions, volumes or trends. A source you could not read is written as not checked.
+- **Every idea names its source**, close enough that the person can find it again, such as the comment, the page or the week at the desk.
+- **Borrow the angle and never the title, the script or the thumbnail** of another video.
+- **An idea is a proposal.** Nothing goes on a calendar as agreed until the person says so.
+- **Nothing dropped in silence.** Every drop is listed with its reason, so the person can bring it back.
+- **Own ideas are marked own idea.** They may be good. They do not get points for demand they have not shown.
+- **Private stays private.** A customer's question is used without the name and without details that point to them.
 
-## Where ideas come from
+## What you need first
+
+| Item | What it decides | When it is missing |
+|---|---|---|
+| Who the channel is for | Fit, and the first cut | Take it from the site or the last videos, and say so |
+| What it wants from video, such as leads, sales or reach | Which ideas win | Ask. It changes the ranking more than anything else |
+| The formats in play, long, short or both | Shape of the ideas | Both, with the long video first |
+| What the team can film or show, meaning a face, a screen, a product or a workshop | What can be made | Assume one person, a phone and a screen |
+| The hours available each week | Size of the plan | Give the list and no week plan |
+| The last ten to twenty videos with views, if the channel exists | Winners and repeats | Say that the channel's own results were not read |
+| Subjects to leave alone | Drops | Ask once |
+
+## Pick the case first
+
+| Case | Start with | What changes |
+|---|---|---|
+| New channel | Customer questions and search suggestions | No winners to read. Choose narrow problems with a clear answer |
+| Channel with results | Its own winners and their comments | Stay near what worked, and give one slot in four or so to a new angle |
+| Business that wants leads | The questions people ask just before they buy, and just after | A small audience of buyers beats a large one of onlookers |
+| Faceless channel | Things that can be shown without a person | Proof is harder. Prefer demos, screens and sourced facts |
+| Personal brand or expert | Own cases, mistakes and opinions held for a reason | Only true stories, supplied by the person |
+| News led niche | Changes with a date | Speed over polish. Each idea has an expiry date |
+| Out of ideas | The five questions in `references/idea-craft.md` | Often the list is there and the angle is missing |
+| One subject given | Ten angles on it | Do not widen the subject. Find the viewer and the moment |
+
+## Step 1. Gather
 Gather from at least three of these, and note the source of every idea.
 
 | Source | What to take | Strength |
@@ -27,11 +58,17 @@ Gather from at least three of these, and note the source of every idea.
 | News and changes | A new rule, tool, price or season that affects the viewer | Short lived, be early |
 | Own experience | A result, a mistake or a test the team really ran | High when it is true |
 
-An outlier shows that an angle earned attention. It does not show why. Borrow the angle and never the title, the script or the thumbnail.
+An outlier shows that an angle earned attention. It does not show why. How to read each source, the traps in it and a fair way to judge an outlier are in `references/idea-craft.md`.
 
 If you have no way to read a source, say so. Do not make up view counts, comments or search suggestions.
 
-## Shape every idea the same way
+- [ ] Three sources at least, and one of them is real people talking.
+- [ ] Exact words kept beside each idea. They become titles and hooks later.
+- [ ] Two or three times as many raw ideas as the list will need.
+- [ ] The date of each signal. An old comment is weaker than last week's.
+- [ ] No judging yet.
+
+## Step 2. Shape every idea the same way
 One row an idea.
 
 | Idea | Viewer | Promise in one sentence | Format | Proof on hand | Source |
@@ -39,7 +76,18 @@ One row an idea.
 
 If the promise needs "and", split it into two ideas.
 
-## Screen, then score
+- [ ] **It is an idea and not a topic.** "Chains" is a topic. "Why your chain skips after you changed it" is an idea. A fault when no viewer and no moment are in it. Add when it happens and to whom.
+- [ ] **The promise can be checked.** At the end the viewer can say yes or no. A fault is "learn more about". Write what they can do.
+- [ ] **The viewer is a person in a situation**, and not an age group.
+- [ ] **The proof is named.** Which demo, which number, which case. A fault is "our experience". Ask which one.
+- [ ] **The first second is known.** Write what is seen. When nobody can say, showable will score low.
+
+Take each strong subject through the angles in `references/idea-craft.md` before moving on. The same subject with another angle is often the better video.
+
+## Step 3. Join doubles
+Read the list for ideas that give the same viewer the same promise, even with no word in common. "Stop brake noise" and "why is my bike so loud when I stop" are one video. Keep the row with the best proof, add the sources of the other, and note that it was asked twice. Then look the other way. One row that serves two viewers is two videos.
+
+## Step 4. Screen
 Drop an idea, with the reason written down, when any of these is true.
 
 | Drop when | Why |
@@ -50,22 +98,64 @@ Drop an idea, with the reason written down, when any of these is true.
 | It serves a viewer the channel does not want | Views that do not help the goal |
 | It needs footage, people or rights the team does not have | It will not get made |
 
+Before dropping, try one repair. Another angle may make it showable, a small test may make the proof, a narrower viewer may make it fit. Write "kept after repair" and what changed. An idea that was tried and lost comes back only with a new angle, and the row says what is different.
+
+Ideas about health, money, law or safety stay on the list only when a qualified person will check the facts. Say who.
+
+## Step 5. Score
 Score the rest from 1 to 5 on four things.
 
-| Score | 5 means |
-|---|---|
-| Pull | Several strong sources point at it right now |
-| Proof | A real result, demo or sourced fact is ready |
-| Showable | The idea can be seen in the first second |
-| Fit | It serves the channel's viewer and goal |
+| Score | 5 means | 3 means | 1 means |
+|---|---|---|---|
+| Pull | Several strong sources point at it right now | One strong source, or several weak ones | Own idea, no signal |
+| Proof | A real result, demo or sourced fact is ready | It can be made in a day | Only an opinion |
+| Showable | The idea can be seen in the first second | It can be shown with some explaining | A person talking is the only picture |
+| Fit | It serves the channel's viewer and goal | It serves the viewer, the goal only loosely | Neither, or only one by chance |
 
 Rank by the total. An idea with a 1 in proof or showable does not make the list, whatever its total.
 
+- [ ] Each score has a reason that points at the row. A fault is a 5 in pull with one source. Correct it.
+- [ ] Scores are spread. When everything has 16 to 18, compare the ideas two at a time and ask which you would film first.
+- [ ] Equal totals are settled by proof, then by the smaller effort.
+- [ ] Effort stands beside the score as small, medium or large, and is not mixed into it.
+
+A not checked source lowers no score. It is noted, since the idea may be stronger than it looks.
+
+## Step 6. Look at the top as a set
+- [ ] They do not all answer the same question or use the same angle.
+- [ ] At least one can be made this week.
+- [ ] At least one stays useful for a year, unless the channel lives on news.
+- [ ] The top one is the best and not only the easiest.
+- [ ] Together they serve the goal. Ten popular ideas that never lead to a customer are a hobby for a business.
+
 ## Output
-The ranked list with scores and a one line reason for each. The dropped ideas with reasons. For the top three, a working title, the hook family that suits it and what must be filmed or gathered. Every suggestion is a proposal for the person to confirm. A filled list from gathering to a week's plan is in `references/idea-list-example.md`.
+1. What was read, with dates, and what could not be read.
+2. The ranked list with scores, effort and a one line reason for each.
+3. The dropped ideas with reasons, and those joined.
+4. For the top three, a working title, the hook family that suits it and what must be filmed or gathered.
+5. Open questions, each with your suggestion.
+
+Every suggestion is a proposal for the person to confirm. A filled list from gathering to a week's plan is in `references/idea-list-example.md`.
 
 ## Turning the list into a week
 When asked for a plan, size it to the hours given. One main video on the strongest idea. Shorts cut from that video, not filmed apart. One cheap video built from something that already exists, such as a customer question answered on screen. Say which item to drop first if the week runs short. Three uploads kept up beat seven that stop after a month.
 
+| Day | Item | Idea | Hours | Depends on | Drop first |
+|---|---|---|---|---|---|
+
+- [ ] Hours include writing, filming, editing, the title and picture, and the upload. A fault when only filming is counted.
+- [ ] Hours add up to less than the time given, with some left for the thing that goes wrong.
+- [ ] Ideas with an expiry date come first.
+- [ ] Two items that use the same setup are filmed together.
+- [ ] For a month, plan the first two weeks firmly and leave the rest open for what the numbers say.
+
+## Done when
+- [ ] Every idea has a viewer, a promise, proof and a source.
+- [ ] Every number was read somewhere and says where.
+- [ ] Drops and joins are listed with reasons.
+- [ ] No title, script or thumbnail was copied.
+- [ ] The top three could be handed to a writer today.
+- [ ] The person was asked to confirm or change the order.
+
 ## Works well with
-Hand a chosen idea to `video-hook-writer`, then to `short-video-scriptwriter` or `youtube-script-writer`. Use `youtube-channel-audit` first when the channel has data and nobody knows what is holding it back.
+Hand a chosen idea to `video-hook-writer`, then to `short-video-scriptwriter` or `youtube-script-writer`, with its source words and its proof. Use `youtube-channel-audit` first when the channel has data and nobody knows what is holding it back. After the videos are out, bring the result of `video-retention-review` back to the next list.

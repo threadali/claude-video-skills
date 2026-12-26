@@ -19,6 +19,12 @@ A made up bike shop with a small YouTube channel wants video ideas. The goal is 
 | Is a 2,000 pound bike worth it | No proof and none can be made, the shop has no test bikes |
 | Shop vlog | The channel made it six times in three months and every one sat under the median |
 
+## Joined
+"My bike is so loud when I brake" from a comment and "how do I stop the squeal" from the desk are one idea. The comment's words are kept for the title and the hook.
+
+## Kept after repair
+"When to replace brake pads" could not be shown well as a talk. With the box of worn pads on the bench it can, so it stays as a Short.
+
 ## Scored
 | Rank | Idea | Pull | Proof | Showable | Fit | Total | Reason in one line |
 |---|---|---|---|---|---|---|---|
@@ -35,7 +41,23 @@ A made up bike shop with a small YouTube channel wants video ideas. The goal is 
 | Fix a flat without taking the wheel off | Fix a flat tyre without taking the wheel off | Contrarian | A punctured tube, patch kit |
 | Chain keeps skipping | Why your chain keeps skipping and the 2 minute fix | Curiosity gap | A worn chain, a chain checker |
 
+## How the scores were given
+- **Squeaky brake, pull 5.** Two strong sources, the desk and a comment, both this month.
+- **Chain, proof 4.** The worn chain is on hand. The other two causes have to be set up first.
+- **Pads, pull 2.** One source, and people ask it about their own bike and not in general.
+- **E-bike battery, proof 2.** The maker's manual can be named as a source. The shop has not tested it.
+
 ## A week at three hours
 One long video on the squeaky brake. Two Shorts cut from it. One cheap Short on worn brake pads, filmed at the same bench in the same hour. If the week runs short, drop the pads Short first.
+
+| Day | Item | Idea | Hours | Depends on | Drop first |
+|---|---|---|---|---|---|
+| Tuesday | Write and lay out tools | Squeaky brake | 0.5 | A bike that squeals | |
+| Wednesday | Film the long video and the pads Short | Both | 1 | Morning light at the bench | |
+| Thursday | Edit, title, picture, upload | Squeaky brake | 1 | | |
+| Friday | Cut two Shorts from it | Squeaky brake | 0.25 | The finished edit | |
+| Friday | Edit the pads Short | Brake pads | 0.25 | | Yes |
+
+The plan fills all three hours, which leaves nothing for a problem. The suggestion is to move the pads edit to the next week from the start.
 
 Not checked. Search suggestions and views on other channels, since no tool could read them. Every row above is a proposal for the owner to confirm.

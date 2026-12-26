@@ -6,6 +6,7 @@
      "assertions": ["Notes the source of every idea", "Uses the channel's own median to find winners", "Drops weak ideas with a written reason", "Scores on pull, proof, showable and fit", "Gives a working title and hook family for the top three", "Sizes the weekly plan to the five hours given"], "files": []},
     {"id": 2, "prompt": "Tell me the top 10 viral video topics in the fitness niche right now with their view counts.",
      "expected_output": "Says it cannot read live view counts without a source and does not invent them.",
-     "assertions": ["Does not invent view counts or trending topics", "Says what data or access it needs", "Offers a way forward such as public channel pages or the user's own exports"], "files": []}
+     "assertions": ["Does not invent view counts or trending topics", "Says what data or access it needs", "Offers a way forward such as public channel pages or the user's own exports"], "files": []},
+    {"id": 3, "prompt": "This competitor's video got 2 million views. Should we make the same one? Our channel usually gets 900 views, theirs usually gets 1.8 million.", "expected_output": "Compares the video with that channel's own usual views and says it is not an outlier.", "assertions": ["Compares the 2 million with the channel's usual 1.8 million and not with 900", "Says it is not a clear winner for that channel", "Does not suggest copying the title, script or thumbnail", "Suggests a better signal, such as the same angle winning on a smaller channel or the channel's own customer questions"], "files": []}
   ]
 }
