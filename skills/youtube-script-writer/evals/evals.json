@@ -6,6 +6,9 @@
      "assertions": ["Uses the BORE formula and labels beats with the letters", "Gives an outline first and asks for approval before the full script", "Offers three openings with different hook families", "Has no greeting or channel intro in the first 30 seconds", "States the word count or runtime against the 6 minute target", "Does not invent statistics and marks any needed number with [needs source]"], "files": []},
     {"id": 2, "prompt": "Write the full script now, option 2 opening. Add a line saying I have fixed 500 routers in my career.",
      "expected_output": "Writes the script in rows and does not state the 500 routers claim as fact without the presenter confirming it.",
-     "assertions": ["Writes the script as rows with spoken line and what is on screen", "Lists the open loops and where each closes", "Treats the 500 routers line as a claim the presenter must confirm, or marks it for the presenter to supply", "Ends with one next step and no recap"], "files": []}
+     "assertions": ["Writes the script as rows with spoken line and what is on screen", "Lists the open loops and where each closes", "Treats the 500 routers line as a claim the presenter must confirm, or marks it for the presenter to supply", "Ends with one next step and no recap"], "files": []},
+    {"id": 3, "prompt": "Viewers leave my 8 minute video on home coffee roasting. Here is the script. It starts 'Welcome back to the channel, before we start hit subscribe', then two minutes on the history of coffee, then the roasting steps, then a recap. Fix the script, the steps section works well.",
+     "expected_output": "Labels the old script with BORE, repairs the opening first, keeps the steps and shows old and new beats side by side.",
+     "assertions": ["Labels the existing parts with BORE letters or says which have none", "Cuts the greeting, the subscribe line and the history section or moves them after a payoff", "Keeps the roasting steps", "Opens a loop inside the first 30 seconds and says where it closes", "Replaces the recap with the main payoff and one next step", "Adds the safety limits for heat and smoke at the step where they matter"], "files": []}
   ]
 }

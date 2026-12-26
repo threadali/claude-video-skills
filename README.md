@@ -51,7 +51,7 @@ cp -r claude-video-skills/skills/* ~/.claude/skills/
 cp claude-video-skills/agents/*.md ~/.claude/agents/
 ```
 
-Eight skills ship a small Python script. Seven need Python 3 and nothing else. The one that measures a finished video also uses ffmpeg, and says so when it is not installed.
+Nine skills ship a small Python script. Eight need Python 3 and nothing else. The one that measures a finished video also uses ffmpeg, and says so when it is not installed.
 
 <details>
 <summary>Update or remove</summary>
