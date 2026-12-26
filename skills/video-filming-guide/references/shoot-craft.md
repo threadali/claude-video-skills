@@ -42,7 +42,7 @@ For a testimonial, never supply the praise. Ask what it was like before, what ma
 - [ ] **Changing clouds.** Lock the exposure, wait for the same light, film each beat complete before the next.
 - [ ] **Traffic.** Wait for the gap. A hum that is always there is easier to live with than single cars.
 - [ ] **People passing.** Choose a background where they are small and turned away. Ask before filming on private ground.
-- [ ] **Heat and cold.** Phones shut down in the sun and lose battery in the cold. Keep it in the shade or in a pocket between takes.
+- [ ] **Heat and cold.** A phone left in the sun can dim its screen or switch off camera features, and in the cold it can lose battery or shut off ([Apple's page](https://support.apple.com/en-us/118431)). Keep it in the shade or in a pocket between takes.
 
 ## Small and shiny things
 - Light the thing that is reflected and not the thing itself. A large white sheet or card beside a shiny object gives it a clean edge.
@@ -67,7 +67,7 @@ When there is only one microphone, film each person's answers close, one after t
 Look in the phone's own help for how to change each of these.
 
 - [ ] A high range picture mode can look grey or burnt in some editors. Film a test clip and open it in the editor before the shoot.
-- [ ] Automatic lens switching makes the picture jump in the middle of a close shot. Lock one lens.
+- [ ] Automatic lens switching makes the picture jump in the middle of a close shot. Lock one lens. On newer iPhones the setting is Lock Camera, under Record Video.
 - [ ] Variable frame rate can move sound and picture apart in long clips. Check a clap at both ends of the test clip.
 - [ ] Beauty or face smoothing is off.
 - [ ] Digital zoom is not in use. Walk closer.

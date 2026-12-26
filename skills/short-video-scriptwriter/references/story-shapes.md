@@ -87,13 +87,13 @@ Times are guides. The gates in the main skill stay fixed. Every plan ends with t
 | YouTube Shorts | One idea, a turn in the middle, payoff, no recap. A line that leads back to the start earns replays |
 | Instagram Reels | Hook, one mechanism shown, payoff. The cover text matters on the profile grid |
 | TikTok | As Reels, with one more example at most. Speak the way the comments speak |
-| LinkedIn | Sound is often off, so text and picture carry it. Hook, the problem in the reader's words, what was found, a question back |
+| LinkedIn | Do not count on sound. Text and picture carry it. Hook, the problem in the reader's words, what was found, a question back |
 | X | Hook, one point, done |
 
 Length limits and safe areas change. Check the platform's current help page before you lock a length, and treat the ranges here as working ranges.
 
 ## What the platforms agree on
-Start on the point with no logo and no greeting. The opening seconds decide whether a person stays. Many people watch with the sound off. None of the platforms publishes a retention number to aim for, so judge a video against the channel's own past results and never against a figure from a blog.
+Start on the point with no logo and no greeting. The opening seconds decide whether a person stays. Some people watch with the sound off. Do not look for one retention number to aim for. Judge a video against the channel's own past results and never against a figure from a blog.
 
 ## Moving one script to another platform
 Do not post one file everywhere unread. Go through these lines for each extra platform.

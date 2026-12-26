@@ -56,7 +56,7 @@ Give each spoken line its own row.
 - Pace is slow, normal or quick. Normal is about 150 words a minute. Hooks can be quick. Numbers, names and the payoff are slow.
 - Notes carry the feeling in one or two plain words, such as dry, warm or surprised.
 
-For a voice tool, capitals may be read as letters or ignored. Test one line. If the tool has its own marks for stress and pauses, use those and keep the capitals in the notes.
+Voice tools differ on capitals. One may stress the word, another may ignore them or spell them out. Test one line. If the tool has its own marks for stress and pauses, use those and keep the capitals in the notes.
 
 - [ ] **Stress falls on the new information.** Say the line and lean on each word in turn. "Sand the PADS" and "SAND the pads" answer two questions. Mark the one this line answers.
 - [ ] **No list sounds flat.** In three items, the voice rises on the first two and falls on the last. Write it in the notes.
@@ -135,7 +135,7 @@ Choose in this order. The real sound of the thing, then silence, then music, the
 
 | Element | Target |
 |---|---|
-| Whole mix | About minus 14 LUFS integrated for online video, with true peaks under minus 1 dB |
+| Whole mix | About minus 14 LUFS integrated for online video, with true peaks under minus 1 dB. A common starting value and not a platform rule |
 | Voice | The loudest thing, steady from line to line |
 | Music under voice | 15 to 20 dB below the voice |
 | Music in gaps | 6 to 10 dB below the voice |

@@ -59,7 +59,7 @@ Set these in this order. Shape first, since it changes everything else. Sound be
 Film at 30 frames a second unless the channel already uses another rate. Keep one rate for the whole shoot.
 
 ### Sound comes first
-Viewers forgive a soft picture. They leave for bad sound.
+A soft picture can still be used. Words nobody can hear cannot.
 
 | Do | Why |
 |---|---|
@@ -87,7 +87,7 @@ Record 15 seconds, then listen on earphones before the real take. Never trust th
 | Product in the hand | Plain background. Hold the product still for 2 seconds at the start and end of each move |
 | Walking and talking | Hold the camera with both hands at arm's length or use a stabiliser. Keep the sun on the face |
 
-Look into the lens, not at the screen. On a phone, use the back camera, which is the better one, and wipe the lens first.
+Look into the lens, not at the screen. On a phone, use the back camera, which is usually the better one, and wipe the lens first.
 
 ### Screen recordings
 - Record the screen at `1920x1080`. Zoom the app or the browser to 125 or 150 percent so text reads on a phone.
@@ -111,7 +111,7 @@ Then film 15 seconds of the real thing, play it back full screen and look for th
 - [ ] **Eyes sharp.** Zoom into the playback. A fault when the wall is sharper than the face. Lock focus on the face again.
 - [ ] **Skin and white things look natural.** A fault when they are orange, green or blue. Turn off the lamp that differs, then set white balance by hand if the camera has it.
 - [ ] **No bright patch.** Forehead, window or paper is not pure white with no detail. Lower the exposure a little. Dark can be lifted later, white cannot be brought back.
-- [ ] **No flicker or bands.** Look at lamps and screens in the playback. A fault when they pulse. Switch that lamp off, or match the shutter to the local mains power.
+- [ ] **No flicker or bands.** Look at lamps and screens in the playback. A fault when they pulse. Switch that lamp off, or match the shutter to the local mains power. Sony gives 1/50 or 1/100 for 50 hertz and 1/60 or 1/120 for 60 hertz, and says LED lamps may need fine tuning ([its page](https://www.sony.com/electronics/support/articles/00122281)).
 - [ ] **Horizon and door frames are straight.** Level the phone.
 - [ ] **Nothing grows out of the head.** A lamp, a plant or a shelf line. Move the person by a step.
 - [ ] **Sound has no hum, echo, rustle or click.** Listen for clothes against the microphone, bracelets, a chair. Remove the thing.
@@ -159,7 +159,7 @@ A simple plan for time is ten minutes of filming for each minute of finished tal
 Copy the files to two places before deleting anything from the card or the phone. Name them by date, beat and take. Hand the take log to the editor with the files.
 
 - [ ] The number and size of files match in both copies, and one file from each opens.
-- [ ] Files were moved by cable or a full quality transfer. Chat apps shrink video without saying so.
+- [ ] Files were moved by cable or a full quality transfer. Chat apps usually shrink video.
 - [ ] Consent forms are kept with the files.
 
 ## Output

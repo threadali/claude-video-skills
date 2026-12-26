@@ -27,7 +27,7 @@ The examples come from a made up bakery. How a tool reads a prompt differs from 
 | Fast exciting shot of the oven | The oven door drops open, orange light spreads over the floor, camera locked | Mood in place of an event |
 
 ## Prompting from a still
-- Describe only what moves and how the camera behaves. Describing the picture again can make the model redraw it.
+- Describe only what moves and how the camera behaves. Runway's guide warns that describing the picture again in detail can reduce the motion or give unexpected results.
 - Choose a still with room for the movement. A hand at the edge of the frame has nowhere to go.
 - Pick a still in the middle of an action and not in a pose.
 - Fix the still first. A sixth finger in the picture stays in the clip.
@@ -77,7 +77,7 @@ The examples come from a made up bakery. How a tool reads a prompt differs from 
 
 ## Putting the clips together
 - Cut most clips to 2 to 4 seconds. Faults show with time.
-- Trim the first and last moments, where movement starts and settles.
+- Look hard at the first and last moments, where movement starts and settles, and trim them when they are weak.
 - Give all clips one colour correction and one light grain, so they belong together.
 - Add sound to every clip, such as a room, a footstep, an oven. Silent generated footage feels false first.
 - Lay text, numbers and logos on top in the edit.

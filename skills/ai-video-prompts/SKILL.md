@@ -89,12 +89,12 @@ Then read each one against this list.
 - [ ] **No contradictions.** Close shot with a full view of the street. Night with bright sun. Locked camera with a slow push. Remove one.
 - [ ] **Movement has a speed and an end.** "Slowly, then rests" and not only "moves".
 - [ ] **Camera and subject movement are told apart.** "The camera stays still while she walks to the left."
-- [ ] **What you do not want is not in the main text.** Naming a thing often brings it in. Put it in the leave out field, or say what is there instead, such as "an empty street".
+- [ ] **What you do not want is not in the main text.** Naming a thing can bring it in. Runway, for one, says "no" phrasing is not supported in its Gen-4 model and may do the opposite ([its guide](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide)). Say what is there instead, such as "an empty street", or use the leave out field when the tool has one.
 - [ ] **No text, logo or number** is asked for.
 - [ ] **Card words are identical** to the card, copied and not typed again.
 
 ## Step 5. Keep the shots consistent
-- Where the tool takes a reference image, make one good still of the character and the setting first and start every shot from it. Image to video gives more control than text alone.
+- Where the tool takes a reference image, make one good still of the character and the setting first and start every shot from it. The still fixes the look, so the prompt can deal with the movement.
 - Keep the light and the time of day the same within a scene.
 - Plan cuts on action or on a change of framing. Two shots with the same framing rarely match well enough to cut between.
 - Reuse the seed when the tool offers one and a take was close.

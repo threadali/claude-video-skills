@@ -70,6 +70,15 @@ List every claim from the voice, the text, the cover and the description in one 
 - [ ] **File size and type.** Both are inside the limit you looked up today. Lower the bitrate a step and look at the darkest shot again.
 - [ ] **Watermarks.** No logo of an editing tool, stock library or another platform. Export clean from the project.
 
+What the platforms' own pages said on 26 December 2026. Open the page again on the day of posting.
+
+| Platform | Length | Shape | Page |
+|---|---|---|---|
+| YouTube Shorts | Up to 3 minutes. Over 1 minute with an active copyright claim, it is blocked | Square or vertical | [YouTube Help](https://support.google.com/youtube/answer/15424877) |
+| Instagram Reels | 3 seconds to 15 minutes when a tool posts through Meta's interface. The limit in the app may differ | 9:16 recommended | [Meta for Developers](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media) |
+| TikTok | Up to 10 minutes when a tool posts for you, less on some accounts. The limit in the app may differ | 9:16 recommended for ads | [TikTok for Developers](https://developers.tiktok.com/doc/content-posting-api-media-requirements) and [TikTok Ads](https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads) |
+| LinkedIn | 3 seconds to 15 minutes from a computer | From 1:2.4 to 2.4:1 | [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a548372) |
+
 ## 9. Sound
 - [ ] **Phone speaker.** Every word is understood at half volume. A fault is any word you guessed. Lower the music under that line before raising the voice.
 - [ ] **Clipping.** Listen to the loudest words and laughs, and read the true peak. A fault when it crackles or the peak is at or above zero. Lower the gain at the source clip. A limiter on the finished mix cannot repair a clipped recording.
@@ -86,10 +95,10 @@ List every claim from the voice, the text, the cover and the description in one 
 - [ ] **Black pictures.** Go to each one the script listed and look one frame either side. A fault when it is a gap between clips. Close the gap.
 - [ ] **Stray frames.** Step through every cut. A fault is one or two frames of another shot. Trim the clip edge.
 - [ ] **Frozen pictures.** Go to each one listed. A fault when a clip ran out and held its last frame. Extend or replace the clip.
-- [ ] **Flashing.** Look for fast full screen flashes or strobing patterns. These can harm people with photosensitive epilepsy. Remove or slow them. When in doubt, hold and run a proper flash test.
+- [ ] **Flashing.** Look for fast full screen flashes or strobing patterns. These can harm people with photosensitive epilepsy. The [web accessibility guideline](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html) allows no more than three flashes in any one second. Remove or slow them. When in doubt, hold and run a proper flash test.
 - [ ] **Spelling on screen.** Read every card, label, chart and button letter by letter. Correct at the source project.
 - [ ] **Placeholders.** Search for "Lorem", "Your text here", "Title", "XX" and an empty name line. A fault is any one. Fill or remove it.
-- [ ] **Private details.** Screens, papers, badges and tabs show no names, emails, keys, addresses or client data. Blur with a solid block and check the first and last frame of the move. Light blur on text can sometimes be read back.
+- [ ] **Private details.** Screens, papers, badges and tabs show no names, emails, keys, addresses or client data. Cover them with a solid block and check the first and last frame of the move. Researchers have [read back blurred text](https://crysp.petsymposium.org/popets/2016/popets-2016-0047.pdf), so blur is not enough.
 - [ ] **Colour from shot to shot.** Skin and white objects look the same across cuts. A fault when one clip turns blue or orange. Match white balance before any look is added.
 - [ ] **Flat or washed out.** A still from the export looks like the project. A fault when highlights are grey or burnt, often from footage in a phone's high range mode. Convert that footage to standard range first.
 - [ ] **Generated shots.** Look at hands, teeth, text, reflections, and whether objects keep their shape and count between shots. A fault when the product differs from the real one. Replace the shot with real footage for anything being sold.
@@ -98,7 +107,7 @@ List every claim from the voice, the text, the cover and the description in one 
 ## 11. Rights
 Make a list of every asset with where it came from, the licence and what the licence allows.
 
-- [ ] **Music.** The licence names this kind of account, this platform and paid use when it applies. A fault when the answer is "it was in the app". App libraries for personal use may not cover a business. Swap to a track licensed for the use.
+- [ ] **Music.** The licence names this kind of account, this platform and paid use when it applies. A fault when the answer is "it was in the app". App libraries for personal use may not cover a business. TikTok gives business accounts [its commercial library only](https://ads.tiktok.com/resources/help/article/how-to-use-the-commercial-music-library). Swap to a track licensed for the use.
 - [ ] **Sound effects.** Same test, including the ones that came with an editing template.
 - [ ] **Footage and pictures.** Each clip is owned, licensed or given in writing. A credit is not a licence. Replace what has no paper.
 - [ ] **Clips from other creators.** Permission is in writing. A claim of fair use goes to a person who can judge it. This is a hold.

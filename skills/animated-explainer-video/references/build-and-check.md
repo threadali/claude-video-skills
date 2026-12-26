@@ -4,7 +4,7 @@
 - Fix the size and frame rate first. `1080x1920` for vertical or `1920x1080` for wide, at 30 frames a second.
 - Drive every movement from the frame number, so the same frame always renders the same picture.
 - Load fonts and images from local files. Nothing is fetched from the network during a render.
-- Keep text inside the safe area, about 220 pixels clear at the top and 420 at the bottom of a vertical frame.
+- Keep text inside the safe area, starting with about 220 pixels clear at the top and 420 at the bottom of a vertical frame. Reels ads need more, about 270 and 670, so check the platform.
 - Use the versions already in the project. Do not upgrade a render tool in the middle of a job.
 
 **What breaks a code render, and the cure**
@@ -19,6 +19,8 @@
 | Sound drifts | Picture and sound were cut at different rates | One frame rate, times written in frames |
 | Edges look soft | Moves by part of a pixel, or a small picture made large | Whole pixels for text at rest, larger sources |
 | Colours differ from the brand | A colour conversion at export | Export a card with the four colours and compare |
+
+The first three rows match the Remotion pages on [flickering](https://www.remotion.dev/docs/flickering) and [fonts](https://www.remotion.dev/docs/fonts), read 26 December 2026. For another tool, check its own pages.
 
 **A build order that saves work**
 1. All words, times and colours in one place, apart from the scenes. A new price is then one change.

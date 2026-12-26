@@ -15,7 +15,7 @@
 | v2.1 | version two point one | |
 | 5 to 10 min | five to ten minutes | Never a dash between numbers |
 
-For a respelling, write what the ear hears, with the strong part in capitals, such as "KAL ih per". For a voice tool, try joined plain letters first, such as "kaliper", then test it inside a sentence. A word can be right alone and wrong next to another.
+For a respelling, write what the ear hears, with the strong part in capitals, such as "KAL ih per". For a voice tool, try a plain respelling such as "kaliper", or the tool's own pronunciation list when it has one, then test it inside a sentence. A word can be right alone and wrong next to another.
 
 ## Recording a voice at home
 - [ ] **Room.** Curtains, bed, sofa, open wardrobe with clothes. Clap once. A fault when you hear a ring. Hang a blanket behind the person who speaks, since the voice hits that wall first.

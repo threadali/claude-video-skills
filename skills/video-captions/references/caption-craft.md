@@ -61,7 +61,7 @@ To stretch, take two spoken words far apart. Real distance divided by caption di
 - [ ] A comma before the thousandths in `.srt`, a full stop in `.vtt`. A `.vtt` file starts with the line `WEBVTT`.
 - [ ] One empty line between captions and none inside a caption. An empty line inside cuts the caption in half.
 - [ ] Numbers run from 1 with no gaps.
-- [ ] No styling tags that the platform shows as text. Test one caption before the whole file.
+- [ ] No styling tags. YouTube reads none in an `.srt`, and other players differ. Test one caption before the whole file.
 - [ ] Copy and paste from a word processor can change quotes, dashes and the arrow in the time line. Check the arrow.
 
 ## Places a careless pass misses
