@@ -20,3 +20,18 @@ Hook 4 fails the agrees test, since pushing pads off a bench shows waste and the
 2. Hook 2. It names the commuter and gives the cause in six words, which suits a viewer searching for the problem.
 
 Sources needed. None, no number is claimed. Hook 4 would need a line in the video on when pads do need replacing, so the claim keeps its limits.
+
+The line that follows hook 1 is "If your disc brake squeals, the pads are dirty." It names the viewer and the cause. The promise is kept at second 5, when the wheel comes out and the rag goes on the rotor. The first sound is the wheel humming, then nothing when the brake closes.
+
+## A repair
+The same shop sent a posted short and said people swipe away. The opening was "Hey guys, welcome back, today we are looking at brakes", over the mechanic walking to the bench.
+
+| Part | Old | Fault | New |
+|---|---|---|---|
+| Spoken line | Hey guys, welcome back, today we are looking at brakes | Starts slow, and vague, since "brakes" could be any video | This brake screamed a minute ago. |
+| First frame | Mechanic walking to the bench | Nothing to see yet | Wheel spinning, brake squeezed, no noise |
+| Text | Brake tips | Could sit on any video | Silent now |
+
+What it takes. The silent wheel is already in the video at second 41, so the shot moves to the front. One new spoken line is recorded on the phone. Nothing else is filmed.
+
+What cannot be done. The posted video keeps its picture. The new opening is for a fresh upload, and the person decides whether to post it again.
