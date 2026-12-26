@@ -24,3 +24,26 @@ A 30 second wide explainer for a made up app that splits a restaurant bill. Rout
 
 ## Stills to approve
 Scene 2 with all lines drawn, scene 3 with the red bar, scene 4 with the bars at their final heights, scene 5 with four ticks.
+
+## The picture for the idea
+What changes is each person's share. It is drawn as four bars from scene 3 to scene 5, and nothing else stands for money. The comparison stops at shared dishes, which the voice covers by naming the wine.
+
+## Reading time check
+
+| Scene | Text | Words | Needs | Has | Result |
+|---|---|---|---|---|---|
+| 1 | Who owes what? | 3 | 2 s | 2.4 s after the bill lands | fits |
+| 3 | Equal is not fair | 4 | 2.3 s | 3 s | fits |
+| 4 | Pay for what you had | 5 | 2.7 s | 5 s | fits |
+| 5 | Settled in a minute | 4 | 2.3 s | 2.5 s | fits, little to spare |
+
+## Costly scenes and simpler versions
+
+| Scene | Why it costs | Simpler |
+|---|---|---|
+| 2 | Eight lines have to find eight items | Items light up in the colour of the person, no lines |
+| 4 | Bars, bill and faces change together | Bars only. The bill has already left |
+
+## Open questions
+- "Settled in a minute" is a claim. It needs a measured time from the app, or the text becomes "Settled at the table".
+- The colour red marks the unfair bar. A small label is added for viewers who cannot tell red from the coral accent.
