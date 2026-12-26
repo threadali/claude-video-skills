@@ -45,7 +45,7 @@ Never invent a number or a finding for a public only audit. Say in the first lin
 | Faceless channel | Check for one recognisable voice, format and look, and for sources and rights in every video |
 | Search channel | Old videos keep earning. Look at topics, titles, chapters and the path to a second video |
 | Feed channel | Package and openings carry the result. Search setup comes last |
-| Mostly Shorts | Read viewed against swiped away and the first frame. Do not mix with long videos in any median |
+| Mostly Shorts | Read the share who stayed to watch, once called viewed against swiped away, and the first frame. Do not mix with long videos in any median |
 | Mixed subjects or languages | Check whether one audience could want both. If not, the promise is the problem |
 | Views dropped suddenly | Start with the drop routine below, before the seven checks |
 
@@ -56,7 +56,7 @@ Bad comparisons cause bad advice, so do this before reading anything.
 - [ ] **Leave out videos that are too young.** A video from this week has not had its chance. Use only videos at least 28 days old for views, or compare every video on its first 28 days when the export allows it.
 - [ ] **Watch the age effect.** An old search video has had years to collect views. Judge a new one against videos of a similar age.
 - [ ] **Mark the odd ones.** Paid promotion, a mention by a large channel, a news event or a video embedded on a busy site. Keep them in the table, leave them out of the lesson.
-- [ ] **Read click rate with impressions.** Click rate often falls when a video is shown to more strangers. A lower rate on ten times the impressions is a success.
+- [ ] **Read click rate with impressions.** YouTube says it is natural for click rate to be lower when a video gets a lot of impressions, such as on the home page ([help page](https://support.google.com/youtube/answer/7628154), read 26 December 2026). A lower rate on ten times the impressions is a success.
 - [ ] **Read share watched with length.** Compare a 4 minute video with other short ones. For a mixed list, use average minutes watched as well.
 - [ ] **Check the size of the sample.** Under eight videos in a group, call the median rough and lean on what you see in the videos.
 

@@ -12,7 +12,7 @@ People decide on the title and thumbnail together, in about a second, at the siz
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
 ## Ground rules
-- Never promise in the package what the video does not deliver. A click that ends in a swipe away teaches the platform to stop showing the video.
+- Never promise in the package what the video does not deliver. YouTube says a misleading title can make viewers stop watching, which can hurt how the video is found.
 - **Numbers, results and stories in a title are true** and are in the video. A figure the person has not supplied is not used.
 - **No real person's face or a brand's logo** in a way that suggests they took part or approve.
 - **No copying** another channel's title or picture. A shape can be shared, the words and the scene cannot.
@@ -74,7 +74,7 @@ Most videos lean one way. Say which, and write for it.
 | The channel is small and has few regular viewers | The channel has viewers who come back |
 
 ## Step 3. Ten titles
-- The promise sits in the first 40 characters, because feeds cut titles short. The whole title stays under 60.
+- The promise sits in the first 40 characters, because viewers may see only part of a title. The whole title stays under 60. YouTube allows 100, so 40 and 60 are working limits and not platform rules.
 - A number, a name or a date beats an adjective.
 - One idea. If it needs "and", it is two videos.
 - At most two words in capitals, and no row of symbols.
@@ -145,7 +145,7 @@ Three titles and three pictures make nine pairs. Score each pair by the number o
 Then read the opening of the script. The first spoken line and the first frame should look like the answer to this pair. If they do not, send the pair and the opening to `video-hook-writer` together.
 
 ## Step 6. Test plan
-Recommend one pairing and one challenger. If the channel has YouTube's test and compare feature, run the two there and let it finish. If not, publish the first choice, note impressions and click rate after the first days, and swap only one element at a time. Judge against the channel's own usual numbers and not against a figure from a blog.
+Recommend one pairing and one challenger. If the channel can use YouTube's own title and thumbnail test, run the two there and let it finish. It takes up to three versions, runs from Studio on a computer, does not cover Shorts and picks the winner by watch time ([help page](https://support.google.com/youtube/answer/16391400), read 26 December 2026). If not, publish the first choice, note impressions and click rate after the first days, and swap only one element at a time. Judge against the channel's own usual numbers and not against a figure from a blog.
 
 - [ ] The two versions differ in idea. Two shades of one picture teach nothing.
 - [ ] The number to watch is written down before the test. Click rate alone can be won by a misleading package, so read share watched beside it.

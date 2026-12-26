@@ -53,4 +53,4 @@ Titles 8 and 9 are out. The "I fixed 40 brakes" story shape was not written, sin
 | Honest | pass, the rag is the real one from the shoot |
 
 ## Recommended pair and test
-Title 1 with thumbnail B. Challenger, title 2 with thumbnail A. Run them in YouTube's test and compare if the channel has it. If not, publish the first pair, note impressions and click rate after seven days against the channel's own median, and change one element only.
+Title 1 with thumbnail B. Challenger, title 2 with thumbnail A. Run them in YouTube's own title and thumbnail test if the channel has it. If not, publish the first pair, note impressions and click rate after seven days against the channel's own median, and change one element only.

@@ -3,7 +3,7 @@
 The examples come from a made up bike shop.
 
 ## The first two lines
-They do two jobs. They tell a person scanning the results that this is the right video, and they hold the words that person typed.
+They do two jobs. They tell a person who has not opened the description that this is the right video, and they hold the words that person typed.
 
 | Weak | Better | Why |
 |---|---|---|
@@ -65,7 +65,7 @@ A correction beats the other two. Put it in the description as well, near the to
 - The spoken last line and the card point to the same video.
 
 ## Hidden places that go wrong
-- Upload defaults, which add an old link or an old disclosure to every new video.
+- Upload defaults, which fill in settings such as the title and tags on new uploads from a browser. Look at what yours add.
 - A copied description from the last video, with its chapters or its campaign tag still in it.
 - The category and the language, left on whatever was used before.
 - The file attached as captions, which belongs to an earlier edit.

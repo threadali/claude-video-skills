@@ -7,7 +7,7 @@ metadata:
 
 # YouTube video SEO
 
-YouTube finds a video through its title, the first lines of its description, its captions and how viewers respond to it. This skill writes the parts you control so they match the words people type.
+YouTube says its search looks at how well the title, tags, description and the video itself match the search, and at how viewers respond. This skill writes the parts you control so they match the words people type.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -65,7 +65,7 @@ With no way to look, mark the searches as proposed and say what to check.
 
 | Part | Rule |
 |---|---|
-| Lines 1 and 2 | What the viewer gets, in the words they would type. These lines show in search results and above "more" |
+| Lines 1 and 2 | What the viewer gets, in the words they would type. Viewers see these lines before they open the rest |
 | Line 3 | The one link or resource promised in the video |
 | Chapters | The list with timestamps |
 | Body | 100 to 200 words that explain the video in plain sentences, using the three searches naturally, once each |
@@ -102,7 +102,7 @@ It reads every line that starts with a time, prints each chapter with how long i
 PASS means the list has the right form. Play each time once, because the script cannot hear whether the point starts there. A line in the body that begins with a time, such as `5:30 is my favourite part`, is read as a chapter. Turn it round.
 
 ## Step 4. Tags and hashtags
-Tags are a weak signal. Use them for spellings, short forms, tool names and the main topic, about 5 to 15 in all, and never for unrelated or trending words. Hashtags go at the end of the description, three at most, because YouTube shows only the first three above the title.
+YouTube says tags play a minimal role, apart from names people often misspell. Use them for spellings, short forms, tool names and the main topic, about 5 to 15 in all, and never for unrelated or trending words. Hashtags go at the end of the description, three at most. YouTube shows up to three by the title and picks them from all you add, so a few exact ones leave it no poor choice.
 
 - [ ] Each tag would be true if read aloud over the video.
 - [ ] Common misspellings of the main name are there, once each.
@@ -123,9 +123,9 @@ Close forms count, such as "squeaky brake" for "brake squeaks". Write the words 
 
 | Step | Why |
 |---|---|
-| Upload a corrected caption file | Automatic captions get names and terms wrong, and captions are read as text |
+| Upload a corrected caption file | Automatic captions can get names and terms wrong, and many viewers read them |
 | Add the video to a playlist | Playlists send viewers to the next video and give context |
-| Add an end screen and one card | Point to the one video this viewer would watch next |
+| Add an end screen and one card | Point to the one video this viewer would watch next. An end screen needs a video of 25 seconds or more and sits in the last 5 to 20 seconds |
 | Pin a comment | A question or the promised link, to start replies |
 | Name the language | So the right captions and audience are matched |
 
@@ -151,7 +151,20 @@ For a video that gets no search views, run the query test first. Rewrite the fir
 Do not touch a video that already brings steady search views without a reason. Copy its present title and description into the notes first, so the change can be undone.
 
 ## Shorts
-A Short has little room. Put the search words in the title, one line of description, up to three hashtags and a link to the long video it came from.
+A Short has little room. Put the search words in the title, one line of description and up to three hashtags. Links in a Short's description or comments cannot be clicked. To send viewers to the long video it came from, set it as the related video in Studio, which needs advanced features on the channel.
+
+## Where these YouTube rules come from
+Read on YouTube Help on 26 December 2026. Look again when a rule decides something.
+
+| Rule | Help page |
+|---|---|
+| Chapters | [Video chapters](https://support.google.com/youtube/answer/9884579) |
+| Hashtags | [Hashtags](https://support.google.com/youtube/answer/6390658) |
+| Tags | [Tags](https://support.google.com/youtube/answer/146402) |
+| Description | [Tips for descriptions](https://support.google.com/youtube/answer/12948449) |
+| End screens | [End screens](https://support.google.com/youtube/answer/6388789) |
+| Links in Shorts | [Sharing links](https://support.google.com/youtube/answer/13748639) |
+| Search | [How YouTube search works](https://support.google.com/youtube/answer/16090438) |
 
 ## Output
 1. The case and the three searches, each with where it was seen or the word proposed.

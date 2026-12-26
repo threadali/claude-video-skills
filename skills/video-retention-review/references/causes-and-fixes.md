@@ -68,5 +68,5 @@ A dip that recovers means viewers jumped over something and carried on. They sti
 - **The end is stretched.** On a very short video one second is a large part of the line, so a drop looks bigger than it is.
 - **An average hides two groups.** Half may leave at once and half stay to the end. The average time then describes nobody.
 - **A longer video keeps a smaller share.** Compare minutes watched as well before calling it worse.
-- **Late viewers differ from early ones.** The first days are mostly people who know the channel. Read the curve again after a few weeks when the video finds strangers.
+- **Late viewers differ from early ones.** The first days may bring mostly people who know the channel. Read the curve again after a few weeks when the video finds strangers.
 - **The biggest step is not always the one to fix.** A step late in the video touches fewer people than a smaller one near the start.

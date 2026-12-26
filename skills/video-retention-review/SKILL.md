@@ -18,13 +18,13 @@ The retention graph is the most honest feedback a video gets. It shows the secon
 - **Look a little before the drop.** People decide to leave, then leave. The cause usually sits in the few seconds before the fall shows.
 - **The channel is the yardstick.** No outside benchmark is used, and none is quoted.
 - **One change for the next video.** Everything else is parked.
-- **Nothing is edited on the live video** by this skill. The owner decides, because trimming a live video cannot always be undone.
+- **Nothing is edited on the live video** by this skill. The owner decides, because YouTube says changes saved in the Studio editor cannot be undone ([help page](https://support.google.com/youtube/answer/9057455), read 26 December 2026).
 
 ## What you need first
 
 | Item | What it opens up | When it is missing |
 |---|---|---|
-| Retention for this video, as an export or a clear screenshot with its time axis | Everything | Stop. Say what to export and from where, which in YouTube Studio is the video's Analytics, then Engagement, then audience retention |
+| Retention for this video, as an export or a clear screenshot with its time axis | Everything | Stop. Say what to export and from where, which in YouTube Studio is Content, then the video's Analytics, then the audience retention report on the Overview or Engagement tab. It can take a day or two to fill |
 | Transcript or script with times | The reason for each event | Ask for it, or watch the video at each time. Without either, list the times and leave the reasons empty |
 | The same numbers for the last five to ten videos of the same kind and length | Whether a drop is unusual | Say plainly that the comparison is missing, and call nothing good or bad |
 | Impressions, click rate and traffic sources | Whether the package or the video is at fault | Do not judge the title and thumbnail |
@@ -50,7 +50,7 @@ There is no retention number that is good everywhere. A 12 minute tutorial and a
 
 - [ ] **Like with like.** Same format, and a length within about a third of this one. A wider spread makes the midpoint and the end useless.
 - [ ] **Median, not average.** One hit pulls an average up.
-- [ ] **Similar traffic.** A video pushed to strangers on the home feed keeps fewer people than one watched by subscribers. When the sources differ a lot, say it beside the gap.
+- [ ] **Similar traffic.** People who find a video on the home feed may leave sooner than people who know the channel. When the sources differ a lot, say it beside the gap.
 - [ ] **Same age.** Compare the first weeks with the first weeks when the data allows.
 
 ## Step 1. Get the numbers
@@ -121,7 +121,7 @@ Two shapes together need a choice. Take the one that sits earlier, since everybo
 With no click data, leave this step as not checked.
 
 ## Shorts
-For a Short, read viewed against swiped away first, then how much of the video the average viewer watched. A low viewed share points at the first frame and first line. A good viewed share with a low average points at the middle. A share watched above 100 percent means people replayed, so note what looped.
+For a Short, read the share who stayed to watch first, which older reports call viewed against swiped away, then how much of the video the average viewer watched. A low viewed share points at the first frame and first line. A good viewed share with a low average points at the middle. A share watched above 100 percent means people replayed, so note what looped.
 
 - [ ] **First frame.** Look at it as a still. A black, blurred or empty frame explains a low viewed share before any word does.
 - [ ] **Point by second 2.** Write the words said by then. If a stranger could not name the subject, that is the change.
@@ -147,7 +147,7 @@ Little can be changed after upload. Say what can, quickest first.
 1. **Pin a comment** that points to the best moment.
 2. **Add or correct chapters**, so skippers land on the right part instead of leaving.
 3. **Fix the title and thumbnail** if the early drop points at the package. Change one, note the date.
-4. **Trim a dead section** with the platform's editor. Ask first. Check how it treats captions, chapters, end screens and the ability to undo on the platform's help page, and keep a copy of the original.
+4. **Trim a dead section** with the platform's editor. Ask first. A saved trim on YouTube cannot be undone, so keep a copy of the original. Check how it treats captions, chapters and end screens on the platform's help page.
 5. **Cut a new Short** from the replayed moment with `long-video-to-shorts`.
 
 Uploading the video again loses its views, comments and links. Advise it only for a serious fault, and let the owner decide.

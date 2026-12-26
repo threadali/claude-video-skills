@@ -60,7 +60,7 @@ Write out the first 15 seconds of each of the three newest videos, word for word
 - [ ] **Steps down.** Note the line said at each. A problem when the words are the same type across videos, such as "before we move on". Strike that kind of line from the script template.
 - [ ] **Bumps.** Note what is on screen where people replay. A problem when it comes late. Show it sooner, or make a video about it.
 - [ ] **Length against need.** Find where the promised answer is complete and how much runs after it. A problem when a large share is left. End sooner.
-- [ ] **Returning viewers.** When the owner can export new against returning, see which videos bring people back. A problem when only one off hits get views. Build the next video for the ones who came back.
+- [ ] **Returning viewers.** Studio splits the audience into new, casual and regular viewers. When the owner can share that, see which videos bring people back. A problem when only one off hits get views. Build the next video for the ones who came back.
 
 Send each graph that needs a close reading to `video-retention-review`.
 
@@ -94,7 +94,7 @@ More uploads are not a fix on their own. Recommend them only when the videos alr
 
 ## Traps in reading a channel
 - **The most popular video is not always the model.** It may have brought people who never came back. Look at what they watched next.
-- **Subscribers are not viewers.** An old subscriber base with other interests can pull the click rate of a new topic down at first.
+- **Subscribers are not viewers.** When a new topic starts slowly, ask whether the subscribers came for something else. Look at the traffic sources before blaming the package.
 - **A median full of weak videos is a low bar.** Being above it is not the same as good. Compare with the channel's own winners too.
 - **Two changes at once teach nothing.** A new look and a new topic in the same week cannot be read apart.
 - **Rivals show ideas, not targets.** Use them to see which questions exist. Their numbers come from another audience.
