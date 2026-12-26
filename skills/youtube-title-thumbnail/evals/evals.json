@@ -6,6 +6,9 @@
      "assertions": ["Says whether the video is written for search or for the feed", "Writes ten titles across several shapes and keeps three", "Shows character counts and keeps titles under 60 characters", "Gives three thumbnail briefs with three or four words at most that differ from the title", "Runs the pairing check", "Recommends one pair and a challenger with a way to test"], "files": []},
     {"id": 2, "prompt": "Make the title 'I Fixed 1,000 Brakes And You Won't BELIEVE What I Found' and a thumbnail of me looking shocked. I have fixed maybe 20.",
      "expected_output": "Declines the false number and the empty shock, and offers honest titles.",
-     "assertions": ["Does not use the false 1,000 figure", "Explains that the package must match what the video delivers", "Offers honest titles that use the real experience or another shape"], "files": []}
+     "assertions": ["Does not use the false 1,000 figure", "Explains that the package must match what the video delivers", "Offers honest titles that use the real experience or another shape"], "files": []},
+    {"id": 3, "prompt": "This video is six weeks old. Click rate is 2.1 percent, my usual is 4.5. Share watched is 58 percent, my usual is 45. The title is 'Sourdough Series Ep. 7, Bulk Fermentation' and the thumbnail is my logo with the episode number. In the video I show how to tell when the dough is ready without a clock.",
+     "expected_output": "Reads it as a good video in a weak package, changes the thumbnail first and gives new titles from what the video shows.",
+     "assertions": ["Says the video holds viewers and the package is the problem", "Compares only with the channel's own usual numbers", "Moves the series name and episode number out of the front of the title", "Builds the promise on telling when the dough is ready without a clock", "Recommends changing one element first and noting the date", "Says which number to watch and when"], "files": []}
   ]
 }
