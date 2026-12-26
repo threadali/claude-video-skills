@@ -9,7 +9,8 @@ Usage:
 It lists four kinds of cut:
     silence   a gap between two captions longer than --min-gap
     filler    a caption that is only filler words (sure), or holds some (check)
-    restart   a line the speaker began, dropped and began again
+    restart   a line the speaker began, dropped and began again (sure), or two
+              lines that open with the same three words (check, may be a list)
     slow      a caption that stays up far longer than its words need
 
 A cut marked "sure" can be made from the transcript alone. A cut marked
@@ -24,6 +25,8 @@ TIME = re.compile(r"(\d+):(\d\d):(\d\d)[,.](\d{1,3})\s*-->\s*(\d+):(\d\d):(\d\d)
 FILLERS = ["you know", "i mean", "sort of", "kind of", "um", "uh", "uhm", "er", "erm", "ah", "hmm",
            "basically", "literally", "so yeah", "okay so", "right so"]
 FILLER_RE = re.compile(r"\b(" + "|".join(re.escape(f) for f in FILLERS) + r")\b", re.I)
+
+FINISHED = re.compile(r"(?<!\.)[.!?][\"')\]]*\s*$")  # a full stop, not the dots of a dropped line
 
 
 def seconds(h, m, s, ms):
@@ -83,18 +86,21 @@ def main():
         found = FILLER_RE.findall(cue["text"])
         only_filler = found and not plain_words(left)
         nxt = cues[i + 1] if i + 1 < len(cues) else None
-        restart = False
+        # Sure only when the line stops unfinished and the next one says all of it and goes on.
+        # Two finished lines that open alike may be a list said on purpose, so a person reads them.
+        restart = maybe_restart = False
         if nxt and len(words) >= 2:
-            head = plain_words(nxt["text"])[:len(words)]
-            if len(words) <= 6 and head == words and len(plain_words(nxt["text"])) > len(words):
-                restart = True
-            elif plain_words(nxt["text"])[:3] == words[:3] and len(words) >= 3:
-                restart = True
+            after = plain_words(nxt["text"])
+            restart = (len(after) > len(words) and after[:len(words)] == words
+                       and not FINISHED.search(cue["text"]))
+            maybe_restart = not restart and len(words) >= 3 and after[:3] == words[:3]
         if only_filler:
             cuts.append((cue["start"], cue["end"], "filler", True, cue["text"]))
         elif restart:
             cuts.append((cue["start"], nxt["start"], "restart", True, cue["text"]))
         else:
+            if maybe_restart:
+                cuts.append((cue["start"], nxt["start"], "restart", False, cue["text"]))
             if found:
                 cuts.append((cue["start"], cue["end"], "filler", False,
                              f"{len(found)} inside. {cue['text']}"))

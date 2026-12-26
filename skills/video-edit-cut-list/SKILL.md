@@ -85,7 +85,8 @@ It prints one row for each cut with its in and out time, the seconds saved, the 
 | silence | A gap between two captions of 0.8 seconds or more | Sure |
 | filler | A caption that is only filler, such as "um" or "okay so" | Sure |
 | filler | Filler inside a line that also has real words | Check, the transcript has no time for single words |
-| restart | A line begun, dropped and begun again | Sure, the first try goes |
+| restart | A line that stops unfinished, then is said again in full and goes on | Sure, the first try goes |
+| restart | Two lines that open with the same three words | Check, it may be a list or a point made twice |
 | slow | A caption far longer than its words need | Check, there is a pause or a mumble inside it |
 
 Use `--min-gap` to change the shortest silence and `--pad` for the quiet left on each side of a cut. The script reads caption times, so a cut is as exact as the transcript. Automatic transcripts drop some fillers. Say that the list is a floor and not the full count.
@@ -94,7 +95,8 @@ Use `--min-gap` to change the shortest silence and `--pad` for the quiet left on
 
 | The script says | It may really be | Do this |
 |---|---|---|
-| restart | A list on purpose, such as "you need a rag" and "you need a pad", since both start with the same three words | Read both lines. Keep both when each one finishes |
+| restart, check | A list on purpose, such as "you need a rag" and "you need a pad" | Read both lines. Keep both when each one finishes. Cut the first when the second replaces it |
+| restart, sure | A short line that was finished, in a transcript with no full stops, such as "clean the rotor" and then "clean the rotor bolts" | Read both lines |
 | silence | A step being done on camera, or a pause before the payoff | Ask or mark check. In a demo, never pass a silence as sure from text |
 | silence | Speech the transcript missed, such as a second voice or a quiet word | Listen before cutting anything over three seconds |
 | filler | "You know" or "kind of" with a real meaning, such as "you know the noise" | Read it in the sentence |
