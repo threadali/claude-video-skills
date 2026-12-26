@@ -6,6 +6,9 @@
      "assertions": ["Gives a verdict in the first line", "Flags the trending song as a rights question for a business account", "Asks whether the customer agreed to appear", "Flags '9 out of 10' as a claim with no source", "Marks checks that need the final video as not checked", "Does not post anything"], "files": []},
     {"id": 2, "prompt": "Quick check on my YouTube video before it goes live at 5. Video link, title, thumbnail and description attached.",
      "expected_output": "Runs the fifteen checks in order and reports pass, fail or not checked with fixes.",
-     "assertions": ["Walks the checks in order with a result for each", "Checks that the first seconds keep the promise of the title and thumbnail", "Gives the time in the video for each fault", "Orders the fixes", "Says which platform rules were checked and when"], "files": []}
+     "assertions": ["Walks the checks in order with a result for each", "Checks that the first seconds keep the promise of the title and thumbnail", "Gives the time in the video for each fault", "Orders the fixes", "Says which platform rules were checked and when"], "files": []},
+    {"id": 3, "prompt": "final.mp4 is the finished 20 second vertical video, exported this morning. Check it before I post it. I have no licence papers for the music yet.",
+     "expected_output": "Measures the file with the script, looks at the frames, fills the fifteen areas and gives a hold because the music licence is missing.",
+     "assertions": ["Runs or offers to run scripts/inspect_video.py on the file", "Looks at the frames named in a finding and does not judge from the measurements alone", "Gives a time and an exact quote or frame description for each fault", "Gives a hold because the music rights are not confirmed", "Marks anything it could not see or hear as not checked with the reason", "Lists what must be true on the check after the fixes"], "files": []}
   ]
 }

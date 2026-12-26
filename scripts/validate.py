@@ -56,6 +56,8 @@ SCRIPT_RUNS = [
      ["skills/video-retention-review/assets/sample-retention.csv", "--usual", "65,45,30"], 0),
     ("skills/youtube-channel-audit/scripts/channel_numbers.py",
      ["skills/youtube-channel-audit/assets/sample-videos.csv"], 0),
+    # No sample video ships, so this run only proves it stops cleanly on a missing file.
+    ("skills/video-pre-publish-check/scripts/inspect_video.py", ["no-such-file.mp4"], 2),
 ]
 
 

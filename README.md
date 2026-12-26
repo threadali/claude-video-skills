@@ -51,7 +51,7 @@ cp -r claude-video-skills/skills/* ~/.claude/skills/
 cp claude-video-skills/agents/*.md ~/.claude/agents/
 ```
 
-Seven skills ship a small Python script. They need Python 3 and nothing else.
+Eight skills ship a small Python script. Seven need Python 3 and nothing else. The one that measures a finished video also uses ffmpeg, and says so when it is not installed.
 
 <details>
 <summary>Update or remove</summary>
@@ -126,7 +126,7 @@ flowchart LR
 
 | Skill | Ask it to |
 |---|---|
-| `video-pre-publish-check` | Run fifteen checks on a finished video and say publish, fix first or hold |
+| `video-pre-publish-check` | Measure a finished video, walk over 100 tick list lines in fifteen areas and say publish, fix first or hold |
 | `video-retention-review` | Read a retention graph or CSV against your own channel and name the one change to make |
 | `youtube-channel-audit` | Audit a YouTube channel in seven checks, with medians, winners and misses from your export, and bring it down to one fix |
 
@@ -264,7 +264,7 @@ Give Claude the transcript with times and ask for the best clips. `long-video-to
 
 ### Do I need an API key or a video tool?
 
-No. Every skill works from what you type, paste or attach. The seven scripts need only Python 3. If you already use a video generator or an editor, the skills write for it and you run it.
+No. Every skill works from what you type, paste or attach. The scripts need Python 3, and the one that measures a finished video also uses ffmpeg. If you already use a video generator or an editor, the skills write for it and you run it.
 
 ### Does it work outside Claude Code?
 
