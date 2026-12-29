@@ -21,7 +21,7 @@ Words for a video that works on mute and holds a viewer from the first second to
 - A script that fails a check is fixed before it is handed over. It is never delivered with a caveat.
 
 ## Where the facts come from
-Use these in order. The person's own words and documents, their website and product pages, then a public source you opened and can name with its date. When two of them disagree, such as a price on the site and another in the brief, show both and ask. Do not pick. A fact from memory counts as no source.
+The person's words, documents and pages prove what their product does and what it costs. A result, a comparison with a rival or a claim about health, safety or the law needs an official or public source you opened and can name with its date. Where that source and the person disagree, the source wins and you say so. When two of their own facts disagree, such as a price on the site and another in the brief, show both and ask. A fact from memory counts as no source.
 
 When the script starts from a blog post, a page or a transcript, list its claims first and mark the one idea that can be shown in a picture. That idea is the video. The rest are other videos.
 
@@ -160,7 +160,7 @@ Keep every line the person did not mention. Change the row they named, run the c
 2. Three options as tables, each with its title, cover text, hook family and story shape.
 3. The checker's result for each.
 4. The recommended option and why, in one line.
-5. The source list. Each claim, the source and its date, and every `[needs source]` or `[presenter to supply]`.
+5. The source list. Each claim, the source and its date. Lines only the presenter can confirm go in one short list with the line, why it matters, what you found and room for the answer. No such line, no list.
 6. Open questions, with the answer you would pick.
 
 ## Done when

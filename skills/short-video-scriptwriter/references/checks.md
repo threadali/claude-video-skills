@@ -74,12 +74,12 @@ The lines below are how to test each row.
 - [ ] **Each option stands apart.** Different family, different first shot, different close.
 
 ## A second read
-Score each option from 1 to 5 on hook, structure, spoken lines, visuals, facts and pacing. An option passes when hook and facts are 4 or more and the rest are 3 or more. Give a verdict of ship, rewrite or drop, name the weakest beat and list up to 6 fixes. Score after a break or as a separate pass, never in the same breath as writing.
+Judge each option on hook, structure, spoken lines, visuals, facts and pacing, in words and with the line that shows it. Give a verdict of ship, rewrite or drop, name the weakest beat and list the fixes that matter. A weak hook or a fact that does not hold is never shipped, however good the rest is. Do this as a separate pass, never in the same breath as writing.
 
-Use these to keep the scores steady from one script to the next.
+Use these to keep the reading steady from one script to the next.
 
-| Score | Hook | Structure | Spoken lines | Visuals | Facts | Pacing |
+| Reads as | Hook | Structure | Spoken lines | Visuals | Facts | Pacing |
 |---|---|---|---|---|---|---|
-| 5 | Specific, kept, and voice, frame and text are one promise | Each beat causes the next | Could only be this speaker | The idea is clear with no sound | Every claim opened and matched | Fast and slow beats where they belong |
-| 3 | Clear but could be sharper | In order, one beat could go | Natural with a stiff line or two | Clear, with one shot that only decorates | Sourced, one limit missing | Even, a little flat |
-| 1 | Vague, slow or not kept | Beats could be shuffled | Reads like a web page | Pictures say nothing alone | A claim is invented or has no mark | Too fast to say or stalls |
+| Strong | Specific, kept, and voice, frame and text are one promise | Each beat causes the next | Could only be this speaker | The idea is clear with no sound | Every claim opened and matched | Fast and slow beats where they belong |
+| Fair | Clear but could be sharper | In order, one beat could go | Natural with a stiff line or two | Clear, with one shot that only decorates | Sourced, one limit missing | Even, a little flat |
+| Weak | Vague, slow or not kept | Beats could be shuffled | Reads like a web page | Pictures say nothing alone | A claim is invented or has no mark | Too fast to say or stalls |
