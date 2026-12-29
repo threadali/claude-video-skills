@@ -15,7 +15,7 @@ The examples come from a made up bike shop.
 - [ ] Mark questions, corrections, "this did not work for me" and people who answer each other.
 - [ ] Count how many different people ask, and not how many comments there are.
 - [ ] Leave out praise and jokes. They feel good and hold no idea.
-- [ ] A comment that disagrees well is a video.
+- [ ] A comment that disagrees well is a video, once its claim was checked.
 
 **The channel's own winners**
 1. Take the median of the last videos of the same format. Shorts and long videos are never mixed.

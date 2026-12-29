@@ -25,14 +25,14 @@ A made up bike shop with a small YouTube channel wants video ideas. The goal is 
 ## Kept after repair
 "When to replace brake pads" could not be shown well as a talk. With the box of worn pads on the bench it can, so it stays as a Short.
 
-## Scored
-| Rank | Idea | Pull | Proof | Showable | Fit | Total | Reason in one line |
+## Ranked
+| Rank | Idea | Pull | Proof | Showable | Fit | Effort | Reason in one line |
 |---|---|---|---|---|---|---|---|
-| 1 | Stop a squeaky disc brake | 5 | 5 | 5 | 5 | 20 | Asked at the desk most weeks and the result can be heard in second 1 |
-| 2 | Fix a flat without taking the wheel off | 4 | 5 | 5 | 4 | 18 | Close to the channel's best video, and easy to show |
-| 3 | Chain keeps skipping | 4 | 4 | 4 | 5 | 17 | Requested in comments, leads to a booking when the cause is wear |
-| 4 | When to replace brake pads | 2 | 5 | 4 | 5 | 16 | Cheap to film and points at a paid job |
-| 5 | E-bike battery care in winter | 3 | 2 | 2 | 3 | 10 | Timely, yet little to show and the proof is a manual |
+| 1 | Stop a squeaky disc brake | Strong | Strong | Strong | Strong | Medium | Asked at the desk most weeks and the result can be heard in second 1 |
+| 2 | Fix a flat without taking the wheel off | Strong | Strong | Strong | Fair | Medium | Close to the channel's best video and easy to show, but it seldom leads to a booking |
+| 3 | Chain keeps skipping | Strong | Fair | Strong | Strong | Large | Requested in comments, leads to a booking when the cause is wear, and two causes must be set up |
+| 4 | When to replace brake pads | Fair | Strong | Fair | Strong | Small | Cheap to film and points at a paid job |
+| 5 | E-bike battery care in winter | Fair | Fair | Fair | Fair | Medium | Timely, yet little to show and the proof is a manual |
 
 ## The top three, ready to script
 | Idea | Working title | Hook family | To film or gather |
@@ -41,11 +41,11 @@ A made up bike shop with a small YouTube channel wants video ideas. The goal is 
 | Fix a flat without taking the wheel off | Fix a flat tyre without taking the wheel off | Contrarian | A punctured tube, patch kit |
 | Chain keeps skipping | Why your chain keeps skipping and the 2 minute fix | Curiosity gap | A worn chain, a chain checker |
 
-## How the scores were given
-- **Squeaky brake, pull 5.** Two strong sources, the desk and a comment, both this month.
-- **Chain, proof 4.** The worn chain is on hand. The other two causes have to be set up first.
-- **Pads, pull 2.** One source, and people ask it about their own bike and not in general.
-- **E-bike battery, proof 2.** The maker's manual can be named as a source. The shop has not tested it.
+## Why they were judged that way
+- **Squeaky brake, strong pull.** Two strong sources, the desk and a comment, both this month.
+- **Chain, fair proof.** The worn chain is on hand. The other two causes have to be set up first.
+- **Pads, fair pull.** One source, and people ask it about their own bike and not in general.
+- **E-bike battery, fair proof.** The maker's manual can be named as a source. The shop has not tested it.
 
 ## A week at three hours
 One long video on the squeaky brake. Two Shorts cut from it. One cheap Short on worn brake pads, filmed at the same bench in the same hour. If the week runs short, drop the pads Short first.
@@ -60,4 +60,4 @@ One long video on the squeaky brake. Two Shorts cut from it. One cheap Short on 
 
 The plan fills all three hours, which leaves nothing for a problem. The suggestion is to move the pads edit to the next week from the start.
 
-Not checked. Search suggestions and views on other channels, since no tool could read them. Every row above is a proposal for the owner to confirm.
+Not checked. Search suggestions and views on other channels, since no tool could read them. The squeaky brake is the one to make first.
