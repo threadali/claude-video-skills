@@ -29,7 +29,7 @@ A made up bike shop with a small YouTube channel wants video ideas. The goal is 
 | Rank | Idea | Pull | Proof | Showable | Fit | Effort | Reason in one line |
 |---|---|---|---|---|---|---|---|
 | 1 | Stop a squeaky disc brake | Strong | Strong | Strong | Strong | Medium | Asked at the desk most weeks and the result can be heard in second 1 |
-| 2 | Fix a flat without taking the wheel off | Strong | Strong | Strong | Fair | Medium | Close to the channel's best video and easy to show, but it seldom leads to a booking |
+| 2 | Fix a flat without taking the wheel off | Fair | Strong | Strong | Fair | Medium | Close to the channel's best video and easy to show, but it seldom leads to a booking |
 | 3 | Chain keeps skipping | Strong | Fair | Strong | Strong | Large | Requested in comments, leads to a booking when the cause is wear, and two causes must be set up |
 | 4 | When to replace brake pads | Fair | Strong | Fair | Strong | Small | Cheap to film and points at a paid job |
 | 5 | E-bike battery care in winter | Fair | Fair | Fair | Fair | Medium | Timely, yet little to show and the proof is a manual |
