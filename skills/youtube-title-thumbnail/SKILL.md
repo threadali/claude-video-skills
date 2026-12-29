@@ -74,13 +74,13 @@ Most videos lean one way. Say which, and write for it.
 | The channel is small and has few regular viewers | The channel has viewers who come back |
 
 ## Step 3. Ten titles
-- The promise sits in the first 40 characters, because viewers may see only part of a title. The whole title stays under 60. YouTube allows 100, so 40 and 60 are working limits and not platform rules.
+- The promise sits in the first 40 characters, because viewers may see only part of a title. Most good titles end before 60. YouTube allows 100, so 40 and 60 are guides and not platform rules. A longer title stays when every word earns its place and the start works alone.
 - A number, a name or a date beats an adjective.
 - One idea. If it needs "and", it is two videos.
 - At most two words in capitals, and no row of symbols.
-- Say it the way the viewer would say it to a friend.
+- Say it the way the viewer would say it to a friend, with no colon in it.
 
-Write ten titles across at least four of these shapes, then keep three.
+Write about ten titles in as many of these shapes as the video can honestly fill, then keep the best three. Fewer is fine when the rest would be rewordings.
 
 | Shape | Example |
 |---|---|
@@ -103,7 +103,7 @@ python scripts/check_titles.py titles.txt --search "squeaky disc brake"
 
 The file holds one title a line. The script prints each title's length and its first 40 characters, fails a title over 60 characters, with more than two words in capitals or with a row of symbols, notes a title joined by "and", and with `--search` says whether the search words are there and inside the first 40. A sample to try is `assets/sample-titles.txt`.
 
-A pass means the title is tidy, not that it is good. Choose the three by these tests, in this order.
+A pass means the title is tidy, not that it is good. A fail for length alone is a hint. Look at what the extra words do, then cut them or keep the title and say why. Choose the three by these tests, in this order.
 
 1. **True.** Point to the second in the video that delivers it.
 2. **Specific.** It would be wrong on any other video.
@@ -140,7 +140,7 @@ Read each title with each thumbnail and fill the table.
 | Kept | The video delivers it inside the first 30 seconds or says when it will |
 | Honest | No fake faces of shock, no circles and arrows at nothing, no result the video does not show |
 
-Three titles and three pictures make nine pairs. Score each pair by the number of passes, drop any that fails kept or honest, and choose from what is left. When two are level, prefer the one where the picture and the title each make less sense alone.
+Three titles and three pictures make nine pairs. Drop any that fails kept or honest, then choose the one you would click as this viewer and give the reason in a sentence. When two are close, prefer the one where the picture and the title each make less sense alone.
 
 Then read the opening of the script. The first spoken line and the first frame should look like the answer to this pair. If they do not, send the pair and the opening to `video-hook-writer` together.
 
@@ -195,7 +195,7 @@ A full package with the script's output is in `references/package-example.md`.
 
 ## Done when
 - [ ] The recommended title can be traced to a second in the video.
-- [ ] The top three pass the checker and use at least two shapes.
+- [ ] The top three pass the checker, or the reason for a long one is given, and they differ in shape.
 - [ ] The three concepts have three different subjects.
 - [ ] The picture was looked at small, or its brief says it still must be.
 - [ ] The pair passes all five pairing checks.

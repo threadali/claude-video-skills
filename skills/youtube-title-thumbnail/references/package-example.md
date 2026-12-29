@@ -24,7 +24,7 @@ python scripts/check_titles.py assets/sample-titles.txt --search "squeaky disc b
 Titles read 10. FAIL, 2 to fix
 ```
 
-Titles 8 and 9 are out. The "I fixed 40 brakes" story shape was not written, since nobody supplied that story.
+Title 8 is out because its first 40 characters never reach the subject, and title 9 because it shouts and promises forever. The "I fixed 40 brakes" story shape was not written, since nobody supplied that story.
 
 ## The top three
 | Title | Characters | Shape | Why it made the cut |

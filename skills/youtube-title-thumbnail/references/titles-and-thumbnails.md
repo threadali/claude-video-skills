@@ -110,7 +110,7 @@ Quote the title or name the part of the picture that fails, and put the repair b
 - [ ] **Kept.** The second in the video that delivers it is written down. Lower the promise when there is none.
 - [ ] **Specific.** It would be wrong on another video. Add the thing, the number or the person.
 - [ ] **Clear when cut.** The first 40 characters hold the subject and the interest. Move the frame words back.
-- [ ] **Length.** Under 60 characters. Cut the second half of a pair first.
+- [ ] **Length.** No word could go without a loss. Past about 60 characters, try cutting the second half of a pair first.
 - [ ] **One idea.** No "and" that joins two promises. Choose one.
 - [ ] **The viewer's words.** No internal name, no trade term they would not type. Swap it.
 - [ ] **True numbers.** Each is in the video and was supplied. Remove the rest.
