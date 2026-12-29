@@ -26,7 +26,7 @@ A long recording holds a handful of moments that work alone. Most do not. This s
 |---|---|---|
 | A transcript with times, or the video so one can be made | Everything | Stop. Offer the list of what to look for while they get one |
 | Proof of the right to cut and repost | Whether to start | Ask. With no answer, do not plan clips of someone else's work |
-| Who the clips are for | The third score | Take the viewer of the long video and say so |
+| Who the clips are for | The ranking | Take the viewer of the long video and say so |
 | The platforms | Length, crop and ending | Take Shorts and Reels |
 | Whether speakers were recorded on separate cameras and tracks | The crop and the sound | Assume one wide picture and one track |
 | What was already clipped | Repeats | Ask for the list or the channel |
@@ -73,18 +73,18 @@ Put each span through the four tests and drop the ones that fail, with the reaso
 - [ ] **Is it still true alone?** Look at the minute before and after for a condition, a joke or a correction. A fault when the clip would now claim more than the speaker did. Widen it or drop it.
 - [ ] **Would the speaker be glad to see it alone?** A fault when it is only good because it embarrasses someone. Drop it, or ask.
 
-## Step 3. Score and rank
-Score the rest from 1 to 5 on three things. How strong the first line is, how well it works with the sound off, and how much it matters to the named viewer.
+## Step 3. Judge and rank
+Judge the rest in words on three things. How strong the first line is, how well it works with the sound off, and how much it matters to the named viewer.
 
-| Score | First line | Sound off | Matters to the viewer |
+| Judge | First line | Sound off | Matters to the viewer |
 |---|---|---|---|
-| 5 | Would stop a stranger as it stands | The picture shows the point | They have this problem or question now |
-| 3 | Fine with a line of text above it | Captions carry it | Interesting to them, not urgent |
-| 1 | Needs an explanation first | A person talking about something not seen | Matters to the speaker only |
+| Strong | Would stop a stranger as it stands | The picture shows the point | They have this problem or question now |
+| Fair | Fine with a line of text above it | Captions carry it | Interesting to them, not urgent |
+| Weak | Needs an explanation first | A person talking about something not seen | Matters to the speaker only |
 
-Show the top five, or fewer if fewer pass. Do not pad the list. Between two equal scores, take the one with the shorter build, then the one with an idea not yet in the list.
+Show the top five, or fewer if fewer pass. Do not pad the list. Rank by which one you would post first, and say why. Between two that are close, take the one with the shorter build, then the one with an idea not yet in the list.
 
-| # | In | Out | Length | First line as spoken | Idea | Score | Why it works alone |
+| # | In | Out | Length | First line as spoken | Idea | Weakest point | Why it works alone |
 |---|---|---|---|---|---|---|---|
 
 ## Step 4. Build each short
@@ -98,7 +98,7 @@ For every chosen span give these.
 | Crop plan | What the vertical frame keeps and loses. Say when a slide, a second speaker or a screen share falls outside and how to reframe or stack it |
 | Captions | Burned in, checked for names and numbers |
 | Ending | The line it stops on, then a loop back to the start or one next step, such as the full video |
-| Title | Holds the search words, under 60 characters |
+| Title | Says what the clip gives, in words the viewer would use, with the subject early |
 
 Crop layouts for one speaker, two speakers, slides and screens, and the checks for the trim, text, sound and ending, are in `references/clip-craft.md`.
 
