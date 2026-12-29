@@ -24,7 +24,7 @@ A long video is a chain of small promises, each one kept before the next is made
 Restate the brief in five lines. The topic and the one question the video answers, the viewer as a named audience, the target length, the voice of the presenter, and the facts, demos and sources on hand. Ask for the working title, because the script must keep the promise the title makes. If the presenter's voice is unknown, ask for two of their past videos or transcripts and copy how they speak, not what they say.
 
 ### Where the facts come from
-Use the presenter's own experience as they tell it, their documents and tests, then the original source of a public fact, then a trusted report about it. Note the date of each. When two sources disagree, show both to the person and ask. If the disagreement is interesting, it may be the best part of the video.
+Use the presenter's own experience as they tell it, their documents and tests, then the original source of a public fact, then a trusted report about it. Note the date of each. When two sources disagree, the original or official one wins, also over the presenter's memory, and you say so. Their experience proves what happened to them and not what is true for everyone. An interesting disagreement may be the best part of the video.
 
 Build a fact sheet before the outline.
 
@@ -54,7 +54,7 @@ With no transcript, write plainly and mark three lines where the presenter shoul
 | Tutorial | Steps in working order, each ending with what the viewer should now see | A missing tool or setting. Do the steps from the script alone |
 | Explainer | From what the viewer knows to what they do not, one new idea a beat | Terms used before they are explained |
 | Review | The verdict in a line early, then the three things that decide it, then who should not buy | Free products and affiliate links not disclosed |
-| Comparison | One test for both, in the same order each time, and a winner for each kind of viewer | A tie on everything, which helps nobody |
+| Comparison | The short answer first, then the same points for both in the same order, then who each one suits | A tie on everything, or a claim about a rival that rests on neither its own page nor a dated test you show |
 | Video essay | One claim, the strongest case against it, then the answer | A list of facts with no argument |
 | Case study or story | Start at the moment it went wrong, then how it got there, then what changed | Results with no conditions |
 | List | Items grouped by use and ordered so each one earns the next | Fifteen thin items. Seven good ones hold longer |
@@ -80,8 +80,10 @@ Revealing slowly does not mean holding back. Each step gives something complete 
 ### 1. Find the one question
 Write the question the title raises, in the viewer's words. Then write the answer in one sentence. When the answer needs "it depends", the video is about what it depends on. When there is no answer yet, there is no video yet.
 
+Look at the videos and pages that already answer it, and write in one line what this one gives that they do not, such as a test, a case, a step or a limit they leave out. With nothing to write there, change the angle before the outline. With no way to look, say so.
+
 ### 2. Outline first
-Give the outline as a table of beats with the BORE letter, the time, the point of the beat and its payoff. Stop and get it approved or changed before writing the full script.
+Give the outline as a table of beats with the BORE letter, the time, the point of the beat and its payoff. Show it together with the three openings of step 3 and your recommendation, so the person stops once and not twice. Write the full script after a yes. When they asked for the finished script in one go, take your own recommendation and say so.
 
 | Beat | Letter | Time | Point in one sentence | Payoff | Picture | Fact used |
 |---|---|---|---|---|---|---|
@@ -178,6 +180,7 @@ The outline, opening choices and script are tables, because people film from the
 - [ ] The checker finds nothing, or each thing it found has a reason beside it.
 - [ ] Every loop has a closing beat.
 - [ ] Every fact is on the fact sheet with a source, or carries a mark.
+- [ ] What this video gives that the others do not is really in the script, in a beat you can name.
 - [ ] The title's promise is shown in the first 30 seconds and kept in full by the end.
 - [ ] A tutorial was followed from the script alone, by you in your head or by a person at the bench.
 - [ ] Every line in `references/writing-and-checks.md` is ticked or does not apply.

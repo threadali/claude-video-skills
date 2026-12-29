@@ -104,7 +104,7 @@ Go through it on the finished script. Quote the line that fails and put the new 
 - [ ] **Quotes are exact** and the person is named the right way.
 - [ ] **Limits are in the same beat** as the claim they limit.
 - [ ] **Steps work.** Follow the tutorial from the script alone. Add each thing you had to know already.
-- [ ] **Rivals and products are treated fairly.** The facts are current and the test was the same for each.
+- [ ] **Rivals and products are treated fairly.** The facts come from the rival's own page or from your own dated test, the same for each, with the method shown.
 - [ ] **Paid links and free products are said** early and in plain words.
 
 ## The voice
