@@ -1,6 +1,6 @@
 ---
 name: video-idea-finder
-description: Find video ideas worth making and rank them, with a plain reason on every keep and every drop. Pulls ideas from audience questions, comments, search suggestions, the channel's own best videos and videos in the niche that beat their own channel's usual views, then scores each on pull, proof, how well it can be shown and fit. Use when asked for video ideas, content ideas for YouTube, Shorts, Reels or TikTok, what to film next, video topics for a niche, faceless channel ideas, a video content calendar or plan, or what is working in a niche right now. Not for writing the script (use short-video-scriptwriter or youtube-script-writer).
+description: Find video ideas worth making and rank them, with a plain reason on every keep and every drop. Pulls ideas from audience questions, comments, search suggestions, the channel's own best videos and videos in the niche that beat their own channel's usual views, then judges each on pull, proof, how well it can be shown and fit. Use when asked for video ideas, content ideas for YouTube, Shorts, Reels or TikTok, what to film next, video topics for a niche, faceless channel ideas, a video content calendar or plan, or what is working in a niche right now. Not for writing the script (use short-video-scriptwriter or youtube-script-writer).
 metadata:
   version: 1.1.0
 ---
