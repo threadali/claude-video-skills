@@ -14,7 +14,7 @@ They do two jobs. They tell a person who has not opened the description that thi
 
 - [ ] Line 1 makes sense when it is cut off half way. Put the object and the result first.
 - [ ] Line 1 does not repeat the title word for word. It adds the tool, the time, the case or the limit.
-- [ ] Line 2 uses the second and third search in a sentence a person would say.
+- [ ] Line 2 adds something line 1 lacks, in a sentence a person would say, with the words of another search where they fit.
 - [ ] Both are true of this video, times included.
 
 ## The body
@@ -25,7 +25,7 @@ Write it after watching or reading the whole video. Use this order.
 3. The names a person may search for, such as tools, parts, places, people and versions.
 4. When it does not work, or who it is not for.
 
-- [ ] Each of the three searches appears once, inside a sentence. A fault is the same phrase three times. Keep the best one.
+- [ ] No sentence is there only to hold a search phrase. Take it out and see if a reader would miss it. The same phrase three times is a fault as well.
 - [ ] Read it aloud. A fault when you would not say it to a customer. Rewrite that sentence.
 - [ ] Nothing in it is missing from the video. A fault sends people looking for a part that does not exist.
 - [ ] Numbers and claims match the video and have a source.

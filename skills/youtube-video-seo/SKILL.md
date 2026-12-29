@@ -28,7 +28,7 @@ YouTube says its search looks at how well the title, tags, description and the v
 | The final title | Whether the rest agrees | Work with the draft and say so, or get it from `youtube-title-thumbnail` |
 | Transcript or script with times | Chapters, wording, the query test | Write everything but the chapters and leave them marked |
 | Length of the video | The last chapter | Ask. The checker needs it |
-| The three searches the video should be found for | Title, first lines, chapters | Propose three from the script and ask the person to confirm them |
+| The three searches the video should be found for | Title, first lines, chapters | Take three from the script, mark them proposed and go on |
 | Links to include | Line 3 and the link block | Leave marked places |
 | Paid, gifted or affiliate ties, and generated scenes | Disclosures | Ask. Do not assume none |
 | The channel's other videos | Playlist, end screen, links | Ask for the one video this viewer should watch next |
@@ -50,7 +50,7 @@ Say which this is. A search video answers something people type, so every part b
 | Series or course | The same block in every part, with the part number and links to the part before and after |
 
 ## Step 1. Choose the three searches
-One main search and two close ones. All three want the same answer.
+One main search and two close ones. All three want the same answer. When fewer fit the video, use fewer.
 
 - [ ] **People really type it.** Seen in the search box suggestions, in the channel's own search terms, in comments or in customer questions. Note where. A fault when it is a phrase only the trade uses. Take the viewer's words.
 - [ ] **The video answers it in full.** Point to the minute. A fault when the search asks "how much" and the video says "how". Drop it.
@@ -68,7 +68,7 @@ With no way to look, mark the searches as proposed and say what to check.
 | Lines 1 and 2 | What the viewer gets, in the words they would type. Viewers see these lines before they open the rest |
 | Line 3 | The one link or resource promised in the video |
 | Chapters | The list with timestamps |
-| Body | 100 to 200 words that explain the video in plain sentences, using the three searches naturally, once each |
+| Body | Plain sentences that explain the video, as long as that takes, often 100 to 200 words. Settle what it says first, then use the words of a search where they fit |
 | Links | Related videos and playlists on the same channel, then social links |
 | Disclosures | Paid promotion, affiliate links and generated content, stated plainly |
 
@@ -102,7 +102,7 @@ It reads every line that starts with a time, prints each chapter with how long i
 PASS means the list has the right form. Play each time once, because the script cannot hear whether the point starts there. A line in the body that begins with a time, such as `5:30 is my favourite part`, is read as a chapter. Turn it round.
 
 ## Step 4. Tags and hashtags
-YouTube says tags play a minimal role, apart from names people often misspell. Use them for spellings, short forms, tool names and the main topic, about 5 to 15 in all, and never for unrelated or trending words. Hashtags go at the end of the description, three at most. YouTube shows up to three by the title and picks them from all you add, so a few exact ones leave it no poor choice.
+YouTube says tags play a minimal role, apart from names people often misspell. Use them for spellings, short forms, tool names and the main topic, as many as are true and no more, and never for unrelated or trending words. Hashtags go at the end of the description, three at most. YouTube shows up to three by the title and picks them from all you add, so a few exact ones leave it no poor choice.
 
 - [ ] Each tag would be true if read aloud over the video.
 - [ ] Common misspellings of the main name are there, once each.
@@ -117,7 +117,7 @@ For each of the three searches, fill one row.
 
 A search with a "no" in the first two columns will not be won by metadata. Change the wording or drop that search.
 
-Close forms count, such as "squeaky brake" for "brake squeaks". Write the words as found, so the yes can be checked. A "no" in the third column cannot be fixed in a posted video. Note it for the next script.
+Meaning counts and not only the same words, so "squeaky brake" and "brake noise when stopping" both answer "brake squeaks". Write the words as found, so the yes can be checked. A "no" in the third column cannot be fixed in a posted video. Note it for the next script.
 
 ## Step 6. After the upload
 
@@ -177,7 +177,7 @@ Read on YouTube Help on 26 December 2026. Look again when a rule decides somethi
 For an old video, show the present text beside the new, with one line for each change on why.
 
 ## Done when
-- [ ] The three searches share one intent and the person confirmed them, or they are marked proposed.
+- [ ] The searches share one intent, and those nobody has seen people type are marked proposed.
 - [ ] The first two lines make sense alone and say what the viewer gets.
 - [ ] The checker prints PASS with the real length, and each time was played.
 - [ ] No number, link or tie was made up.
