@@ -38,7 +38,7 @@ List every claim from the voice, the text, the cover and the description in one 
 - [ ] **Testimonials.** A real customer, their own experience, any payment or gift disclosed. A fault when an actor or a member of staff appears as a customer. Label it or replace it. This is a hold.
 - [ ] **Before and after.** Same subject, same light, same distance, nothing staged or retouched. A fault when the change comes from the camera. Shoot it again or drop it. This is a hold.
 - [ ] **Charts.** The axis starts and ends are visible and the source is on the chart. Drawn curves with no data say "Illustrative". A fault when an invented line looks like a measurement. Add the word on the chart itself.
-- [ ] **Comparisons.** A named rival is described with facts that are true today, with the date checked. A fault when a price or a feature is out of date. Correct it or compare with "most tools" only if that is supportable.
+- [ ] **Comparisons.** What is said about a named rival comes from its own page or from the owner's dated test with the method shown, and is true today. A fault when it rests on hearsay, or a price or a feature is out of date. Correct it or compare with "most tools" only if that is supportable.
 - [ ] **Health, money and law.** No cure, guaranteed return or legal outcome is promised. A fault is a hold. A qualified person rewrites the line.
 - [ ] **Offers.** Price, currency, end date, stock and conditions match the live page. A fault when the page and the video differ. Fix whichever is wrong and check the other places it appears.
 

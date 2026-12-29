@@ -34,7 +34,7 @@ The case decides how long the hook may run and what has to be in the first frame
 | Case | What changes |
 |---|---|
 | Short for a feed | Ends at second 2, 6 spoken words at most. The first frame does half the work, because the viewer chose nothing |
-| Long YouTube video | 3 to 10 seconds, up to 14 words. The viewer chose the title, so the first line confirms the title and does not repeat it |
+| Long YouTube video | 3 to 10 seconds, often about 14 words. The viewer chose the title, so the first line confirms the title and does not repeat it |
 | Paid ad | The viewer did not ask for it. Name the person or the problem in the first line, and keep every claim to what the landing page says |
 | Voice off | The text is the hook. It holds the whole promise, and the frame must make sense before the text is read |
 | Clip from a long recording | The spoken words stay as they are. The hook is the in point, the text and the crop. Work with `long-video-to-shorts` |
@@ -80,7 +80,7 @@ If a family cannot be written honestly for this idea, say so and skip it. Do not
 
 Write in this order for each one. First the frame, then the spoken line, then the text. Starting from the picture stops the line from becoming a title read aloud.
 
-**Length.** In a short the hook ends at second 2 and holds 6 spoken words at most. In a longer video the hook runs 3 to 10 seconds and up to 14 words, and the next line confirms who the video is for. Count words as they are spoken. "2026" is one word on paper and three in the mouth.
+**Length.** In a short the hook ends at second 2 and holds 6 spoken words at most. In a longer video the hook runs 3 to 10 seconds, often about 14 words, and the next line confirms who the video is for. Count words as they are spoken. "2026" is one word on paper and three in the mouth.
 
 ## Step 4. Test every hook
 Each hook gets a yes or no on five tests. A hook with a no on test 1 or 2 is dropped, whatever else it has.
@@ -145,7 +145,7 @@ For a fix, show the old opening, its fault, the new opening and what has to be d
 
 ## Done when
 - [ ] Every hook has a spoken line, a first frame and a text.
-- [ ] No short hook is over 6 spoken words, and no long one is over 14.
+- [ ] No short hook is over 6 spoken words, and no long one runs past 10 seconds when read aloud.
 - [ ] Every yes in the table can be defended by pointing at the video or a source.
 - [ ] The best two pass all five tests and come from different families.
 - [ ] The second where each promise is kept is written down.

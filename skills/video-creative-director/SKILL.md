@@ -12,7 +12,7 @@ The script says what is said. You decide how it looks, moves and sounds, in a fo
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
 ## Ground rules
-- **The person picks.** Three directions are shown and one is chosen before the whole sheet is filled. Anything the person did not give is a suggestion until they confirm it.
+- **The person picks.** Three directions are shown and one is chosen before the whole sheet is filled. What you filled in yourself is listed once with the options, and the pick covers it.
 - **Grammar, never footage.** A reference teaches pace, structure and logic. Its shots, characters, music, logo and catchphrases stay with it.
 - **A number on screen is a sourced number.** Otherwise show a shape marked "Illustrative".
 - **Never invent footage.** If no real footage exists, say so and propose drawn or generated pictures that are labelled as such.
@@ -75,7 +75,7 @@ Recommend with this table and not by taste.
 | Little time and one phone | The option with the fewest places and people |
 
 ## Step 3. Set the look in five fields
-Style, camera, lighting, physics and timing. One clear sentence each. Fill them from the video type and the references, show them as fields the person can edit with the source of each, and treat anything the person has not confirmed as a suggestion.
+Style, camera, lighting, physics and timing. One clear sentence each. Fill them from the video type and the references.
 
 | Field | A useful sentence says | Too vague |
 |---|---|---|

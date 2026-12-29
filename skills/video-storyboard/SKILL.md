@@ -15,7 +15,7 @@ A storyboard is the cheapest place to find out a video is wrong. This skill lays
 - **Approval comes before the build.** The board is shown before any render, generation or filming, whatever else was asked. Silence is not a yes.
 - **Never invent footage.** If the script needs a shot nobody has, say so on that row and offer what can be made.
 - **The script is not rewritten in secret.** Spoken lines are copied. A line that cannot be shown is raised as a question beside the frame.
-- **Suggestions are marked.** Any colour, font, place or prop the person did not give is written as a suggestion to confirm.
+- **Your own choices are listed once.** Any colour, font, place or prop the person did not give goes in one short list above the board, and the approval covers it.
 - **Stand-ins are labelled.** A drawn or generated picture in place of something real says so on the board and in the video. A result, a testimonial or a before and after is never a stand-in.
 - **No spending.** The board names what costs money or a favour. It does not book, buy or generate anything.
 
@@ -25,7 +25,7 @@ A storyboard is the cheapest place to find out a video is wrong. This skill lays
 |---|---|---|
 | The approved script with times | Frames, order and length | Stop and ask for it, or board the draft and mark every frame as waiting on the words |
 | Platform and aspect | Framing and safe area | Take vertical for a short and wide for a long video, and say so |
-| The direction, meaning look, colours and caption style | Every picture | Say there is none, make the plainest choice for each and mark every one as a suggestion to confirm |
+| The direction, meaning look, colours and caption style | Every picture | Say there is none, make the plainest choice for each and put them in the list of your own choices |
 | What already exists, such as footage, photos, logo files and screens | The asset list and the cost | Ask. It is the question that changes the board most |
 | Who and where can be filmed, and on which day | Which shots are possible | Board only what one person with a phone can film |
 | Whose yes is needed | The approval step | Ask for one name. Two people with equal say need one round together |
@@ -137,7 +137,7 @@ If the tool can draw quick stills, add one for each frame, and say plainly that 
 - A change to the words goes back to the script first, then to the board.
 
 ## Output
-1. The case, and what was assumed.
+1. The case, what was assumed and the list of your own choices.
 2. The four summary blocks.
 3. The frame table.
 4. The asset list with the two costliest frames and their cheaper versions.
